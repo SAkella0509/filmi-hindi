@@ -1,0 +1,570 @@
+#R 7 | Thinking in Hindi | Hold the floor, shade your meaning and say the things English has no word for.
+
+#L The empty can | Buy time and hold the floor while you think
+@w
+असल में = actually, really
+ख़ाली = empty, vacant
+डिब्बा/m = box, can; train carriage
+हड़बड़ी/f = hurry, haste
+ग़ायब = missing, vanished
+पर्ची/f = slip of paper, note
+सुराग़/m = clue
+अधूरा = incomplete, unfinished
+ढंग/m = way, manner
+सिरा/m = end, tip, edge
+हक़ीक़त/f = reality
+वैसे भी = anyway, in any case
+ख़ैर = well, anyway (moving on)
+मान लो = suppose, let's say
+गड़बड़/f = mix-up, something wrong
+तलाश/f = search
+@g Phrases that buy you three seconds
+Fluent speakers don't pause less. They pause with words. Learn these as single blocks, the way you know "the thing is" in English.
+| {बात ये है कि …} | The thing is … |
+| {ऐसा है कि …} | It's like this … |
+| {मेरा मतलब है …} | I mean … |
+| {क्या कहते हैं उसे …} | What do you call it … |
+| {एक मिनट, सोचने दीजिए} | One minute, let me think |
+| {जहाँ तक मुझे याद है …} | As far as I remember … |
+@g Steering the conversation
+{ख़ैर} closes a topic. {वैसे} opens a side topic, like "by the way". {असल में} corrects what the other person believes. {यानी कि} rephrases: "in other words".
+@s
+बात ये है कि मेरे पास पैसे नहीं हैं। = The thing is, I don't have any money.
+ऐसा है कि आज मुझे जल्दी निकलना है। = It's like this: I have to leave early today.
+क्या कहते हैं उसे… हाँ, तलाश! = What do you call it… yes, a search!
+ख़ैर, जो हुआ सो हुआ। = Anyway, what's done is done.
+वैसे, आप करते क्या हैं? = By the way, what do you do?
+असल में मैं यहाँ का नहीं हूँ। = Actually, I'm not from here.
+यानी कि आप कल नहीं आ रहे? = In other words, you're not coming tomorrow?
+जहाँ तक मुझे याद है, डिब्बा यहीं था। = As far as I remember, the can was right here.
+मान लो कि वो सच बोल रही है। = Suppose she's telling the truth.
+काम अभी अधूरा है। = The work is still unfinished.
+इसमें कुछ गड़बड़ है। = There's something wrong here.
+मेरा मतलब वो नहीं था। = That's not what I meant.
+@d The empty can | Premiere night, ten minutes from the end. The screen goes white. Up in the booth, Kabir opens the last film can.
+Bunty: भैया! पब्लिक चिल्ला रही है! पिक्चर क्यों रुक गई? = Bhaiya! The public is shouting! Why has the picture stopped?
+Kabir: बात ये है कि… आख़िरी डिब्बा ख़ाली है। = The thing is… the last can is empty.
+Zoya: ख़ाली? यानी कि रील ग़ायब है? = Empty? In other words, the reel is missing?
+Kabir: असल में, रील कभी थी ही नहीं। देखो, डिब्बा बिलकुल नया है। = Actually, there never was a reel. Look, the can is completely new.
+Bunty: इसमें एक पर्ची है! क्या कहते हैं उसे… सुराग़! = There's a slip of paper in it! What do you call it… a clue!
+Zoya: ये अनवर साहब की लिखाई है। "लखनऊ, बेगम साहिबा।" बस इतना ही। = This is Anwar sahab's handwriting. "Lucknow, Begum Sahiba." Just that.
+Rana: ख़ैर, पब्लिक को क्या बोलूँ? मैंने पहला टिकट ख़रीदा था! = Anyway, what do I tell the public? I bought the first ticket!
+Zoya: बोलिए कि कहानी अभी अधूरी है। = Tell them the story is still unfinished.
+Noor: ज़ोया, मान लो कि अनवर ने अंत छुपाया था। तो क्यों छुपाया? = Zoya, suppose Anwar hid the ending. Then why did he hide it?
+Zoya: पता नहीं, नानी। लेकिन अब लखनऊ जाना पड़ेगा। = I don't know, Nani. But now we'll have to go to Lucknow.
+Bunty: वैसे, लखनऊ के कबाब बहुत मशहूर हैं। मैं भी चल रहा हूँ। = By the way, Lucknow's kebabs are very famous. I'm coming too.
+@q What is in the last can? | A slip of paper with a place and a name | A damaged reel | Money
+@q Why does Bunty want to come? | The kebabs | To meet his uncle | To sell tickets
+@c Real conversation is full of {मतलब}, {यार}, {वो} and {ना}. Using a few on purpose makes you sound far more fluent than a perfect sentence after a long silence.
+@t आप हिंदी क्यों सीख रहे हैं? = Why are you learning Hindi? > बात ये है कि मुझे हिंदी फ़िल्में बहुत पसंद हैं। वैसे, मेरे कुछ दोस्त भी हिंदी बोलते हैं, यानी कि मुझे अभ्यास मिलता रहता है। = The thing is, I love Hindi films. Also, some of my friends speak Hindi, so in other words I keep getting practice.
+@t कोई ऐसी चीज़ बताइए जिसका नाम आपको याद नहीं। = Describe something whose name you can't remember. > अरे, क्या कहते हैं उसे… वो छोटी सी चीज़ जिससे दरवाज़ा खुलता है। हाँ, चाबी! = Oh, what do you call it… that little thing that opens a door. Yes, a key!
+
+#L It keeps on raining | Say that something goes on, keeps on or gradually grows
+@w
+लगातार = continuously, non-stop
+धीरे-धीरे = slowly, gradually
+बढ़ना = to grow, increase; move forward
+घटना = to decrease; (f) incident
+बरसना = to rain, pour down
+सिलसिलेवार = in sequence, one after another
+आदत/f = habit
+भीगना = to get wet
+ठहरना = to stay, halt
+रफ़्तार/f = speed
+कोहरा/m = fog
+पटरी/f = railway track
+हौसला/m = courage, spirit
+थकान/f = tiredness
+मंज़िल/f = destination; storey
+बदलते रहना = to keep changing
+@g Three ways to keep going
+| {वो बोलता रहा} | He kept talking (didn't stop) |
+| {वो बोलता गया} | He talked on and on (building up) |
+| {भीड़ बढ़ती जा रही है} | The crowd is growing and growing |
+The first verb is the -ta/-ti/-te form and matches the doer. {रहना} means "not stopping". {जाना} means "more and more".
+@g A habit you've made
+Use the plain past form in -a plus {करना} for a deliberate habit: {रोज़ पढ़ा करो}, "make a habit of reading daily". In stories {किया करता था} means "used to regularly".
+@s
+बारिश रात भर होती रही। = It kept raining all night.
+वो बोलता गया और मैं [सुनता गया|सुनती गई]। = He talked on and on and I listened on and on.
+कोशिश करते रहो। = Keep trying.
+महँगाई बढ़ती जा रही है। = Prices keep going up and up.
+धीरे-धीरे सब समझ में आता जाएगा। = Gradually it will all become clear.
+इसी तरह मुस्कुराते रहिए। = Keep smiling just like that.
+वो तीन घंटे लगातार गाती रही। = She sang for three hours non-stop.
+रोज़ थोड़ा पढ़ा करो। = Make a habit of reading a little every day.
+मेरे दादाजी रोज़ यहाँ आया करते थे। = My grandfather used to come here every day.
+लोग जुड़ते गए और टोली बड़ी होती गई। = People kept joining and the group grew and grew.
+ट्रेन की रफ़्तार घटती जा रही है। = The train is getting slower and slower.
+हौसला रखो, मंज़िल पास आती जा रही है। = Keep your spirits up, the destination is getting closer.
+@d Fog on the line | The overnight train to Lucknow has been standing in white fog for three hours.
+Zoya: ट्रेन की रफ़्तार घटती गई, घटती गई… और अब बंद। = The train got slower and slower… and now it's stopped.
+Kabir: कोहरा बढ़ता जा रहा है। सुबह तक यहीं रहेंगे। = The fog keeps getting thicker. We'll be here till morning.
+Bunty: और मेरी भूख भी बढ़ती जा रही है! = And my hunger keeps growing too!
+Dadi: मैं कहती रही कि खाना रख लो। किसी ने सुना? नहीं। = I kept saying pack some food. Did anyone listen? No.
+Zoya: दादी, आपके बैग में क्या है? = Dadi, what's in your bag?
+Dadi: बीस पराठे। मुझे पता था कि कोई नहीं सुनेगा। = Twenty parathas. I knew nobody would listen.
+Bunty: दादी, आप ऐसे ही खिलाती रहिए, मैं ऐसे ही खाता रहूँगा। = Dadi, you keep feeding me like this and I'll keep eating like this.
+Kabir: पापा भी यही किया करते थे। हर सफ़र में लोगों को खाना बाँटा करते थे। = Papa used to do the same. On every journey he used to share food with people.
+Dadi: उसके पापा भी। आदतें पीढ़ी दर पीढ़ी चलती रहती हैं। = So did his father. Habits keep going, generation after generation.
+Zoya: देखो! कोहरा कम होता जा रहा है। = Look! The fog is lifting.
+Bunty: नहीं नहीं, अभी तीन पराठे बाक़ी हैं! = No no, there are still three parathas left!
+@q Why has the train stopped? | Thick fog | Someone pulled the chain | A broken track
+@q What did Dadi pack? | Twenty parathas | Nothing at all | Kebabs
+@t मौसम कैसा रहा है? = What has the weather been like? > पिछले हफ़्ते बारिश होती रही। अब ठंड बढ़ती जा रही है। = Last week it kept raining. Now it's getting colder and colder.
+@t बचपन में आप छुट्टियों में क्या किया करते थे? = What did you use to do in the holidays as a child? > हम हर साल समुद्र के पास जाया करते थे। मैं पूरा दिन [खेलता रहता था|खेलती रहती थी]। = We used to go to the seaside every year. I would keep playing all day.
+
+#L The moment I saw you | Say "as soon as", "while" and "without even"
+@w
+ज्यों ही = the moment, as soon as
+पहुँचते ही = on arriving, the moment one arrives
+हँसते हुए = laughing, with a laugh
+बैठे-बैठे = while just sitting there
+चलते-चलते = while walking; in passing
+देखते-देखते = before one's eyes, in no time
+गली/f = lane, alley
+हवेली/f = mansion
+दस्तक/f = knock
+चौखट/f = door frame, threshold
+पहचान/f = recognition, identity
+इत्र/m = perfume
+नवाब/m = nawab, prince
+पुश्तैनी = ancestral
+बिन बताए = without telling
+जान-बूझकर = on purpose, knowingly
+@g -te hi: the moment that…
+Take the -te form and add {ही}. {घर पहुँचते ही फ़ोन करना}, "call the moment you get home". If the doer is different, give it "ke": {मेरे आते ही वो चला गया}, "the moment I came, he left".
+@g -te hue: while doing
+| {वो हँसते हुए बोली} | She said, laughing |
+| {मैंने उसे जाते हुए देखा} | I saw him leaving |
+| {बैठे-बैठे थक गया} | I got tired just sitting |
+| {जाने-अनजाने} | Knowingly or not |
+@g bina: without
+{बिना कुछ कहे}, "without saying anything". {बिना सोचे-समझे}, "without thinking it through". The verb takes the past form ending in -e.
+@s
+घर पहुँचते ही मुझे फ़ोन करना। = Call me the moment you get home.
+उसे देखते ही मुझे सब याद आ गया। = The moment I saw her, I remembered everything.
+वो बिना कुछ कहे चला गया। = He left without saying anything.
+वो हँसते हुए बोली, "कोई बात नहीं।" = She said with a laugh, "Never mind."
+मैंने उसे सड़क पार करते हुए देखा। = I saw him crossing the road.
+मैं बैठे-बैठे सो [गया|गई]। = I fell asleep sitting there.
+देखते-देखते पाँच साल बीत गए। = Five years went by in no time.
+बिना सोचे-समझे मत बोलो। = Don't speak without thinking.
+गाड़ी चलाते हुए फ़ोन मत देखो। = Don't look at your phone while driving.
+बारिश शुरू होते ही बिजली चली गई। = The moment the rain started, the power went.
+उसने जान-बूझकर झूठ बोला। = He lied on purpose.
+चलते-चलते एक बात पूछूँ? = Can I ask one thing in passing?
+@d Begum Sahiba's door | An old lane in Lucknow, smelling of rose water and kebabs. Bunty raises his hand to knock, and the door opens.
+Begum: आपके आते ही हवा बदल गई। अंदर तशरीफ़ लाइए। = The air changed the moment you came. Please come in.
+Zoya: आपको कैसे पता चला कि हम आए हैं? = How did you know we'd come?
+Begum: आपके दोस्त गली में चलते-चलते सबसे मेरा पता पूछ रहे थे। = Your friend was asking everyone in the lane for my address as he walked.
+Bunty: और चलते-चलते चार कबाब भी खाए। = And I ate four kebabs along the way too.
+Zoya: बेगम साहिबा, हम अनवर साहब के बारे में… = Begum Sahiba, we're here about Anwar sahab…
+Begum: नाम सुनते ही आँखें भर आईं। वो इसी चौखट पर खड़े थे, साठ साल पहले। = My eyes filled the moment I heard the name. He stood at this very threshold, sixty years ago.
+Begum: बिना कुछ कहे उन्होंने मुझे एक लिफ़ाफ़ा दिया और मुस्कुराते हुए चले गए। = Without saying anything he gave me an envelope, and left smiling.
+Kabir: आपने वो लिफ़ाफ़ा खोला? = Did you open that envelope?
+Begum: बेटा, किसी का ख़त बिना पूछे नहीं खोलते। = Child, one doesn't open someone's letter without asking.
+Zoya: साठ साल तक आपने बिना खोले रखा? = You kept it unopened for sixty years?
+Begum: देखते-देखते साठ साल बीत गए। लीजिए, ये आपकी अमानत है। = Sixty years went by in no time. Here, this was left with me for you.
+@q What did Anwar leave with the Begum? | A sealed envelope | A film reel | A key
+@q Why didn't she open it? | You don't open someone's letter without asking | She lost it | Anwar told her not to
+@t आज सुबह उठते ही आपने क्या किया? = What did you do the moment you got up today? > उठते ही मैंने फ़ोन देखा। फिर चाय पीते हुए ख़बरें सुनीं। = The moment I got up I looked at my phone. Then I listened to the news while drinking tea.
+@t क्या आपने कभी बिना सोचे कुछ किया है? = Have you ever done something without thinking? > हाँ, एक बार मैंने बिना सोचे टिकट ख़रीद ली और अगले दिन निकल [गया|गई]। = Yes, once I bought a ticket without thinking and set off the next day.
+
+#L That was close | Say what was about to happen and what nearly did
+@w
+बाल-बाल = by a hair's breadth
+बमुश्किल = barely, with difficulty
+क़रीब-क़रीब = almost, nearly
+फिसलना = to slip
+टकराना = to collide, bump into
+सँभलना = to steady oneself; be careful
+सँभालना = to look after, handle
+छत/f = roof
+पतंग/f = kite
+डोर/f = string, thread
+हादसा/m = accident
+लपकना = to lunge, leap to catch
+मुँडेर/f = parapet, edge of a roof
+हवा का झोंका = gust of wind
+ऐन वक़्त पर = at the very last moment
+रह जाना = to be left, to be left undone
+@g About to: -ne wala
+{ट्रेन छूटने वाली है} means "the train is about to leave". Put it in the past for suspense: {मैं निकलने ही वाला था कि फ़ोन बजा}, "I was just about to leave when the phone rang".
+@g Nearly did: -te -te bacha
+| {मैं गिरते-गिरते बचा} | I nearly fell (falling, falling, was saved) |
+| {ट्रेन छूटते-छूटते बची} | We nearly missed the train |
+| {बोलते-बोलते रह गया} | He was going to speak, but stopped |
+@g Nearly, the short way
+{वो रो पड़ने को था}: "he was on the point of tears". The pattern is -ne ko + tha.
+@s
+फ़िल्म शुरू होने वाली है। = The film is about to start.
+मैं निकलने ही [वाला था|वाली थी] कि बारिश शुरू हो गई। = I was just about to leave when it started raining.
+वो गिरते-गिरते बचा। = He nearly fell.
+हम बाल-बाल बचे। = We had a narrow escape.
+मैं कुछ [कहने वाला था|कहने वाली थी], भूल [गया|गई]। = I was about to say something, I forgot.
+वो ऐन वक़्त पर पहुँचा। = He arrived at the very last moment.
+ट्रेन छूटते-छूटते बची। = We nearly missed the train.
+सँभलकर, सीढ़ी टूटी है। = Careful, the step is broken.
+मेरा दिल रुकने वाला था। = My heart was about to stop.
+वो कहते-कहते रह गई। = She was about to say it, but stopped.
+सब मैं सँभाल [लूँगा|लूँगी]। = I'll handle everything.
+बमुश्किल दस लोग आए। = Barely ten people came.
+@d The letter flies | The Begum's rooftop at sunset, a hundred kites in the sky. Zoya opens the envelope, and the wind has other ideas.
+Zoya: ख़त! पकड़ो! = The letter! Catch it!
+Bunty: मैंने पकड़ा! नहीं पकड़ा! पकड़ने ही वाला था! = I've got it! I haven't got it! I was just about to!
+Kabir: बंटी, मुँडेर! सँभलकर! = Bunty, the edge! Careful!
+Bunty: आआ! बच गया। गिरते-गिरते बचा। मेरा दिल रुकने वाला था। = Aaah! I'm safe. I nearly fell. My heart was about to stop.
+Zoya: ख़त कहाँ गया? = Where did the letter go?
+Kabir: वो देखो, लाल पतंग की डोर में अटका है! = Look there, it's caught in the red kite's string!
+Begum: अरे छोटे मियाँ! पतंग धीरे से नीचे लाइए! = Hey, young man! Bring the kite down gently!
+Kabir: आ रहा है… आ रहा है… मिल गया! ऐन वक़्त पर! = It's coming… it's coming… got it! At the very last moment!
+Zoya: बाल-बाल बचे। अब पढ़ूँ? = That was close. Shall I read it now?
+Zoya: "अगला पन्ना अमृतसर में, सरदार जी के पास। अंत वहाँ नहीं है, लेकिन रास्ता वहीं से जाता है।" = "The next page is in Amritsar, with Sardar ji. The ending isn't there, but the road runs through there."
+Bunty: अमृतसर! छोले-कुलचे! मैं रोने वाला हूँ। = Amritsar! Chhole-kulche! I'm about to cry.
+@q What saves the letter? | A kite's string | Bunty's hands | A tree
+@q Where does the letter send them? | Amritsar | Delhi | Back to Mumbai
+@t कभी आप बाल-बाल बचे हैं? = Have you ever had a narrow escape? > हाँ, एक बार मैं सीढ़ियों से [गिरते-गिरते बचा|गिरते-गिरते बची]। किसी ने ऐन वक़्त पर मेरा हाथ पकड़ लिया। = Yes, once I nearly fell down the stairs. Someone caught my hand at the very last moment.
+@t अभी आप क्या करने वाले हैं? = What are you about to do now? > मैं खाना [बनाने वाला हूँ|बनाने वाली हूँ]। उसके बाद एक फ़िल्म शुरू होने वाली है। = I'm about to cook. After that a film is about to start.
+
+#L I just can't | Say you can't bring yourself to do something
+@w
+मुझसे नहीं होता = I can't manage it
+बर्दाश्त/f = tolerance, endurance
+सहना = to bear, endure
+मजबूरन = out of compulsion
+हिम्मत जुटाना = to pluck up courage
+लाचार = helpless
+काँपना = to tremble
+ज़बान/f = tongue; language; promise
+निगलना = to swallow
+पिघलना = to melt
+ताक़त/f = strength
+नाकाम = unsuccessful
+साहस/m = courage (formal)
+रुलाना = to make someone cry
+बेबस = powerless
+ग़लती से = by mistake
+@g The helpless passive
+English says "I can't". Hindi can say "it doesn't get done by me", which means you tried and body or heart refused.
+| {मुझसे चला नहीं जाता} | I just can't walk |
+| {मुझसे देखा नहीं गया} | I couldn't bear to watch |
+| {उससे बोला नहीं जा रहा} | He can't get the words out |
+The person takes {से}. The verb goes to its past form plus {जाना}.
+@g It happened by itself
+{मुझसे गिलास टूट गया}: "the glass got broken by me", so it was an accident. {मैंने गिलास तोड़ दिया} means you broke it. Films live on this difference: {मुझसे ग़लती हो गई}.
+@s
+मुझसे ये नहीं होगा। = I won't be able to do this.
+मुझसे अब चला नहीं जाता। = I just can't walk any more.
+मुझसे देखा नहीं गया। = I couldn't bear to watch.
+मुझसे ग़लती हो गई। = I made a mistake (without meaning to).
+उससे कुछ बोला नहीं जा रहा। = He can't get a word out.
+इतनी मिर्च मुझसे नहीं खाई जाती। = I can't manage this much chilli.
+मुझसे तुम्हारा रोना बर्दाश्त नहीं होता। = I can't bear to see you cry.
+माफ़ कीजिए, मुझसे गिलास टूट गया। = I'm sorry, the glass got broken (my accident).
+उसने हिम्मत जुटाकर सच कहा। = She plucked up courage and told the truth.
+मेरे हाथ काँप रहे हैं। = My hands are trembling.
+इससे ज़्यादा मुझसे नहीं सहा जाता। = I can't take any more than this.
+तुमसे एक काम ढंग से नहीं होता! = You can't do one thing properly!
+@d The spiciest dinner | One last dinner at the Begum's table. Kabir has been trying to say something to Zoya since the starters.
+Begum: और लीजिए। ये कबाब ख़ास आपके लिए बनवाए हैं। = Have some more. I had these kebabs made especially for you.
+Bunty: बस, अब मुझसे खाया नहीं जाता। ये मैं पहली बार बोल रहा हूँ। = Enough, I can't eat any more. I'm saying this for the first time ever.
+Kabir: ज़ोया, मुझे तुमसे… मुझसे… = Zoya, I… to you… I can't…
+Zoya: क्या हुआ? तुमसे बोला नहीं जा रहा? = What's wrong? Can't you speak?
+Kabir: मिर्च! पानी! = Chilli! Water!
+Zoya: तुम्हारी आँखों में आँसू हैं! = There are tears in your eyes!
+Kabir: नहीं, ये… मिर्च के आँसू हैं। = No, these are… chilli tears.
+Begum: अनवर मियाँ से भी नहीं कहा गया था। नूर को चाहते थे, पर ज़बान काँपती थी। = Anwar couldn't say it either. He loved Noor, but his tongue trembled.
+Zoya: फिर उन्होंने क्या किया? = Then what did he do?
+Begum: जो उनसे कहा नहीं गया, उन्होंने उसे फ़िल्म में दिखा दिया। = What he couldn't bring himself to say, he showed in a film.
+Bunty: मुझसे अब देखा नहीं जाता। भैया, बोल दो! = I can't bear to watch any more. Bhaiya, just say it!
+Kabir: बंटी, तुझसे चुप नहीं रहा जाता? = Bunty, can't you manage to stay quiet?
+@q Why can't Kabir speak at first? | The food is too hot | He has lost his voice | He is angry
+@q What did Anwar do with what he couldn't say? | He put it in his film | He wrote a letter | He told the Begum
+@t ऐसा क्या है जो आपसे बर्दाश्त नहीं होता? = What can't you stand? > मुझसे शोर बर्दाश्त नहीं होता। और जब कोई झूठ बोलता है, तो मुझसे चुप नहीं रहा जाता। = I can't stand noise. And when someone lies, I can't stay quiet.
+@t आपसे कभी कोई बड़ी ग़लती हुई है? = Have you ever made a big mistake? > हाँ, एक बार मुझसे दोस्त का फ़ोन टूट गया। मैंने हिम्मत जुटाकर उसे सच बता दिया। = Yes, once I broke a friend's phone by accident. I plucked up courage and told them the truth.
+
+#L She must have known | Guess about now, before and all along
+@w
+अंदाज़ा/m = guess, estimate
+अनुमान/m = estimate, inference (formal)
+ज़ाहिर = obvious, evident
+ज़ाहिर है = obviously
+यक़ीनन = certainly
+मुमकिन = possible
+नामुमकिन = impossible
+पहलवान/m = wrestler
+दंगल/m = wrestling bout
+अखाड़ा/m = wrestling pit
+पगड़ी/f = turban
+दाढ़ी/f = beard
+लिबास/m = dress, costume
+रिश्तेदारी/f = family relationship
+हो न हो = most likely, whether or not
+संयोग/m = coincidence
+@g The verb form of guessing
+Add {होगा} and you're no longer reporting, you're guessing. The time comes from the verb before it.
+| {वो घर पर होगा} | He must be at home |
+| {वो सो रही होगी} | She must be sleeping |
+| {वो रोज़ आता होगा} | He probably comes daily |
+| {उसने देखा होगा} | He must have seen it |
+@g Shades of sure
+{यक़ीनन} certainly, {ज़रूर} surely, {शायद} perhaps (often with the "may" form: {शायद वो आए}), {हो सकता है कि} it's possible that, {मुश्किल है} unlikely.
+@s
+वो अब तक घर पहुँच गया होगा। = He must have got home by now.
+बच्चे सो रहे होंगे। = The children must be sleeping.
+तुमने ये गाना ज़रूर सुना होगा। = You must surely have heard this song.
+उसे सब पता होगा। = She must know everything.
+इसकी क़ीमत लाखों में होगी। = This must be worth lakhs.
+आप थक गए होंगे, बैठिए। = You must be tired, please sit.
+हो सकता है कि वो सच कह रहा हो। = It's possible he's telling the truth.
+ज़ाहिर है, उसे डर लग रहा होगा। = Obviously she must be scared.
+मेरे अंदाज़े से दस किलोमीटर होगा। = By my guess it must be ten kilometres.
+ये महज़ संयोग नहीं हो सकता। = This can't be mere coincidence.
+उसने कुछ तो कहा होगा! = He must have said something!
+मेरी मानो, ये नामुमकिन है। = Trust me, this is impossible.
+@d Sardar ji of the akhara | A wrestling pit outside Amritsar at dawn. A giant old man with a white beard is throwing much younger men over his shoulder.
+Bunty: सरदार जी नब्बे साल के होंगे… और वो आदमी सौ किलो का होगा! = Sardar ji must be ninety… and that man must weigh a hundred kilos!
+Sardar: ओए! चाय पियोगे? थक गए होगे। = Oye! Will you have tea? You must be tired.
+Zoya: सरदार जी, आप अनवर साहब को जानते होंगे। = Sardar ji, you must know Anwar sahab.
+Sardar: जानता? ओए, मैं उसकी फ़िल्म का विलेन था! ये दाढ़ी तब काली थी। = Know him? Oye, I was the villain in his film! This beard was black then.
+Kabir: तो आपने आख़िरी सीन देखा होगा! = Then you must have seen the last scene!
+Sardar: सीन? वो सीन तो कभी शूट ही नहीं हुआ, पुत्तर। = The scene? That scene was never shot, son.
+Zoya: ये नामुमकिन है। कोई वजह रही होगी। = That's impossible. There must have been a reason.
+Sardar: पैसे ख़त्म हो गए होंगे, हमने यही सोचा था। = The money must have run out, that's what we thought.
+Sardar: पर हो न हो, बात कुछ और थी। उसने मुझे ये पन्ना दिया था। = But most likely it was something else. He gave me this page.
+Zoya: "तीसरा पन्ना, हरियाणा, ताऊ का खेत।" = "Third page, Haryana, Tau's field."
+Bunty: ताऊ के घर में लस्सी तो होगी? = There must be lassi at Tau's house, right?
+@q Who was Sardar ji in the old film? | The villain | The cameraman | The hero
+@q What does he reveal? | The last scene was never shot | The reel was burned | Anwar is alive
+@t आपके परिवार वाले इस वक़्त क्या कर रहे होंगे? = What must your family be doing right now? > मेरी माँ काम पर होंगी और मेरा भाई सो रहा होगा। उसने अभी तक नाश्ता भी नहीं किया होगा। = My mother must be at work and my brother must be sleeping. He won't even have had breakfast yet.
+@t मुंबई की गर्मी कैसी होगी? = What must the heat in Mumbai be like? > बहुत गर्मी होगी और पसीना भी आता होगा। हो सकता है कि शाम को हवा चलती हो। = It must be very hot and you probably sweat too. It's possible there's a breeze in the evenings.
+
+#L As if nothing happened | Compare with "as if", "like" and "the kind of"
+@w
+मानो = as if
+हूबहू = exactly alike, identical
+परछाईं/f = shadow
+आईना/m = mirror
+सपाट = flat
+सन्नाटा/m = dead silence
+खेत/m = field
+सरसों/f = mustard
+लहराना = to wave, ripple
+चमकना = to shine
+चुभना = to prick, sting
+शक्ल/f = face, looks
+भोला = innocent, naive
+पत्थर दिल = stone-hearted
+बर्ताव/m = behaviour
+जैसे-तैसे = somehow or other
+@g jaise and maano
+For a comparison that isn't real, use {जैसे} or {मानो} and put the verb in the "may" form: {जैसे कुछ हुआ ही न हो}, "as if nothing had happened".
+| {तुम ऐसे देख रहे हो जैसे भूत देखा हो} | You look as if you'd seen a ghost |
+| {मानो वक़्त थम गया हो} | As if time had stopped |
+| {वो ऐसे बोलता है जैसे राजा हो} | He talks as if he were a king |
+@g jaisa: like
+{तुम जैसा दोस्त} "a friend like you". It bends: {तुम जैसी लड़की}, {तुम जैसे लोग}. Before "jaisa", {मैं} becomes {मुझ}: {मुझ जैसा}.
+@s
+वो ऐसे बैठा था जैसे कुछ हुआ ही न हो। = He sat there as if nothing had happened.
+तुम जैसा दोस्त कहाँ मिलेगा? = Where would I find a friend like you?
+तुम ऐसे देख रहे हो जैसे भूत देखा हो। = You look as if you'd seen a ghost.
+मानो वक़्त थम गया हो। = It was as if time had stopped.
+वो हूबहू अपनी माँ जैसी दिखती है। = She looks exactly like her mother.
+मुझ जैसे लोग यहाँ नहीं आते। = People like me don't come here.
+ऐसे मत बोलो जैसे मुझे जानते ही नहीं। = Don't talk as if you didn't even know me.
+उसकी बात दिल में चुभ गई। = What he said stung my heart.
+खेत सोने जैसे चमक रहे हैं। = The fields are shining like gold.
+शक्ल से भोला लगता है, है नहीं। = He looks innocent, but he isn't.
+जैसे-तैसे हम घर पहुँचे। = Somehow or other we got home.
+जैसा देस, वैसा भेस। = When in Rome, do as the Romans do.
+@d Mustard fields | Yellow mustard to the horizon. The jeep has died, and Kabir and Zoya are walking ahead of the others.
+Zoya: ऐसा लग रहा है जैसे हम किसी फ़िल्म में हों। = It feels as if we were in some film.
+Kabir: सरसों के खेत, हवा, और तुम। बस दुपट्टा लहराना बाक़ी है। = Mustard fields, wind, and you. All that's missing is a fluttering dupatta.
+Zoya: तुम ऐसे चल रहे हो जैसे काँटों पर चल रहे हो। = You're walking as if you were walking on thorns.
+Kabir: नए जूते हैं। सिमरन ने कहा था कि हीरो जैसे दिखते हैं। = They're new shoes. Simran said they look like a hero's.
+Zoya: सिमरन कौन? = Simran who?
+Kabir: सरदार जी की पोती। तुम्हारी आवाज़ बदल क्यों गई? = Sardar ji's granddaughter. Why has your voice changed?
+Zoya: नहीं तो। मुझे क्या? = It hasn't. What do I care?
+Kabir: तुम ऐसे बोल रही हो जैसे जल रही हो। = You sound as if you were jealous.
+Zoya: और तुम ऐसे मुस्कुरा रहे हो जैसे लॉटरी लगी हो! = And you're smiling as if you'd won the lottery!
+Bunty: भैया! दीदी! जीप चल गई! …क्या हुआ? सन्नाटा क्यों है? = Bhaiya! Didi! The jeep's running! …What happened? Why the silence?
+Kabir: कुछ नहीं। = Nothing.
+Bunty: कुछ नहीं? चेहरे ऐसे हैं मानो आग लगी हो! = Nothing? Your faces look as if there were a fire!
+@q Why is Zoya upset? | She is jealous of Simran | The jeep broke down | Her shoes hurt
+@q What does Kabir say is missing from the film scene? | A fluttering dupatta | Rain | Music
+@t आप किस जैसे दिखते हैं? = Who do you look like? > लोग कहते हैं कि मैं हूबहू अपने पिता [जैसा दिखता हूँ|जैसी दिखती हूँ]। हमारी हँसी भी एक जैसी है। = People say I look exactly like my father. Our laugh is the same too.
+@t कोई अजीब सपना सुनाइए। = Describe a strange dream. > ऐसा लगा जैसे मैं उड़ [रहा हूँ|रही हूँ]। नीचे शहर इतना छोटा था मानो खिलौना हो। = It felt as if I was flying. Below, the city was as small as a toy.
+
+#L No matter what | Say "whoever", "however much" and "even if"
+@w
+चाहे = whether, no matter
+भले ही = even if, although
+जो भी = whatever, whoever
+जहाँ भी = wherever
+जितना भी = however much
+हरगिज़ नहीं = never ever, on no account
+क़सम/f = oath
+वचन/m = solemn promise, word
+ज़िद/f = stubbornness, insistence
+मूँछ/f = moustache
+हुक्का/m = hookah
+चारपाई/f = string bed
+अड़ जाना = to dig one's heels in
+झुकना = to bend, bow, give in
+मुक़ाबला/m = contest, match
+इनकार/m = refusal
+@g Whatever, wherever, however
+Add {भी} to a jo-word: {जो भी}, {जब भी}, {जहाँ भी}, {जैसे भी}. The verb usually goes into the "may" form when it's open: {जो भी हो}, "whatever it may be".
+@g Even if
+| {चाहे कुछ भी हो जाए} | No matter what happens |
+| {चाहे तुम मानो या न मानो} | Whether you believe it or not |
+| {भले ही देर लगे} | Even if it takes time |
+| {कितना भी महँगा हो} | However expensive it is |
+Often answered with {पर}, {फिर भी} or {तो भी}.
+@s
+चाहे कुछ भी हो जाए, मैं [आऊँगा|आऊँगी]। = I'll come no matter what happens.
+जो भी हो, सच बताओ। = Whatever it is, tell the truth.
+जब भी समय मिले, आ जाना। = Come over whenever you find time.
+तुम जहाँ भी जाओगे, मैं साथ [चलूँगा|चलूँगी]। = Wherever you go, I'll come along.
+भले ही वो अमीर हो, ख़ुश नहीं है। = Even if he's rich, he isn't happy.
+चाय हो या कॉफ़ी, मुझे दोनों चलेंगी। = Tea or coffee, both work for me.
+कितनी भी कोशिश करो, वो नहीं मानेगा। = However hard you try, he won't agree.
+मैं हरगिज़ नहीं [जाऊँगा|जाऊँगी]! = There's no way I'm going!
+चाहे मानो या न मानो, ये सच है। = Believe it or not, this is true.
+जैसे भी हो, काम पूरा करना है। = The work has to be finished one way or another.
+वो अपनी ज़िद पर अड़ गया। = He dug his heels in.
+मैंने वचन दिया है। = I've given my word.
+@d Tau says no | A farmyard in Haryana. Tau sits on a string bed with a hookah and a moustache you could hang washing on.
+Tau: ना। चाहे कुछ भी हो जाए, पन्ना कोनी दूँ। = No. No matter what happens, I won't give the page.
+Zoya: ताऊ जी, जो भी आप कहेंगे, हम करेंगे। = Tau ji, whatever you say, we'll do.
+Tau: जो भी? = Whatever?
+Bunty: दीदी, ऐसा कभी मत बोलो! = Didi, never say that!
+Tau: तो मुक़ाबला होगा। जो भी मेरी भैंस का दूध निकालेगा, पन्ना उसका। = Then there'll be a contest. Whoever milks my buffalo gets the page.
+Kabir: बस इतना ही? मैं करूँगा, भले ही मैंने कभी भैंस को छुआ तक नहीं। = Is that all? I'll do it, even if I've never so much as touched a buffalo.
+Tau: कितना भी ज़ोर लगा ले, रानी नहीं मानेगी। वो शहर वालों को पहचानती है। = However hard you try, Rani won't agree. She can tell city people.
+Kabir: रानी जी, नमस्ते… आह! मेरा पैर! = Rani ji, hello… ah! My foot!
+Dadi: हटो सब। जहाँ भी शहर वाले फँसते हैं, दादी को ही आना पड़ता है। = Move, all of you. Wherever city people get stuck, it's Dadi who has to come.
+Tau: अरे वाह! बाल्टी भर दी! जी, आप किस गाँव की हैं? = Oh, wow! You've filled the bucket! Madam, which village are you from?
+Dadi: गाँव कोई भी हो, हाथ वही रहते हैं। पन्ना दीजिए। = Whatever the village, the hands stay the same. Give us the page.
+@q What is Tau's challenge? | Milking his buffalo | A wrestling match | Smoking the hookah
+@q Who wins it? | Dadi | Kabir | Bunty
+@t ऐसा क्या है जो आप हर हाल में करेंगे? = What will you do no matter what? > चाहे कितना भी समय लगे, मैं हिंदी ज़रूर [सीखूँगा|सीखूँगी]। भले ही ग़लतियाँ हों, मैं बोलना बंद नहीं [करूँगा|करूँगी]। = However long it takes, I'll definitely learn Hindi. Even if there are mistakes, I won't stop speaking.
+@t आप कहाँ घूमना चाहते हैं? = Where do you want to travel? > जहाँ भी पहाड़ हों, मुझे अच्छा लगता है। चाहे भारत हो या नेपाल, बस हवा साफ़ हो। = I like anywhere there are mountains. Whether it's India or Nepal, as long as the air is clean.
+
+#L Because, so that, or else | Join causes, purposes and consequences
+@w
+ताकि = so that
+वरना = otherwise, or else
+नहीं तो = or else, if not
+इसीलिए = that's exactly why
+के चलते = owing to
+के मारे = out of (fear, joy)
+बजाय/f = instead (of)
+बजाय इसके कि = instead of (doing)
+मक़सद/m = purpose, aim
+अंजाम/m = outcome, consequence
+सबब/m = cause, reason (Urdu)
+क़ाबिल = capable, worthy
+लायक़ = fit for, worthy of
+पछताना = to regret
+झगड़ना = to quarrel
+मनाना = to persuade; to celebrate
+@g Purpose and consequence
+| {ताकि} | so that + "may" form |
+| {वरना} / {नहीं तो} | or else |
+| {इसलिए कि} | because, for the reason that |
+| {ख़ुशी के मारे} | out of sheer joy |
+| {के बजाय} | instead of |
+{धीरे बोलो ताकि कोई सुने नहीं}, "speak softly so that nobody hears".
+@g Worth doing
+The -ne form plus {लायक़}: {देखने लायक़ फ़िल्म}, "a film worth watching". {भरोसे के क़ाबिल}, "worthy of trust".
+@s
+धीरे बोलो ताकि बच्चा न जागे। = Speak softly so the baby doesn't wake.
+जल्दी करो, वरना ट्रेन छूट जाएगी। = Hurry, or we'll miss the train.
+डर के मारे उसका बुरा हाल था। = He was in a terrible state from fear.
+इसीलिए तो मैं आपके पास [आया|आई] हूँ। = That's exactly why I've come to you.
+लड़ने के बजाय बात करो। = Talk instead of fighting.
+ये जगह देखने लायक़ है। = This place is worth seeing.
+बारिश के चलते मैच रद्द हो गया। = The match was cancelled owing to rain.
+बाद में पछताओगे। = You'll regret it later.
+वो भरोसे के क़ाबिल नहीं है। = He isn't worthy of trust.
+नोट लिख लो ताकि भूलो नहीं। = Write a note so you don't forget.
+ज़ोया को मनाओ, नहीं तो वो चली जाएगी। = Talk Zoya round, or else she'll leave.
+इसका अंजाम बुरा होगा। = This will end badly.
+@d The quarrel | A roadside dhaba at midnight. Zoya wants to turn back. Kabir finally loses his temper.
+Zoya: हम तीन शहर घूम चुके हैं और हर जगह बस एक पर्ची! इसीलिए मैं कहती हूँ, वापस चलते हैं। = We've been round three cities and everywhere there's just a slip of paper! That's why I say let's go back.
+Kabir: वापस? अधूरी कहानी छोड़कर? = Back? Leaving the story unfinished?
+Zoya: मैंने लंदन छोड़ा ताकि कुछ बना सकूँ, पर्चियाँ जमा करने के लिए नहीं! = I left London so that I could make something, not to collect slips of paper!
+Kabir: तो बनाओ! बजाय इसके कि हर बार डरकर भागो। = Then make it! Instead of getting scared and running every time.
+Zoya: मैं भागती हूँ? = I run?
+Kabir: हाँ। जब भी कुछ सच होने लगता है, तुम सामान बाँधने लगती हो। = Yes. Whenever something starts to become real, you start packing.
+Bunty: भैया, बस करो, वरना बाद में पछताओगे। = Bhaiya, enough, or you'll regret it later.
+Zoya: नहीं बंटी, बोलने दो इसे। = No Bunty, let him speak.
+Kabir: मैं ये इसलिए कह रहा हूँ क्योंकि… छोड़ो। तुम सुनने के मूड में नहीं हो। = I'm saying this because… forget it. You're in no mood to listen.
+Dadi: ग़ुस्से के मारे दोनों अंधे हो। खाना खाओ, फिर झगड़ना। = You're both blind with anger. Eat, then quarrel.
+Zoya: मुझे भूख नहीं है। मैं जीप में बैठी हूँ। = I'm not hungry. I'll be sitting in the jeep.
+Dadi: कबीर, जा मना उसे। नहीं तो कल तू अकेला ही चलाएगा फ़िल्म। = Kabir, go and win her round. Or else tomorrow you'll be running the film alone.
+@q What does Kabir accuse Zoya of? | Running whenever things get real | Losing the letters | Lying about London
+@q What does Dadi tell Kabir to do? | Go and make up with Zoya | Eat first | Drive home
+@t आप रोज़ अभ्यास क्यों करते हैं? = Why do you practise every day? > मैं रोज़ अभ्यास [करता हूँ|करती हूँ] ताकि बिना डरे बोल [सकूँ|सकूँ]। नहीं तो एक हफ़्ते में सब भूल [जाऊँगा|जाऊँगी]। = I practise every day so that I can speak without fear. Otherwise I'd forget it all in a week.
+@t कोई जगह बताइए जो देखने लायक़ हो। = Name a place worth seeing. > लखनऊ देखने लायक़ है। वहाँ जल्दी करने के बजाय आराम से घूमना चाहिए, और कबाब ज़रूर खाने चाहिए। = Lucknow is worth seeing. You should wander slowly there instead of rushing, and you must eat the kebabs.
+
+#L And then he says… | Tell a joke or a story so that people lean in
+@w
+चुटकुला/m = joke
+क़िस्सा/m = anecdote, tale
+सुनाना = to tell, recite
+मरीज़/m = patient
+कंजूस/m = miser
+भोंदू/m = simpleton
+हाज़िरजवाब = quick-witted
+ठहाका/m = roar of laughter
+लोटपोट होना = to roll about laughing
+पंचलाइन/f = punchline
+टाइमिंग/f = timing
+नक़ल/f = imitation, copy
+बातूनी = talkative
+मज़ेदार = fun, enjoyable
+अचानक से = all of a sudden
+हुआ यूँ कि = what happened was
+@g Telling it live
+Hindi storytellers switch to the present, drop the subject, and keep saying {बोलता है}, "he says". {एक आदमी डॉक्टर के पास जाता है। बोलता है, …}. The jump to the present is what makes it feel live.
+@g The storyteller's kit
+| {हुआ यूँ कि …} | So what happened was … |
+| {मैं क्या देखता हूँ …} | And what do I see … |
+| {अब सुनो आगे} | Now listen to what's next |
+| {क़िस्मत देखो} | Just look at the luck |
+| {बस, फिर क्या था!} | Well, that was that! |
+@s
+एक चुटकुला सुनाऊँ? = Shall I tell a joke?
+हुआ यूँ कि मेरी ट्रेन छूट गई। = What happened was, I missed my train.
+एक आदमी डॉक्टर के पास जाता है। = A man goes to the doctor.
+मैं दरवाज़ा [खोलता|खोलती] हूँ, और सामने कौन? = I open the door, and who's standing there?
+अब सुनो आगे क्या हुआ। = Now listen to what happened next.
+बस, फिर क्या था! सब भागे। = Well, that was that! Everyone ran.
+हम हँसते-हँसते लोटपोट हो गए। = We rolled about laughing.
+तुम्हारी टाइमिंग बहुत ख़राब है। = Your timing is terrible.
+वो सबकी नक़ल उतारता है। = He does impressions of everyone.
+मज़ाक़ कर [रहा था|रही थी], बुरा मत मानो। = I was joking, don't take it badly.
+पंचलाइन तो बोलो! = Come on, say the punchline!
+वो बहुत कंजूस है, साँस भी गिनकर लेता है। = He's such a miser he counts even his breaths.
+@d Bunty saves the night | The jeep, two in the morning. Nobody has spoken for an hour. Bunty can't bear it.
+Bunty: एक चुटकुला सुनाऊँ? = Shall I tell a joke?
+Zoya: नहीं। = No.
+Bunty: ठीक है, सुनो। एक आदमी डॉक्टर के पास जाता है। बोलता है, डॉक्टर साहब, मैं सब भूल जाता हूँ। = OK, listen. A man goes to the doctor. He says, Doctor, I forget everything.
+Bunty: डॉक्टर पूछता है, कब से? = The doctor asks, since when?
+Bunty: आदमी बोलता है… अरे, क्या बोलता है… = The man says… oh, what does he say…
+Kabir: तू पंचलाइन भूल गया? = You've forgotten the punchline?
+Bunty: नहीं! यही तो पंचलाइन है! आदमी बोलता है, "क्या कब से?" = No! That is the punchline! The man says, "Since when what?"
+Zoya: …हा! हा हा हा! = …Ha! Ha ha ha!
+Kabir: ये तो बिलकुल बेकार चुटकुला था। तुम हँस क्यों रही हो? = That was a completely useless joke. Why are you laughing?
+Zoya: क्योंकि तुम्हारा चेहरा… तुम भी हँस रहे हो! = Because your face… you're laughing too!
+Kabir: ज़ोया, माफ़ करना। मुझे ऐसे नहीं बोलना चाहिए था। = Zoya, I'm sorry. I shouldn't have talked like that.
+Zoya: नहीं, तुम सही थे। मैं भागती हूँ। लेकिन इस बार नहीं। = No, you were right. I do run. But not this time.
+Dadi: शाबाश बंटी। अब कोई मुझे वो चुटकुला फिर से सुनाए। मैं सो रही थी। = Well done, Bunty. Now somebody tell me that joke again. I was asleep.
+@q What is the joke about? | A man who forgets everything | A miser | A buffalo
+@q What does Zoya admit? | That she runs away | That she hates jokes | That she lost the page
+@c Hindi jokes have stock characters: the miser, the forgetful husband, the clever schoolboy, the {कंजूस} shopkeeper. If someone says {पकाओ मत}, "don't cook me", your joke was bad.
+@t कोई मज़ेदार क़िस्सा सुनाइए। = Tell a funny story. > हुआ यूँ कि एक दिन मैं ग़लत बस में बैठ [गया|गई]। मैं क्या [देखता|देखती] हूँ, सब लोग शादी में जा रहे हैं! बस, फिर क्या था, मैंने भी खाना खाया। = What happened was, one day I got on the wrong bus. And what do I see, everyone is going to a wedding! Well, that was that, I ate too.
+@t आपका सबसे हाज़िरजवाब दोस्त कौन है? = Who is your most quick-witted friend? > मेरा एक दोस्त बहुत बातूनी है। वो सबकी नक़ल उतारता है और हम हँसते-हँसते लोटपोट हो जाते हैं। = One friend of mine is very talkative. He does impressions of everyone and we roll about laughing.

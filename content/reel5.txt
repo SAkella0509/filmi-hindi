@@ -1,0 +1,622 @@
+#R 5 | Filmi Hindi | Love, family honour, gangsters, courtrooms and songs. The Hindi films are made of.
+#L Ishq, pyaar, mohabbat | Understand romantic dialogue and its Urdu heart
+@w
+इश्क़/m = passionate love
+मोहब्बत/f = love (Urdu)
+आशिक़/m = lover, one madly in love
+दीवाना/m = crazy (in love)
+धड़कन/f = heartbeat
+जान/f = life; darling
+इज़हार/m = declaration (of love)
+इक़रार/m = saying yes, admission
+क़सम/f = oath, vow
+जुदाई/f = separation
+बेवफ़ा = unfaithful
+वफ़ा/f = loyalty, faithfulness
+तन्हाई/f = loneliness
+ख़्वाब/m = dream (poetic)
+नज़र/f = glance, sight
+ज़िंदगी भर = all life long
+क़बूल = accepted
+महबूब/m = beloved
+@g Hindi and Urdu, one spoken language
+Everyday Hindi and Urdu share their grammar and most daily words. When films turn romantic they reach for the Urdu side, so many ideas come in two outfits.
+| plain | filmi |
+| {प्यार} love | {इश्क़, मोहब्बत} |
+| {सपना} dream | {ख़्वाब} |
+| {दुनिया} world | {जहाँ, जहान} |
+| {इंतज़ार} waiting | {इंतज़ार} (already Urdu!) |
+| {मन} mind, heart | {दिल} |
+@g Three ways to say it
+{मैं तुमसे प्यार [करता|करती] हूँ।} I love you: direct and complete.
+{मुझे तुमसे प्यार हो गया है।} I've fallen in love with you: it **happened** to me.
+{मैं तुम्हारे बिना नहीं जी [सकता|सकती]।} I can't live without you: peak film.
+@s
+मुझे तुमसे प्यार हो गया है। = I have fallen in love with you.
+मैं तुम्हारे बिना नहीं जी [सकता|सकती]। = I can't live without you.
+तुम मेरी जान हो। = You are my life.
+वो उसके इश्क़ में दीवाना है। = He's crazy with love for her.
+मेरा दिल ज़ोर से धड़क रहा है। = My heart is beating hard.
+मैं ज़िंदगी भर तुम्हारा इंतज़ार [करूँगा|करूँगी]। = I'll wait for you my whole life.
+वो बेवफ़ा निकली। = She turned out to be unfaithful.
+पहली नज़र में प्यार हो गया। = It was love at first sight.
+तुम मेरे ख़्वाबों में आती हो। = You come into my dreams.
+क़सम खाओ कि तुम नहीं जाओगे। = Swear that you won't go.
+क्या तुम मुझसे शादी करोगी? = Will you marry me?
+प्यार किया नहीं जाता, हो जाता है। = You don't do love, it just happens.
+@d The projector light | Midnight. No reel, no hope, and an apology that is long overdue.
+Kabir: ज़ोया, रुको। मुझे माफ़ कर दो। मैंने तुम पर शक किया। = Zoya, wait. Forgive me. I doubted you.
+Zoya: तुमने मुझे “आप” कहा था। = You called me "aap".
+Kabir: मैं बेवक़ूफ़ हूँ। = I'm an idiot.
+Zoya: ये तो सबको पता है। = Well, everybody knows that.
+Kabir: मुझे कुछ और भी कहना है। हर बार कहने से पहले कोई न कोई आ जाता है। = There's something else I have to say. Every time, before I say it, someone or other shows up.
+Zoya: अभी तो कोई नहीं है। = There's nobody here now.
+Kabir: बचपन से मैं इस रोशनी में दूसरों का प्यार देख रहा हूँ। = Since childhood I've been watching other people's love in this light.
+Kabir: मैं सोचता था कि ये सब सिर्फ़ फ़िल्मों में होता है। = I used to think all that only happens in films.
+Zoya: और अब? = And now?
+Kabir: अब मुझे तुमसे प्यार हो गया है। = Now I've fallen in love with you.
+Zoya: इतनी देर लगा दी! मुझे तो उस छाते वाली रात से पता था। = You took so long! I've known since that umbrella night.
+Kabir: क्या! तो तुमने कुछ कहा क्यों नहीं? = What! Then why didn't you say anything?
+Zoya: मेरी हिंदी इतनी अच्छी नहीं थी। = My Hindi wasn't good enough.
+Kabir: और अब? = And now?
+Zoya: अब सुनो। मैं भी तुमसे प्यार करती हूँ। = Now listen. I love you too.
+@q Why does Kabir apologise? | He doubted Zoya | He lost the reel | He broke the projector
+@q Since when has Zoya known? | The night with the umbrella | The first day | The wedding day
+@t प्यार क्या है? = What is love? > प्यार वो है जब किसी की ख़ुशी आपकी ख़ुशी बन जाती है। = Love is when someone's happiness becomes your happiness.
+@t अपने प्यार का इज़हार कीजिए। = Declare your love, film style. > जब से तुम्हें देखा है, मुझे नींद नहीं आती। मैं तुम्हारे बिना नहीं जी [सकता|सकती]। = Since I saw you, I can't sleep. I can't live without you.
+
+#L What will people say? | Follow family drama: honour, duty and marriage
+@w
+ख़ानदान/m = family line, clan
+इज़्ज़त/f = honour, respect
+रिश्ता/m = relationship; marriage proposal
+संस्कार/m = values, good upbringing
+परंपरा/f = tradition
+ज़िम्मेदारी/f = responsibility
+बहू/f = daughter-in-law
+दामाद/m = son-in-law
+सास/f = mother-in-law
+ससुर/m = father-in-law
+ख़िलाफ़ = against
+क़र्ज़/m = debt
+औलाद/f = offspring
+नालायक़ = good-for-nothing
+एहसान/m = favour, kindness
+मंज़ूर = approved, accepted
+पालना = to raise, bring up
+घर बसाना = to settle down, start a family
+@g The drama toolkit
+Some lines come back in every family film.
+- {लोग क्या कहेंगे?} What will people say?
+- {ये शादी नहीं हो सकती!} This wedding cannot happen!
+- {निकल जाओ मेरे घर से!} Get out of my house!
+- {ये रिश्ता मुझे मंज़ूर नहीं।} I don't approve of this match.
+- {आज से तुम मेरे लिए मर गए।} From today you're dead to me.
+@g Verbs first for force
+Angry Hindi throws the verb to the front: {निकल जाओ मेरे घर से!} instead of {मेरे घर से निकल जाओ}. When a character is furious, tender or poetic, expect the word order to break.
+@s
+लोग क्या कहेंगे? = What will people say?
+ये शादी नहीं हो सकती! = This wedding cannot happen!
+निकल जाओ मेरे घर से! = Get out of my house!
+ये हमारी इज़्ज़त का सवाल है। = It's a question of our honour.
+मुझे ये रिश्ता मंज़ूर नहीं है। = I don't approve of this match.
+मैं अपने परिवार के ख़िलाफ़ नहीं जा [सकता|सकती]। = I can't go against my family.
+तुमने ख़ानदान का नाम मिट्टी में मिला दिया। = You've dragged the family name through the mud.
+माँ-बाप का क़र्ज़ कोई नहीं चुका सकता। = Nobody can repay the debt they owe their parents.
+उसके लिए एक अच्छा रिश्ता आया है। = A good marriage proposal has come for her.
+मैंने तुम्हें इसी दिन के लिए पाला था? = Is this what I raised you for?
+हमारे भी कुछ संस्कार हैं। = We too have some values.
+मुझ पर एक एहसान करो। = Do me a favour.
+@d Papa from Delhi | Kabir's father, Mahesh, gets off the night train with a leather folder.
+Mahesh: ये मैं क्या सुन रहा हूँ, कबीर? कोर्ट? पुलिस? = What's this I'm hearing, Kabir? Court? Police?
+Kabir: पापा, हम सिनेमा बचा रहे हैं। = Papa, we're saving the cinema.
+Mahesh: कौन सा सिनेमा? टूटी कुर्सियाँ और चूहे? लोग हँस रहे हैं हम पर! = What cinema? Broken chairs and mice? People are laughing at us!
+Dadi: महेश, ये तुम्हारे पिता की इज़्ज़त है। = Mahesh, this is your father's honour.
+Mahesh: माँ, इज़्ज़त से घर नहीं चलता। मैंने राणा से बात कर ली है। = Ma, honour doesn't run a household. I've spoken to Rana.
+Kabir: आपने क्या किया? = You did what?
+Mahesh: वो अच्छे पैसे दे रहा है। और दिल्ली में तुम्हारे लिए एक रिश्ता भी आया है। = He's paying good money. And a proposal has come for you in Delhi.
+Kabir: मुझे मंज़ूर नहीं है। न सौदा, न शादी। = I don't accept. Neither the deal nor the marriage.
+Mahesh: ये लड़की है इसकी वजह? जिसका न घर का पता, न ख़ानदान का? = Is this girl the reason? With no known home, no known family?
+Dadi: बस, महेश! ये नूर की नातिन है। = Enough, Mahesh! She is Noor's granddaughter.
+Dadi: अगर नूर आग में वापस न आती, तो न मैं होती, न तुम। = If Noor hadn't come back into the fire, there'd be no me, and no you.
+Mahesh: …माँ, आपने ये कभी बताया क्यों नहीं? = …Ma, why did you never tell this?
+Dadi: तुमने भी कभी नहीं पूछा। = You never asked either.
+@q What has Mahesh discussed with Rana? | Selling the cinema | Marrying off Zoya | Finding the reel
+@q What makes him go quiet? | Learning that Noor saved his mother | Seeing the police | The price
+@t आपके परिवार की सबसे अच्छी बात क्या है? = What is the best thing about your family? > हम झगड़ा करते हैं, लेकिन मुश्किल समय में सब साथ होते हैं। = We fight, but in hard times everyone is together.
+@t क्या माँ-बाप को शादी का फ़ैसला करना चाहिए? = Should parents decide on marriage? > मुझे लगता है कि फ़ैसला अपना होना चाहिए, लेकिन परिवार की राय भी ज़रूरी है। = I think the decision should be one's own, but the family's opinion matters too.
+
+#L The underworld | Follow gangsters, police and heists
+@w
+गुंडा/m = thug
+गुंडागर्दी/f = thuggery
+बदला/m = revenge
+ख़ून/m = blood, murder
+क़ातिल/m = murderer
+गोली/f = bullet; pill
+बंदूक़/f = gun
+हथियार/m = weapon
+फ़िरौती/f = ransom
+अपहरण/m = kidnapping
+सुपारी/f = contract killing (literally betel nut)
+मुजरिम/m = criminal
+हवालात/f = police lock-up
+थाना/m = police station
+इंस्पेक्टर/m = inspector
+भेस/m = disguise
+पर्दाफ़ाश/m = exposure (of a crime)
+साज़िश/f = conspiracy
+आदेश/m = order
+@g Police-station Hindi
+- {हाथ ऊपर!} Hands up!
+- {कोई हिलेगा नहीं!} Nobody move!
+- {तुम्हें चारों तरफ़ से घेर लिया गया है।} You are surrounded on all sides.
+- {क़ानून के हाथ लंबे होते हैं।} The law has long arms.
+Notice the future used as an order: {तुम यहीं रहोगे}, you **will** stay right here.
+@g Threat grammar
+Threats love the bare future plus {दूँगा}: {मार दूँगा, तोड़ दूँगा, देख लूँगा}. The last one, {मैं तुझे देख [लूँगा|लूँगी]}, literally "I'll see you", means "I'll get you for this".
+@s
+हाथ ऊपर करो! = Hands up!
+कोई अपनी जगह से नहीं हिलेगा! = Nobody moves from their place!
+मैं तुझे छोड़ूँगा नहीं! = I won't spare you!
+उसने अपने भाई का बदला लिया। = He took revenge for his brother.
+इस साज़िश के पीछे कौन है? = Who is behind this conspiracy?
+पुलिस ने तुम्हें चारों तरफ़ से घेर लिया है। = The police have surrounded you on all sides.
+गोली चलने की आवाज़ आई। = There was the sound of a gunshot.
+उसका ख़ून किसने किया? = Who murdered him?
+बच्चे का अपहरण हो गया है। = The child has been kidnapped.
+मैं तुझे देख लूँगा! = I'll get you for this!
+थाने चलो! = Come to the police station!
+क़ानून से कोई नहीं बच सकता। = Nobody can escape the law.
+@d Agent Bunty | Bunty puts on sunglasses and a fake moustache and walks into Rana's warehouse.
+Tiger: रुक! कौन है बे? = Halt! Who the hell are you?
+Bunty: मैं… बिल्ला। दुबई वाला। = I'm… Billa. From Dubai.
+Tiger: कभी नाम नहीं सुना। = Never heard the name.
+Bunty: अच्छे क़ातिल का नाम कोई नहीं सुनता। = Nobody ever hears a good killer's name.
+Tiger: …बात तो सही है। बैठ। चाय पिएगा? = …Fair point. Sit. Will you have tea?
+Bunty: दो चम्मच चीनी। तो, मालिक का नया माल कहाँ है? = Two spoons of sugar. So, where's the boss's new stuff?
+Tiger: कौन सा? वो फ़िल्म का डिब्बा? अंदर अलमारी में है। = Which? That film tin? It's in the cupboard inside.
+Bunty: हम्म। उसे जलाया क्यों नहीं? = Hmm. Why hasn't it been burnt?
+Tiger: मालिक ने कहा है, कल। अपने हाथ से जलाएँगे। = The boss said tomorrow. He'll burn it with his own hands.
+Tiger: एक मिनट… तेरी मूँछ गिर रही है। = Hang on… your moustache is falling off.
+Bunty: ये… दुबई का फ़ैशन है। = This is… Dubai fashion.
+Tiger: पकड़ो इसे! = Grab him!
+Bunty: बचाओ! कबीर! दादी! कोई तो बचाओ! = Help! Kabir! Dadi! Somebody save me!
+@q Where is the reel? | In a cupboard at the warehouse | In Dubai | Already burnt
+@q What gives Bunty away? | His moustache falls off | His phone rings | He asks for tea
+@c {बे}, {अबे} and {साला} are rough. You need to recognise them in gangster films, but don't use them with people you've just met.
+@t कोई आपका फ़ोन चुराकर भाग रहा है! = Someone's running off with your phone! > चोर! चोर! पकड़ो उसे! कोई पुलिस को बुलाओ! = Thief! Thief! Catch him! Someone call the police!
+@t एक चोर की कहानी सुनाइए। = Tell the story of a thief. > एक चोर रात को एक घर में आया, लेकिन वहाँ सोफ़े पर सो गया। सुबह पुलिस ने उसे जगाया। = One night a thief came into a house, but he fell asleep on the sofa there. In the morning the police woke him.
+
+#L Order, order! | Survive a courtroom scene
+@w
+अदालत/f = court
+जज/m = judge
+मुक़दमा/m = court case
+गवाह/m = witness
+सबूत/m = proof, evidence
+बयान/m = statement
+इंसाफ़/m = justice
+न्याय/m = justice (formal)
+बेगुनाह = innocent
+गुनाह/m = crime, sin
+सज़ा/f = punishment
+उम्रक़ैद/f = life imprisonment
+आरोप/m = charge, accusation
+मुवक्किल/m = client
+तारीख़/f = date
+आपत्ति/f = objection
+साबित करना = to prove
+पेश करना = to present
+@g Courtroom Hindi mixes two registers
+Lawyers in films switch between Urdu words ({गवाह, मुक़दमा, बेगुनाह}) and formal Sanskrit-based Hindi ({न्याय, आरोप, आपत्ति}), and add English on top: {मी लॉर्ड} (My Lord), {ऑब्जेक्शन}.
+@g The formal passive
+Official language avoids saying who does things. Past form + {जाता है} or {जाए}.
+{गवाह को पेश किया जाए।} Let the witness be presented.
+{सज़ा सुनाई जाती है।} The sentence is pronounced.
+{आपको रिहा किया जाता है।} You are released.
+@s
+गवाह को पेश किया जाए। = Let the witness be presented.
+मैं जो कहूँगा, सच कहूँगा। = What I say will be the truth. (a man's oath)
+मेरे मुवक्किल बेगुनाह हैं। = My client is innocent.
+क्या आपके पास कोई सबूत है? = Do you have any proof?
+ये आरोप झूठे हैं। = These charges are false.
+हमें इंसाफ़ चाहिए! = We want justice!
+अगली तारीख़ बीस मार्च है। = The next date is the twentieth of March.
+अदालत ने उसे उम्रक़ैद की सज़ा दी। = The court gave him life imprisonment.
+आपने उस रात क्या देखा? = What did you see that night?
+गवाह झूठ बोल रहा है। = The witness is lying.
+अदालत का फ़ैसला कल आएगा। = The court's verdict will come tomorrow.
+मैं साबित [करूँगा|करूँगी] कि ये काग़ज़ नक़ली हैं। = I will prove that these papers are fake.
+@d The first hearing | Rana's lawyer wears a gold watch. Meera carries a torn file and no reel.
+Judge: मुक़दमा शुरू किया जाए। = Let the case begin.
+Lawyer: माननीय जज साहब, ये ज़मीन मेरे मुवक्किल की है। ये रहे काग़ज़। = Honourable judge, this land belongs to my client. Here are the papers.
+Meera: आपत्ति! ये काग़ज़ नक़ली हैं। = Objection! These papers are fake.
+Judge: क्या आप ये साबित कर सकती हैं? = Can you prove it?
+Meera: मैं गवाह के रूप में श्री डिसूज़ा को पेश करना चाहती हूँ। = I wish to present Mr D'Souza as a witness.
+D'Souza: मैं उस रात वहाँ था। मैंने आग देखी थी। = I was there that night. I saw the fire.
+Lawyer: आपकी उम्र क्या है, डिसूज़ा साहब? = What is your age, Mr D'Souza?
+D'Souza: चौरासी साल। = Eighty-four.
+Lawyer: और आप चश्मा कब से पहनते हैं? = And since when have you worn glasses?
+D'Souza: …बचपन से। = …Since childhood.
+Lawyer: जज साहब, साठ साल पुरानी याद को सबूत नहीं कहा जा सकता। = Your Honour, a sixty-year-old memory cannot be called evidence.
+Meera: हमारे पास एक फ़िल्म है! उसमें सब रिकॉर्ड है! = We have a film! Everything is recorded in it!
+Judge: तो पेश कीजिए। = Then present it.
+Meera: वो… चोरी हो गई है। = It… has been stolen.
+Judge: आपको तीन दिन दिए जाते हैं। उसके बाद फ़ैसला होगा। = You are given three days. After that there will be a verdict.
+@q How does Rana's lawyer discredit D'Souza? | His age and eyesight | His criminal record | His accent
+@q How long does the judge give them? | Three days | Thirty days | One week
+@t गवाह बनिए। आपने उस रात क्या देखा? = Be the witness. What did you see that night? > मैं सड़क पर [चल रहा था|चल रही थी]। अचानक एक आदमी घर से भागा। उसके हाथ में एक बैग था। = I was walking in the street. Suddenly a man ran out of the house. He had a bag in his hand.
+@t क्या सबको इंसाफ़ मिलता है? = Does everyone get justice? > नहीं, हमेशा नहीं। कभी कभी बहुत देर लगती है। = No, not always. Sometimes it takes very long.
+
+#L Mumbai street style | Decode tapori slang and comedy
+@w
+अपुन = I, me (Mumbai slang)
+बोले तो = I mean, that is
+भिड़ू/m = buddy (Mumbai slang)
+झकास = awesome (Mumbai slang)
+मस्त = great, cool
+बिंदास = carefree, bold
+वाट लगना = to be ruined, screwed
+पंगा/m = trouble, a fight
+टपोरी/m = street rogue
+चिल्लर/f = loose change; small fry
+खिसकना = to slip away
+कल्टी मारना = to scram (slang)
+फटाफट = double quick
+लफड़ा/m = mess, trouble (slang)
+टेंशन/f = stress
+ढक्कन/m = idiot (literally lid)
+रापचिक = stunning (Mumbai slang)
+उल्लू/m = owl; fool
+@g Bambaiyya, the Mumbai mix
+Mumbai Hindi borrows from Marathi, Gujarati and English and ignores a few rules on purpose.
+| street | standard |
+| {अपुन को मालूम है} | {मुझे मालूम है} |
+| {तेरे को क्या चाहिए?} | {तुझे क्या चाहिए?} |
+| {मेरे को जाने का है} | {मुझे जाना है} |
+| {क्या बोलता है, भिड़ू?} | {क्या कहते हो, दोस्त?} |
+Understand it, enjoy it, but speak the standard until you can do it with a straight face.
+@g Friendly insults
+Hindi friends insult each other lovingly: {उल्लू} (owl), {गधा} (donkey), {ढक्कन} (lid), {नमूना} (specimen). In India an owl is foolish, not wise.
+@s
+अपुन को सब मालूम है। = I know everything. (slang)
+टेंशन मत ले, यार। = Don't stress, mate.
+क्या मस्त फ़िल्म थी! = What a great film that was!
+अपनी तो वाट लग गई! = We're so screwed!
+मुझसे पंगा मत लेना। = Don't mess with me.
+तेरे को क्या चाहिए? = What do you want? (slang)
+फटाफट काम ख़त्म करो। = Finish the work double quick.
+तुम मुझे उल्लू बना रहे हो? = Are you making a fool of me?
+यहाँ से खिसक लो। = Slip away from here.
+ये क्या लफड़ा है? = What's this mess?
+वो बड़ी बिंदास लड़की है। = She's a very free-spirited girl.
+बोले तो एकदम झकास! = I mean, absolutely awesome!
+@d Tied to a chair | In the warehouse Bunty sits tied up. Tiger plays guard and is bored.
+Bunty: भाई, एक बात बोलूँ? = Brother, can I say something?
+Tiger: अपुन को बात नहीं करने का है। = I ain't here to chat.
+Bunty: अपुन भी मुंबई का है, भिड़ू। = I'm from Mumbai too, buddy.
+Tiger: सच? कौन सा इलाक़ा? = Really? Which area?
+Bunty: रोशनी टॉकीज़ के पीछे। = Behind Roshni Talkies.
+Tiger: अरे! अपुन बचपन में उधर फ़िल्म देखता था! दादी के समोसे… बोले तो झकास! = Hey! I used to watch films there as a kid! Dadi's samosas… I mean, awesome!
+Bunty: तेरा मालिक वही सिनेमा गिराने वाला है। = Your boss is about to knock down that very cinema.
+Tiger: क्या बोलता है! = No way!
+Bunty: हाँ। और दादी सड़क पर आ जाएगी। = Yes. And Dadi will be out on the street.
+Tiger: ये तो लफड़ा हो गया। अपुन गुंडा है, लेकिन दिल का बुरा नहीं है। = Now that's a mess. I'm a thug, but I don't have a bad heart.
+Bunty: तो रस्सी खोल, डिब्बा दे, और कल्टी मार! = Then untie me, hand me the tin, and scram!
+Tiger: मालिक मेरी वाट लगा देगा। = The boss will finish me.
+Bunty: टेंशन मत ले। दादी को एक हीरो चाहिए। समोसे फ़्री। = Don't stress. Dadi needs a hero. Free samosas.
+Tiger: …चल, भिड़ू! फटाफट! = …Come on, buddy! Double quick!
+@q What wins Tiger over? | Childhood memories of the cinema | Money | A threat
+@q What does Tiger say about himself? | A thug, but not bad-hearted | A film star | Bunty's cousin
+@t दोस्त बहुत परेशान है। टपोरी स्टाइल में बोलिए। = A friend is stressed. Reply in tapori style. > टेंशन मत ले, भिड़ू! अपुन है ना! = Don't stress, buddy! I'm here, ain't I!
+@t एक मज़ेदार बात बताइए। = Tell us something funny. > एक बार मैंने अपना फ़ोन पूरे घर में ढूँढा। वो मेरे हाथ में था! = Once I searched the whole house for my phone. It was in my hand!
+
+#L Hinglish, yaar! | Handle modern Hindi that is half English
+@w
+कॉलेज/m = college
+एग्ज़ाम/m = exam
+पढ़ाई/f = studies
+सेटिंग/f = arrangement, inside deal
+पटाना = to win over, charm
+बोर होना = to be bored
+इग्नोर करना = to ignore
+मैनेज करना = to manage
+शेयर करना = to share
+वायरल होना = to go viral
+मुहिम/f = campaign
+विरोध/m = protest, opposition
+नारा/m = slogan
+युवा/m = young people, youth
+पोस्टर/m = poster
+समर्थन/m = support
+जमा करना = to collect, deposit
+असल में = actually, in fact
+वैसे भी = anyway, in any case
+@g English in, Hindi grammar out
+Modern Hindi swallows any English verb by adding {करना} (do) or {होना} (be): {कॉल करो}, {चेक कर लो}, {मैं कन्फ़्यूज़ हो [गया|गई]}, {डिलीट हो गया}. So if you're stuck, use the English word with {करना}. People really talk like this.
+@g English words get a gender too
+They usually copy a related Hindi word or the way they sound: {मेरी कार} (like {गाड़ी}), {मेरा फ़ोन}, {अच्छी फ़िल्म}, {नया पोस्टर}. English plurals often stay singular: {दो टिकट}.
+@s
+मुझे बाद में कॉल करना। = Call me later.
+मैं बहुत बोर हो [रहा|रही] हूँ। = I'm so bored.
+ये वीडियो वायरल हो गया है। = This video has gone viral.
+उसने मुझे इग्नोर कर दिया। = She ignored me.
+टेंशन मत लो, सब मैनेज हो जाएगा। = Don't stress, it'll all be managed.
+मेरा एग्ज़ाम बहुत बेकार गया। = My exam went terribly.
+असल में, मुझे कुछ बताना है। = Actually, I have to tell you something.
+चेक करके बताओ। = Check and tell me.
+प्लीज़, ये फ़ोटो शेयर करो। = Please share this photo.
+वैसे भी कोई नहीं आएगा। = Nobody will come anyway.
+वो उसे पटाने की कोशिश कर रहा है। = He's trying to charm her.
+हम इसका विरोध करेंगे। = We will oppose this.
+@d Save Roshni | Three college students show up with laptops, paint and a plan.
+Priya: हाय! हमने आपका सिनेमा इंस्टाग्राम पर देखा। सो कूल! = Hi! We saw your cinema on Instagram. So cool!
+Kabir: इंस्टाग्राम पर? हमने तो कुछ पोस्ट नहीं किया। = On Instagram? We didn't post anything.
+Dadi: मैंने किया। = I did.
+Kabir: दादी! आपको इंस्टाग्राम आता है? = Dadi! You know how to use Instagram?
+Dadi: मेरे दस हज़ार फ़ॉलोअर हैं, बेटा। = I have ten thousand followers, child.
+Arjun: दादी जी, हम एक मुहिम शुरू करना चाहते हैं। “रोशनी बचाओ”। = Dadi ji, we want to start a campaign. "Save Roshni".
+Priya: पोस्टर, वीडियो, सब हम मैनेज करेंगे। = Posters, videos, we'll manage it all.
+Zoya: और फ़िल्म? रील तो अभी तक नहीं मिली। = And the film? The reel still hasn't been found.
+Arjun: नौ रील हैं ना? ट्रेलर बनाओ! लोग ख़ुद पूछेंगे कि अंत में क्या हुआ। = There are nine reels, right? Make a trailer! People will ask for themselves what happened at the end.
+Zoya: ये तो… बहुत अच्छा आइडिया है! = That's… a very good idea!
+Priya: बस एक प्रॉब्लम है। नारा क्या होगा? = There's just one problem. What will the slogan be?
+Dadi: “रोशनी बुझने मत दो।” = "Don't let the light go out."
+Arjun: वाह दादी! गूज़बम्प्स! = Wow, Dadi! Goosebumps!
+@q Who put the cinema on Instagram? | Dadi | Priya | Zoya
+@q What will the students make from nine reels? | A trailer | A new ending | A documentary
+@t आप फ़ोन पर सबसे ज़्यादा क्या करते हैं? = What do you do most on your phone? > मैं दोस्तों को मैसेज [करता|करती] हूँ और वीडियो [देखता|देखती] हूँ। = I message friends and watch videos.
+@t क्या सोशल मीडिया अच्छा है या बुरा? = Is social media good or bad? > दोनों। ये लोगों को जोड़ता है, लेकिन समय भी बहुत लेता है। = Both. It connects people, but it also takes a lot of time.
+
+#L How songs talk | Unlock lyrics: poetic words and flipped order
+@w
+नैन/m = eyes (poetic)
+साजन/m = beloved (man)
+सजनी/f = beloved (woman)
+सनम/m = sweetheart
+पिया/m = beloved, darling
+जिया/m = heart (poetic)
+बादल/m = cloud
+चाँद/m = moon
+तारा/m = star
+हवा/f = wind, air
+आसमान/m = sky
+रुत/f = season (poetic)
+राह/f = path (poetic)
+बाँहें/f = arms, embrace
+ज़ुल्फ़/f = lock of hair
+संग = with (poetic)
+बिन = without (poetic)
+सावन/m = monsoon month
+होंठ/m = lips
+@g Song grammar in five moves
+- The verb goes anywhere: {आया है चाँद} instead of {चाँद आया है}.
+- Lovers are always {तू}: {तेरा, तेरी, तुझे, तुझसे}.
+- {में} and {से} get dropped or moved.
+- {है} disappears: {तू मेरी जान} (you [are] my life).
+- Short forms: {पे} for {पर}, {ना} for {नहीं}, {इक} for {एक}, {यूँ} (like this).
+@g Old verb forms you'll only meet in songs
+Folk-style songs use Braj and Awadhi forms: {आवे} for {आए}, {मोहे} for {मुझे}, {तोहे} for {तुझे}, {मोरा} for {मेरा}, {तोरे} for {तेरे}, {नाहीं} for {नहीं}. Know these six and old classics open up.
+@s
+तेरे बिन मैं कुछ भी नहीं। = Without you I am nothing.
+आसमान पे चाँद है, ज़मीन पे तू। = The moon is in the sky, and on earth, you.
+तेरे नैन कुछ कहते हैं। = Your eyes are saying something.
+चल मेरे संग, दूर कहीं। = Come with me, somewhere far away.
+दिल मेरा सुनता नहीं। = My heart won't listen.
+हवा में तेरी ख़ुशबू है। = Your scent is in the wind.
+सावन आया, तू ना आया। = The monsoon came, you did not.
+राह देखूँ तेरी, सारी रात। = I watch the road for you, all night long.
+मोहे नींद ना आवे। = Sleep won't come to me. (folk style)
+तारों से सजी है ये रात। = This night is decked with stars.
+आ जा मेरी बाँहों में। = Come into my arms.
+तू है तो मैं हूँ। = If you are, then I am.
+@d Noor's song | Zoya writes down her grandmother's song so the students can add subtitles. (An original song, written for this course.)
+Zoya: पहली लाइन सुनो। “रोशनी में मिले थे हम, रोशनी में खो गए।” = Listen to the first line. "In the light we met, in the light we were lost."
+Priya: मतलब? = Meaning?
+Zoya: “हम रोशनी में मिले थे।” गाने में शब्द उलटे हो जाते हैं। = "We had met in the light." In songs the words get flipped.
+Priya: और दूसरी? = And the second?
+Zoya: “चाँद भी था, तारे भी, बस तुम ही ना रहे।” = "The moon was there, the stars too, only you did not remain."
+Kabir: कितना दर्द है इसमें। = There's so much pain in it.
+Zoya: “साजन, तेरी राह पे, नैन मेरे सो गए।” = "Beloved, on your path, my eyes fell asleep."
+Kabir: मतलब वो इंतज़ार करते करते थक गई। = Meaning she grew tired from waiting and waiting.
+Zoya: रुको… ये गाना किसके लिए था? “साजन” कौन था? = Wait… who was this song for? Who was the "saajan"?
+D'Souza: अनवर साहब। स्टूडियो के मालिक। = Anwar sahab. The studio's owner.
+Zoya: नानी और अनवर साहब? = Nani and Anwar sahab?
+D'Souza: वो आग में नहीं बचे, बेटा। = He didn't survive the fire, child.
+Zoya: इसलिए वो कभी नहीं लौटीं… = That's why she never came back…
+@q Who was the song written for? | Anwar, the studio owner | Vikram | D'Souza
+@q Why did Noor never return? | The man she loved died there | She disliked films | She lost her voice
+@t आपका सबसे पसंदीदा गाना किसके बारे में है? = What is your favourite song about? > वो गाना प्यार के बारे में है। उसे सुनकर मुझे अपना बचपन याद आता है। = That song is about love. When I hear it I remember my childhood.
+@t चाँद के बारे में एक लाइन बोलिए। = Say one line about the moon. > चाँद दूर है, लेकिन तू पास है। = The moon is far, but you are near.
+
+#L Of kings and courts | Follow royal, historical Urdu
+@w
+बादशाह/m = emperor
+शहज़ादी/f = princess
+शहज़ादा/m = prince
+महल/m = palace
+हुक्म/m = command
+तख़्त/m = throne
+ताज/m = crown
+जंग/f = war
+तलवार/f = sword
+ग़ुलाम/m = slave, servant
+दरबार/m = royal court
+तशरीफ़/f = one's gracious presence
+हाज़िर = present, at your service
+बग़ावत/f = rebellion
+क़ैद/f = imprisonment
+गुस्ताख़ी/f = insolence
+आदाब = respectful greeting (Urdu)
+आपकी मर्ज़ी = as you wish
+@g Courtly politeness
+In a royal court nobody simply comes, sits or speaks.
+| plain | courtly |
+| {आइए} | {तशरीफ़ लाइए} |
+| {बैठिए} | {तशरीफ़ रखिए} |
+| {कहिए} | {फ़रमाइए} |
+| {मेरा घर} | {ग़रीबख़ाना} (my poor hut) |
+| {आपका घर} | {दौलतख़ाना} (your house of riches) |
+@g The -e- link
+Urdu joins two nouns with a small **-e-**: {दर्द-ए-दिल} (pain of heart), {जान-ए-मन} (life of my soul, darling), {मुग़ल-ए-आज़म} (the greatest of the Mughals). Kings say {हम} for "I".
+@s
+तशरीफ़ रखिए। = Please be seated. (courtly)
+हुक्म कीजिए। = Command me. (What can I do for you?)
+बादशाह सलामत! = Long live the emperor!
+ये गुस्ताख़ी माफ़ नहीं की जाएगी। = This insolence will not be forgiven.
+दरबार में हाज़िर हो! = Present yourself in court!
+उसे क़ैद कर लिया जाए। = Let him be imprisoned.
+शहज़ादी को एक ग़ुलाम से मोहब्बत हो गई। = The princess fell in love with a servant.
+हम जंग नहीं चाहते। = We do not want war.
+जैसी आपकी मर्ज़ी। = As you wish.
+तलवार से दिल नहीं जीते जाते। = Hearts are not won with swords.
+प्यार किया है, कोई चोरी नहीं की। = I have loved; I have not stolen anything.
+फ़रमाइए, क्या ख़िदमत करूँ? = Tell me, how may I serve you?
+@d The film within the film | The trailer shows a scene from the lost film. Noor plays a princess, facing the emperor.
+Emperor: शहज़ादी! हमने सुना है कि तुम एक ग़ुलाम से मिलती हो। = Princess! We have heard that you meet a servant.
+Princess: आपने सही सुना है, जहाँपनाह। = You have heard correctly, Your Majesty.
+Emperor: ये गुस्ताख़ी! तुम जानती हो इसकी सज़ा क्या है? = Such insolence! Do you know what the punishment for this is?
+Princess: जानती हूँ। मौत। = I know. Death.
+Emperor: फिर भी तुम्हारी आँखों में डर नहीं है? = And still there is no fear in your eyes?
+Princess: जिस दिल में मोहब्बत हो, उसमें डर के लिए जगह नहीं होती। = In a heart that holds love, there is no room for fear.
+Emperor: हम तुम्हें महल से निकाल देंगे! = We will cast you out of the palace!
+Princess: महल आपका है। आसमान तो सबका है। = The palace is yours. The sky belongs to everyone.
+Emperor: और अगर हम उसे मार डालें? = And what if we have him killed?
+Princess: तो मेरी जान भी ले लीजिए। आपका तख़्त बच जाएगा, आपकी बेटी नहीं। = Then take my life too. Your throne will be saved, but not your daughter.
+Emperor: …बेटी, तुम हमसे ज़्यादा बहादुर हो। = …Daughter, you are braver than we are.
+Princess: नहीं, अब्बा हुज़ूर। मैंने बस प्यार किया है। = No, honoured father. I have only loved.
+@q What is the princess accused of? | Loving a servant | Starting a war | Stealing the crown
+@q How does the emperor respond in the end? | He admires her courage | He kills the servant | He gives up the throne
+@c Kings and queens call themselves {हम} (we) with a plural verb. A snob in a modern film may do so too, and it always gets a laugh.
+@t आप बादशाह हैं। एक हुक्म दीजिए! = You are the emperor. Give a command! > आज से हर आदमी को रविवार के साथ सोमवार की भी छुट्टी दी जाए! = From today, let every person get Monday off as well as Sunday!
+@t मेहमान का स्वागत शाही अंदाज़ में कीजिए। = Welcome a guest in royal style. > आदाब! तशरीफ़ लाइए। फ़रमाइए, क्या पिएँगे? = Greetings! Do come in. Pray tell, what will you drink?
+
+#L Match of a lifetime | Cheer, pep-talk and follow sports and patriotic films
+@w
+देश/m = country
+टीम/f = team
+खिलाड़ी/m = player
+जीत/f = victory
+हार/f = defeat
+मुक़ाबला/m = contest, match
+मैदान/m = field, ground
+गेंद/f = ball
+बल्ला/m = bat
+हौसला/m = courage, morale
+जोश/m = passion, energy
+हिम्मत/f = courage
+शहीद/m = martyr
+सैनिक/m = soldier
+आज़ादी/f = freedom
+झंडा/m = flag
+गर्व/m = pride
+कप्तान/m = captain
+आख़िरी = last
+@g Pep-talk grammar
+Speeches use short, rhythmic parallels and questions.
+- **Not X, but Y**: {ये मैच नहीं, जंग है।} This isn't a match, it's a war.
+- **Neither … nor**: {न रुकेंगे, न झुकेंगे।} We will neither stop nor bow.
+- **Either … or**: {या तो जीतेंगे, या सीखेंगे।} Either we'll win or we'll learn.
+@g Shouting for someone
+{ज़िंदाबाद!} Long live! {मुर्दाबाद!} Down with! {शाबाश!} Bravo! {चक दे!} Go for it! (Punjabi)
+@s
+हिम्मत मत हारो! = Don't lose courage!
+ये मैच नहीं, जंग है। = This isn't a match, it's a war.
+हम न रुकेंगे, न झुकेंगे। = We will neither stop nor bow.
+मुझे तुम पर गर्व है। = I'm proud of you.
+जीत हमारी होगी! = Victory will be ours!
+शाबाश! बहुत अच्छा खेले। = Bravo! Well played.
+उसने देश के लिए जान दे दी। = He gave his life for the country.
+आख़िरी गेंद पर छह रन चाहिए। = Six runs are needed off the last ball.
+हार-जीत तो होती रहती है। = Winning and losing keep happening.
+डर के आगे जीत है। = Beyond fear lies victory.
+पूरी टीम ने जोश से खेला। = The whole team played with passion.
+आज नहीं तो कभी नहीं। = It's now or never.
+@d Roshni eleven | To win the neighbourhood's support, they play cricket against Rana's builders.
+Commentator: आख़िरी ओवर! रोशनी की टीम को दस रन चाहिए! = Last over! Team Roshni needs ten runs!
+Mahesh: सुनो सब लोग। वो बड़े हैं, तेज़ हैं। उनके जूते भी नए हैं। = Listen, everyone. They're bigger, they're faster. Even their shoes are new.
+Bunty: अंकल, ये हौसला बढ़ाने वाली बात है? = Uncle, is this supposed to raise our spirits?
+Mahesh: लेकिन वो पैसे के लिए खेल रहे हैं। हम अपने घर के लिए। = But they are playing for money. We're playing for our home.
+Kabir: पापा… आपने “हम” कहा। = Papa… you said "we".
+Mahesh: बल्ला पकड़ो, कबीर। आज नहीं तो कभी नहीं। = Take the bat, Kabir. It's now or never.
+Commentator: और ये चौका! अब दो गेंदों पर छह रन! = And that's a four! Now six runs off two balls!
+Zoya: ये “चौका” क्या होता है? = What's a "chauka"?
+Dadi: चुप रहो और चिल्लाओ! = Be quiet and shout!
+Commentator: कबीर आउट! अब आख़िरी खिलाड़ी… ये तो टाइगर है! = Kabir's out! Now the last player… it's Tiger!
+Bunty: टाइगर! राणा का गुंडा? हमारी टीम में? = Tiger! Rana's thug? On our team?
+Tiger: अपुन अब दादी की टीम में है, भिड़ू! = I'm on Dadi's team now, buddy!
+Commentator: गेंद हवा में… और छक्का! रोशनी जीत गई! = The ball's in the air… and it's a six! Roshni wins!
+@q What does Kabir notice in his father's speech? | He said "we" | He was crying | He spoke English
+@q Who hits the winning six? | Tiger | Kabir | Mahesh
+@t टीम को जोश दिलाइए! = Fire up the team! > दोस्तो, हम छोटे हैं लेकिन हमारा दिल बड़ा है। आज नहीं तो कभी नहीं! = Friends, we're small but our hearts are big. It's now or never!
+@t आपको अपनी किस बात पर गर्व है? = What about yourself are you proud of? > मुझे गर्व है कि मैंने कभी हिम्मत नहीं हारी। = I'm proud that I have never lost courage.
+
+#L Full speed | Keep up when nobody pronounces everything
+@w
+भगाना = to drive fast, chase off
+पीछा करना = to chase, follow
+मोड़ना = to turn (something)
+टक्कर/f = collision
+ब्रेक/m = brake
+हट = move! out of the way!
+जल्दबाज़ी/f = hurry, haste
+फँसना = to get stuck, trapped
+घेरना = to surround
+कूदना = to jump
+हड़बड़ी/f = rush, panic
+बाल-बाल बचना = to escape by a hair's breadth
+पल/m = moment
+पलटना = to turn over, turn around
+सँभलकर = carefully
+फेंकना = to throw
+रफ़्तार/f = speed
+नीचे झुकना = to duck, bend down
+@g What really happens to words
+Films are hard because speech melts. Learn the melted versions.
+| written | what you hear |
+| {यह, वह} | {ये, वो} |
+| {नहीं} | "nai", "nay" |
+| {कर रहा है} | "kar-ra-hai" |
+| {क्या हुआ} | "kyaa-waa" |
+| {मैंने} | "mene" |
+| {बहुत} | "bohot", "bhot" |
+| {यहाँ, वहाँ} | "yaahn, vaahn" |
+| {ठीक है} | "thee-ke" |
+@g Whole pieces go missing
+{तू} and {मैं} drop out because the verb shows them: {जा रहा हूँ।} (I'm) going. {है} disappears after {नहीं}: {पता नहीं।} Don't know. Listen for the verb ending. It tells you who, when and what gender in one syllable.
+@s
+पता नहीं। = Don't know.
+जा [रहा|रही] हूँ, बाय! = I'm off, bye!
+क्या कर रहा है तू? = What are you doing? (close friend)
+जल्दी कर, वो आ रहे हैं! = Hurry up, they're coming!
+गाड़ी भगाओ! = Step on it!
+वो हमारा पीछा कर रहे हैं। = They're chasing us.
+हम फँस गए! = We're trapped!
+नीचे झुको! = Get down!
+बाल-बाल बचे! = That was a close shave!
+हट जाओ रास्ते से! = Get out of the way!
+एक पल रुको तो। = Hang on a moment.
+सँभलकर चलाओ, यार! = Drive carefully, mate!
+@d The auto chase | Tiger throws the reel tin into Bunty's auto. Behind them, a white car. Play it at full speed.
+Kabir: बैठो, बैठो! चल, भगा! = Get in, get in! Go, step on it!
+Bunty: भगा रहा हूँ ना! ऑटो है, हवाई जहाज़ नहीं! = I am stepping on it! It's an auto, not an aeroplane!
+Zoya: वो आ रहे हैं! पीछे देखो! = They're coming! Look behind!
+Kabir: बाएँ! बाएँ मोड़! = Left! Turn left!
+Bunty: बाएँ से रास्ता बंद है! = The road's closed on the left!
+Kabir: तो दाएँ! = Right, then!
+Zoya: गाय! सामने गाय! = Cow! Cow in front!
+Bunty: फिर से तू? हट जा, मेरी माँ! = You again? Move, for heaven's sake!
+Zoya: बच गए… बाल-बाल बचे। = We made it… by a hair's breadth.
+Tiger: नीचे झुको सब! = Everybody down!
+Kabir: ये क्या फेंक रहे हैं वो? = What are they throwing?
+Bunty: एक मिनट… मुझे एक छोटा रास्ता पता है। = Hang on… I know a shortcut.
+Kabir: नहीं! बंटी, नहीं! = No! Bunty, no!
+Zoya: इस बार उसे जाने दो! = Let him, this time!
+Bunty: मस्जिद के पीछे से… पुल के नीचे… और ये लो! = Behind the mosque… under the bridge… and there you go!
+Kabir: दादी की दुकान! और राणा की गाड़ी कहाँ है? = Dadi's shop! And where's Rana's car?
+Bunty: बांद्रा में। मैंने कहा था ना, छोटा रास्ता है! = In Bandra. I told you it was a shortcut!
+@q Who appears in the road again? | The cow | The police | Mr D'Souza
+@q Where does Bunty's shortcut lead this time? | Back to Dadi's shop, losing Rana | To Rana's house | To the airport
+@t जल्दी में हैं। दोस्त को क्या बोलेंगे? = You're in a rush. What do you say to a friend? > यार, देर हो रही है! जल्दी कर, नहीं तो ट्रेन छूट जाएगी! = Mate, we're getting late! Hurry up, or we'll miss the train!
+@t एक ख़तरनाक पल के बारे में बताइए। = Tell us about a dangerous moment. > एक बार मैं गाड़ी चला [रहा था|रही थी] और सामने एक गाय आ गई। हम बाल-बाल बचे। = Once I was driving and a cow came in front. We had a narrow escape.

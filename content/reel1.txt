@@ -1,0 +1,565 @@
+#R 1 | First words | Greet people, introduce yourself, order chai, ask where things are.
+#L Namaste, Mumbai | Say hello, give your name and say where you're from
+@w
+नमस्ते = hello (also goodbye)
+हाँ = yes
+नहीं = no, not
+मैं = I
+आप = you (polite)
+मेरा = my
+आपका = your (polite)
+नाम/m = name
+क्या = what
+हूँ = am
+है = is
+से = from
+और = and
+जी = polite word, like "sir" or "ma'am"
+शुक्रिया = thank you
+माफ़ कीजिए = excuse me, sorry
+@g The verb goes last
+English says "I **am** Zoya". Hindi says "I Zoya **am**": {मैं ज़ोया हूँ}. The verb waits until the end of the sentence, every time.
+| {मैं} … {हूँ} | I am … |
+| {आप} … {हैं} | you are … (polite) |
+| {वो} … {है} | he, she, it or that is … |
+There is no word for "a" or "the". {चाय} can mean "tea", "a tea" or "the tea".
+@g Asking your name
+{आपका नाम क्या है?} is word for word "your name what is?" The question word stays right before the verb. It does not jump to the front as in English.
+@s
+नमस्ते, मेरा नाम ज़ोया है। = Hello, my name is Zoya.
+आपका नाम क्या है? = What is your name?
+मैं लंदन से हूँ। = I am from London.
+मैं ज़ोया हूँ। = I am Zoya.
+क्या आप मुंबई से हैं? = Are you from Mumbai?
+जी हाँ, मैं मुंबई से हूँ। = Yes, I am from Mumbai.
+जी नहीं, मैं दिल्ली से हूँ। = No, I am from Delhi.
+मेरा नाम कबीर है, और आपका? = My name is Kabir, and yours?
+माफ़ कीजिए, आप कबीर हैं? = Excuse me, are you Kabir?
+शुक्रिया, कबीर जी। = Thank you, Kabir ji.
+@d The taxi stand | Zoya lands in Mumbai with one suitcase, an old key and very little Hindi. A driver waves at her.
+Bunty: नमस्ते मैडम! टैक्सी? = Hello madam! Taxi?
+Zoya: नमस्ते। हाँ, टैक्सी। = Hello. Yes, a taxi.
+Bunty: मेरा नाम बंटी है। आपका नाम क्या है? = My name is Bunty. What is your name?
+Zoya: मेरा नाम ज़ोया है। = My name is Zoya.
+Bunty: आप दिल्ली से हैं? = Are you from Delhi?
+Zoya: नहीं, मैं लंदन से हूँ। = No, I am from London.
+Bunty: लंदन! अरे वाह! = London! Oh wow!
+Zoya: और आप? आप मुंबई से हैं? = And you? Are you from Mumbai?
+Bunty: जी हाँ, मैं मुंबई से हूँ। = Yes, I am from Mumbai.
+Zoya: शुक्रिया, बंटी जी। = Thank you, Bunty ji.
+@q Where is Zoya from? | London | Delhi | Mumbai
+@q What does Bunty do? | He drives a taxi | He sells tea | He works at a hotel
+@t आपका नाम क्या है? = What is your name? > मेरा नाम ज़ोया है। = My name is Zoya. (Use your own name.)
+@t आप कहाँ से हैं? = Where are you from? > मैं लंदन से हूँ। = I am from London. (Use your own city.)
+
+#L How are you? | Ask how someone is and answer like a local
+@w
+कैसे = how (asking a man, or politely)
+कैसी = how (asking a woman)
+ठीक = fine, okay
+अच्छा = good; also "I see"
+बहुत = very, a lot
+थोड़ा = a little
+ख़ुश = happy
+थका हुआ = tired
+आज = today
+कल = tomorrow or yesterday
+तुम = you (friendly)
+यार/m = mate, dude
+बस = just, that's all
+सब = everything, all
+फिर मिलेंगे = see you again
+भी = also, too
+@g Three words for "you"
+Hindi films run on who says which "you", so learn to hear it early.
+| {आप} … {हैं} | strangers, elders, anyone you respect |
+| {तुम} … {हो} | friends and people your own age |
+| {तू} … {है} | God, very close friends, small children, or an insult |
+Use {आप} until someone invites you to do otherwise.
+@g Men and women speak differently
+Describing words change with gender. A man is {अच्छा} or {थका हुआ}. A woman is {अच्छी} or {थकी हुई}. Ask a man {आप कैसे हैं?} and a woman {आप कैसी हैं?}
+@s
+आप कैसे हैं? = How are you? (to a man)
+आप कैसी हैं? = How are you? (to a woman)
+मैं ठीक हूँ, शुक्रिया। = I am fine, thank you.
+तुम कैसे हो, यार? = How are you, mate?
+आज मैं बहुत ख़ुश हूँ। = Today I am very happy.
+मैं [थोड़ा थका हुआ|थोड़ी थकी हुई] हूँ। = I am a little tired.
+सब ठीक है? = Is everything okay?
+हाँ, सब ठीक है। = Yes, everything is fine.
+मैं भी ठीक हूँ। = I am fine too.
+अच्छा, फिर मिलेंगे! = Okay, see you again!
+@d First chai | Bunty stops at a tea stall next to a crumbling old cinema. An old woman is pouring tea.
+Bunty: नमस्ते दादी! आप कैसी हैं? = Hello, Grandma! How are you?
+Dadi: मैं ठीक हूँ, बेटा। तुम कैसे हो? = I am fine, son. How are you?
+Bunty: बस, थोड़ा थका हुआ हूँ। = Just a little tired.
+Dadi: और ये? = And this is…?
+Bunty: ये ज़ोया जी हैं। लंदन से हैं। = This is Zoya ji. She's from London.
+Zoya: नमस्ते। आप कैसी हैं? = Hello. How are you?
+Dadi: अरे, हिंदी! बहुत अच्छा! = Oh, Hindi! Very good!
+Zoya: बस, थोड़ा थोड़ा। = Just a little bit.
+Dadi: आज मैं बहुत ख़ुश हूँ! = Today I am very happy!
+@q Why is Dadi delighted? | Zoya speaks some Hindi | Bunty brought money | It is a holiday
+@q How does Bunty say he feels? | A little tired | Very happy | Hungry
+@c {दादी} is your father's mother, but people warmly call any older woman {दादी} or {आंटी}. {बेटा} (son) is said to boys and girls alike.
+@t आप कैसे हैं? = How are you? > मैं ठीक हूँ, शुक्रिया। और आप? = I am fine, thank you. And you?
+@t क्या आप आज ख़ुश हैं? = Are you happy today? > हाँ, आज मैं बहुत ख़ुश हूँ। = Yes, today I am very happy.
+
+#L What is this? | Point at things, ask what they are and hear gender
+@w
+ये = this, these; he or she (nearby)
+वो = that, those; he or she
+कौन = who
+चाबी/f = key
+दरवाज़ा/m = door
+किताब/f = book
+तस्वीर/f = picture, photo
+कमरा/m = room
+कुर्सी/f = chair
+पानी/m = water
+घर/m = house, home
+गाड़ी/f = car
+आदमी/m = man
+औरत/f = woman
+लड़का/m = boy
+लड़की/f = girl
+चीज़/f = thing
+@g Every noun is masculine or feminine
+There is no "it" gender. Two clues get you most of the way.
+- Ends in **-a**: usually masculine. {लड़का}, {कमरा}, {दरवाज़ा}
+- Ends in **-i**: usually feminine. {लड़की}, {चाबी}, {कुर्सी}
+Other endings you learn word by word. Watch for the famous rebels: {पानी} (water) and {आदमी} (man) are masculine.
+@g Turning a sentence into a question
+Put {क्या} at the front and you have a yes/no question: {ये चाबी है।} becomes {क्या ये चाबी है?} In speech people often drop it and just raise their voice.
+@s
+ये क्या है? = What is this?
+ये चाबी है। = This is a key.
+वो कौन है? = Who is that?
+वो मेरा घर है। = That is my house.
+क्या ये आपकी किताब है? = Is this your book?
+नहीं, ये मेरी किताब नहीं है। = No, this is not my book.
+वो लड़का कौन है? = Who is that boy?
+ये कुर्सी है, वो दरवाज़ा है। = This is a chair, that is a door.
+ये तस्वीर बहुत अच्छी है। = This picture is very good.
+वो औरत कौन है? = Who is that woman?
+ये पानी नहीं है, यार! = This isn't water, mate!
+@d The key | Zoya puts her grandmother's things on the tea stall table. A young man looks over.
+Kabir: ये क्या है? = What is this?
+Zoya: ये चाबी है। = This is a key.
+Kabir: और वो? = And that?
+Zoya: वो तस्वीर है। = That is a photograph.
+Kabir: ये लड़की कौन है? = Who is this girl?
+Zoya: ये मेरी नानी हैं। = This is my grandmother.
+Kabir: और ये घर? = And this house?
+Zoya: नहीं, ये घर नहीं है। ये… = No, this is not a house. This is…
+Kabir: अरे! ये रोशनी टॉकीज़ है! = Hey! This is Roshni Talkies!
+Zoya: रोशनी टॉकीज़? वो क्या है? = Roshni Talkies? What is that?
+Kabir: वो! मेरा सिनेमा! = That! My cinema!
+@q Who is the girl in the photo? | Zoya's grandmother | Zoya's sister | Kabir's mother
+@q What building is behind her? | The old cinema | A house in London | A tea shop
+@c {नानी} is your mother's mother, {दादी} is your father's mother. Hindi has a separate word for nearly every relative.
+@t ये क्या है? = What is this? (Point at something near you.) > ये मेरी किताब है। = This is my book.
+@t वो कौन है? = Who is that? > वो मेरी माँ है। = That is my mother.
+
+#L My family | Talk about your family and say whose things are
+@w
+परिवार/m = family
+माँ/f = mother
+पिता/m = father
+भाई/m = brother
+बहन/f = sister
+नानी/f = grandmother (mother's side)
+दादी/f = grandmother (father's side)
+बेटा/m = son
+बेटी/f = daughter
+पति/m = husband
+पत्नी/f = wife
+दोस्त/m = friend
+बच्चा/m = child
+का = of, 's
+उसका = his, her
+हमारा = our
+बड़ा = big, older
+छोटा = small, younger
+@g "My" matches the thing, not you
+{मेरा} changes to agree with what is owned. Whether the owner is a man or a woman makes no difference.
+| masculine | {मेरा भाई} | my brother |
+| feminine | {मेरी बहन} | my sister |
+| masculine plural, or respect | {मेरे पिता} | my father |
+The same goes for {आपका, आपकी, आपके} and {उसका, उसकी, उसके}.
+@g Hindi's apostrophe-s
+{का} works like 's, and it changes the same way: {कबीर का घर} (Kabir's house), {कबीर की दादी} (Kabir's grandma), {कबीर के दोस्त} (Kabir's friends).
+@s
+ये मेरा परिवार है। = This is my family.
+मेरी माँ लंदन से हैं। = My mother is from London.
+ये कबीर का घर है। = This is Kabir's house.
+उसकी बहन का नाम क्या है? = What is his sister's name?
+मेरा भाई बड़ा है। = My brother is older.
+वो मेरे पिता हैं। = That is my father.
+क्या ये आपका बेटा है? = Is this your son?
+ज़ोया की नानी मुंबई से हैं। = Zoya's grandmother is from Mumbai.
+बंटी मेरा अच्छा दोस्त है। = Bunty is my good friend.
+हमारा परिवार छोटा है। = Our family is small.
+उसकी बेटी बहुत छोटी है। = Her daughter is very little.
+@d Whose grandma? | Dadi stares at the photograph and goes quiet. Kabir keeps chatting.
+Kabir: ये मेरी दादी हैं। = This is my grandmother.
+Zoya: और आपके पिता? = And your father?
+Kabir: मेरे पिता दिल्ली में हैं। = My father is in Delhi.
+Zoya: क्या बंटी आपका भाई है? = Is Bunty your brother?
+Kabir: बंटी? नहीं! वो मेरा दोस्त है। = Bunty? No! He is my friend.
+Bunty: हाँ, मैं भाई नहीं हूँ। मैं हीरो हूँ! = Right, I'm not a brother. I'm a hero!
+Zoya: दादी, क्या ये तस्वीर अच्छी है? = Dadi, is this picture good?
+Dadi: हाँ, बेटी। बहुत अच्छी है। = Yes, daughter. It is very good.
+Dadi: तुम्हारी नानी का नाम क्या है? = What is your grandmother's name?
+Zoya: उनका नाम नूर है। = Her name is Noor.
+@q Where is Kabir's father? | In Delhi | In London | At the cinema
+@q What is Zoya's grandmother called? | Noor | Roshni | Shanti
+@c For someone you respect, Hindi uses the plural: {मेरे पिता … हैं}, never {है}. Saying {है} about your grandmother sounds rude.
+@t आपके परिवार में कौन कौन है? = Who is in your family? > मेरे परिवार में मेरी माँ, मेरे पिता और मेरी बहन हैं। = In my family there are my mother, my father and my sister.
+@t आपके दोस्त का नाम क्या है? = What is your friend's name? > मेरे दोस्त का नाम बंटी है। = My friend's name is Bunty.
+
+#L Big, old, beautiful | Describe people, places and things
+@w
+सुंदर = beautiful
+पुराना = old (things)
+नया = new
+गरम = hot
+ठंडा = cold
+लंबा = tall, long
+साफ़ = clean, clear
+गंदा = dirty
+महँगा = expensive
+सस्ता = cheap
+आसान = easy
+मुश्किल = difficult
+शहर/m = city
+खाना/m = food
+फ़िल्म/f = film
+जगह/f = place
+कैसा = what kind of, how
+लेकिन = but
+@g Which describing words change?
+Words that end in **-a** change to match the noun. All other describing words stay frozen.
+| {नया कमरा} | new room (m) |
+| {नई गाड़ी} | new car (f) |
+| {नए कमरे} | new rooms (m plural) |
+| {सुंदर कमरा, सुंदर गाड़ी} | never changes |
+@g More than one
+| {लड़का} → {लड़के} | boys (-a becomes -e) |
+| {लड़की} → {लड़कियाँ} | girls (-i becomes -iyaan) |
+| {किताब} → {किताबें} | books (other feminine words add -ein) |
+| {घर} → {घर} | houses (other masculine words don't change) |
+@s
+ये शहर बहुत बड़ा है। = This city is very big.
+चाय गरम है, लेकिन पानी ठंडा है। = The tea is hot, but the water is cold.
+ये जगह सुंदर है। = This place is beautiful.
+वो कमरे पुराने हैं। = Those rooms are old.
+खाना कैसा है? = How is the food?
+हिंदी मुश्किल नहीं है। = Hindi is not difficult.
+नई गाड़ी बहुत महँगी है। = The new car is very expensive.
+ये किताबें सस्ती हैं। = These books are cheap.
+वो लड़कियाँ लंबी हैं। = Those girls are tall.
+कमरा छोटा है लेकिन साफ़ है। = The room is small but clean.
+ये फ़िल्म कैसी है? = How is this film?
+@d Inside Roshni Talkies | Kabir unlocks the cinema. Dust floats in the light of a single bulb.
+Zoya: वाह! कितना बड़ा कमरा है! = Wow! What a big room!
+Kabir: हाँ, लेकिन बहुत पुराना है। = Yes, but it's very old.
+Zoya: कुर्सियाँ भी पुरानी हैं। = The chairs are old too.
+Kabir: और गंदी भी हैं। माफ़ कीजिए। = And they're dirty too. Sorry.
+Zoya: नहीं नहीं, ये जगह बहुत सुंदर है। = No no, this place is very beautiful.
+Kabir: शुक्रिया। ये मेरा घर है। = Thank you. This is my home.
+Zoya: ये छोटा दरवाज़ा क्या है? = What's this little door?
+Kabir: वो? वो हमेशा बंद है। = That? It's always shut.
+Zoya: और चाबी? = And the key?
+Kabir: चाबी… नहीं है। = There is… no key.
+@q What is wrong with the chairs? | They are old and dirty | They are new | They are expensive
+@q What is odd about the little door? | It is always locked | It is painted gold | It leads outside
+@t आपका शहर कैसा है? = What is your city like? > मेरा शहर छोटा है, लेकिन बहुत सुंदर है। = My city is small, but very beautiful.
+@t आपका घर कैसा है? = What is your home like? > मेरा घर पुराना है लेकिन साफ़ है। = My home is old but clean.
+
+#L One chai, please | Order food and drink, politely ask for things
+@w
+चाय/f = tea
+दूध/m = milk
+चीनी/f = sugar
+रोटी/f = flatbread
+चावल/m = rice
+सब्ज़ी/f = vegetables, vegetable dish
+दाल/f = lentils
+मुझे = to me, me
+चाहिए = is wanted, need
+दीजिए = please give
+लाइए = please bring
+कुछ = something, some
+और कुछ = anything else
+ज़्यादा = more, too much
+कम = less
+मिर्च/f = chilli
+स्वादिष्ट = delicious
+बिना = without
+@g "To me, tea is wanted"
+Hindi wants things backwards: {मुझे चाय चाहिए।} The thing wanted is the star, and you are the one it is wanted **to**. Learn {मुझे … चाहिए} as one block and drop anything into the gap.
+| {मुझे पानी चाहिए।} | I want water. |
+| {आपको क्या चाहिए?} | What do you want? |
+@g Polite orders end in -iye
+Add {-इए} to a verb to say "please …". No separate word for "please" is needed.
+| {आइए} | please come |
+| {बैठिए} | please sit |
+| {दीजिए} | please give |
+| {कीजिए} | please do |
+@s
+मुझे एक चाय चाहिए। = I want one tea.
+आपको क्या चाहिए? = What do you want?
+मुझे पानी दीजिए। = Please give me water.
+चीनी कम, दूध ज़्यादा। = Less sugar, more milk.
+और कुछ चाहिए? = Do you want anything else?
+नहीं, बस। शुक्रिया। = No, that's all. Thank you.
+दाल और चावल लाइए। = Please bring lentils and rice.
+बिना मिर्च के, प्लीज़। = Without chilli, please.
+खाना बहुत स्वादिष्ट है! = The food is delicious!
+मुझे कुछ नहीं चाहिए। = I don't want anything.
+क्या आपको दूध चाहिए? = Do you want milk?
+@d Dadi's stall | Zoya tries to order by herself. Dadi has opinions about sugar.
+Dadi: आइए, बैठिए! आपको क्या चाहिए? = Come, sit! What do you want?
+Zoya: मुझे एक चाय चाहिए। बिना चीनी के। = I want one tea. Without sugar.
+Dadi: बिना चीनी के? वो चाय नहीं है, पानी है! = Without sugar? That's not tea, that's water!
+Zoya: अच्छा, थोड़ी चीनी दीजिए। = Okay, give me a little sugar.
+Dadi: बहुत अच्छा। और कुछ? = Very good. Anything else?
+Zoya: कुछ खाना भी चाहिए। = I want some food too.
+Dadi: गरम रोटी और सब्ज़ी है। = There's hot roti and vegetables.
+Zoya: मिर्च ज़्यादा है? = Is there a lot of chilli?
+Dadi: नहीं नहीं, बहुत कम! = No no, very little!
+Zoya: पानी! पानी दीजिए! = Water! Give me water!
+@q How does Zoya first want her tea? | Without sugar | Without milk | With chilli
+@q Was Dadi right about the chilli? | No, the food was very hot | Yes, it was mild | Zoya didn't eat it
+@c {चाय} already means tea, so "chai tea" is "tea tea". At a roadside stall you ask for {कटिंग}, a half glass.
+@t आपको क्या चाहिए? = What would you like? > मुझे एक चाय और कुछ खाना चाहिए। = I want one tea and some food.
+@t चाय में चीनी चाहिए? = Do you want sugar in your tea? > हाँ, लेकिन थोड़ी कम। = Yes, but a bit less.
+
+#L How much? | Count, ask prices and bargain
+@w
+एक = one
+दो = two
+तीन = three
+चार = four
+पाँच = five
+छह = six
+सात = seven
+आठ = eight
+नौ = nine
+दस = ten
+बीस = twenty
+पचास = fifty
+सौ = hundred
+हज़ार = thousand
+कितना = how much
+कितने = how many
+रुपए/m = rupees
+पैसा/m = money
+दुकान/f = shop
+भैया/m = brother (to a shopkeeper or driver)
+@g How much, how many
+{कितना} behaves like a describing word: {कितना पैसा} (how much money), {कितने रुपए} (how many rupees), {कितनी चाय} (how much tea). To ask a price, say {ये कितने का है?}
+@g Bargaining in four lines
+- {ये कितने का है?} How much is this?
+- {बहुत महँगा है!} That's very expensive!
+- {थोड़ा कम कीजिए।} Bring it down a little.
+- {ठीक है, दीजिए।} Okay, I'll take it.
+@s
+ये कितने का है? = How much is this?
+ये सौ रुपए का है। = This is a hundred rupees.
+दो चाय कितने की हैं? = How much are two teas?
+भैया, थोड़ा कम कीजिए। = Brother, lower it a little.
+ये बहुत महँगा है! = This is very expensive!
+पचास रुपए ठीक है? = Is fifty rupees okay?
+मुझे तीन किताबें चाहिए। = I want three books.
+आपके कितने भाई हैं? = How many brothers do you have?
+मेरे दो भाई और एक बहन है। = I have two brothers and one sister.
+ये दुकान सस्ती है। = This shop is cheap.
+दस हज़ार रुपए! नहीं, भैया। = Ten thousand rupees! No, brother.
+@d Market maths | Zoya wants a cotton scarf. Bunty insists on helping.
+Zoya: भैया, ये कितने का है? = Brother, how much is this?
+Shopkeeper: सिर्फ़ पाँच सौ रुपए, मैडम। = Only five hundred rupees, madam.
+Bunty: पाँच सौ! क्या ये सोना है? = Five hundred! Is this gold?
+Shopkeeper: अच्छा, चार सौ। = Fine, four hundred.
+Zoya: बहुत महँगा है। दो सौ? = Very expensive. Two hundred?
+Shopkeeper: मैडम, तीन सौ। बस। = Madam, three hundred. That's it.
+Bunty: दो सौ पचास! और एक चाय! = Two hundred and fifty! And a tea!
+Shopkeeper: चाय कितने की है? = How much is the tea?
+Zoya: दस रुपए। = Ten rupees.
+Shopkeeper: ठीक है, ठीक है! दीजिए। = Okay, okay! Hand it over.
+@q What was the first price? | 500 rupees | 400 rupees | 250 rupees
+@q What sealed the deal? | 250 rupees and a tea | 300 rupees | A gold scarf
+@t चाय कितने की है? = How much is the tea? > चाय दस रुपए की है। = The tea is ten rupees.
+@t आपके कितने भाई या बहनें हैं? = How many brothers or sisters do you have? > मेरी दो बहनें हैं। = I have two sisters.
+
+#L Where is it? | Say where things and people are
+@w
+कहाँ = where
+यहाँ = here
+वहाँ = there
+में = in
+पर = on, at
+के पास = near
+के अंदर = inside
+के बाहर = outside
+के नीचे = under
+के ऊपर = above, on top of
+के सामने = in front of, opposite
+के पीछे = behind
+मेज़/f = table
+सड़क/f = road
+बाज़ार/m = market
+स्टेशन/m = station
+दूर = far
+पास = near
+@g Little words come after
+English puts "in" and "on" **before** the noun. Hindi puts them **after**: {कमरे में} is "room in". That is why they are called postpositions.
+@g The noun bends
+Before a postposition, masculine words in -a switch to -e: {कमरा} → {कमरे में}, {दरवाज़ा} → {दरवाज़े पर}. This is the **oblique** form. Possessives bend too: {मेरे घर में}, in my house.
+@s
+स्टेशन कहाँ है? = Where is the station?
+स्टेशन यहाँ से दूर है। = The station is far from here.
+चाबी मेज़ पर है। = The key is on the table.
+वो कमरे में है। = He is in the room.
+मेरा घर बाज़ार के पास है। = My house is near the market.
+दुकान सिनेमा के सामने है। = The shop is opposite the cinema.
+किताब कुर्सी के नीचे है। = The book is under the chair.
+क्या कबीर अंदर है? = Is Kabir inside?
+नहीं, वो बाहर है। = No, he is outside.
+आप कहाँ हैं? = Where are you?
+दरवाज़े के पीछे कौन है? = Who is behind the door?
+@d The lost key | Zoya empties her bag onto the floor of the cinema. The old key is gone.
+Zoya: कबीर! मेरी चाबी कहाँ है? = Kabir! Where is my key?
+Kabir: मेज़ पर? = On the table?
+Zoya: नहीं, मेज़ पर नहीं है। = No, it's not on the table.
+Kabir: कुर्सी के नीचे? = Under the chair?
+Zoya: वहाँ भी नहीं है। = It's not there either.
+Kabir: क्या वो बाहर है, दादी के पास? = Is it outside, with Dadi?
+Zoya: दादी कहाँ हैं? = Where is Dadi?
+Kabir: दुकान में। नहीं… अरे, वो यहाँ हैं! = In the shop. No… hey, she's here!
+Zoya: दादी, आप दरवाज़े के पीछे क्यों हैं? = Dadi, why are you behind the door?
+Dadi: कुछ नहीं, बेटी। ये… ये चाबी यहाँ है। = It's nothing, daughter. This… this key is here.
+@q Where was Dadi? | Behind the door | In the market | At the station
+@q What did Dadi have? | The key | The photograph | A cup of tea
+@t आप अभी कहाँ हैं? = Where are you right now? > मैं घर पर हूँ, अपने कमरे में। = I am at home, in my room.
+@t आपका घर कहाँ है? = Where is your house? > मेरा घर स्टेशन के पास है। = My house is near the station.
+
+#L I speak a little Hindi | Say what you do every day
+@w
+बोलना = to speak
+समझना = to understand
+रहना = to live, stay
+काम/m = work
+काम करना = to work
+खाना खाना = to eat (a meal)
+पीना = to drink
+जाना = to go
+आना = to come
+देखना = to see, watch
+पढ़ना = to read, study
+करना = to do
+रोज़ = every day
+हिंदी/f = Hindi
+अंग्रेज़ी/f = English
+कभी कभी = sometimes
+हमेशा = always
+क्यों = why
+@g Things you do regularly
+Take a verb such as {बोलना}, remove {-ना}, and add **-ta, -ti** or **-te**, then a form of "to be".
+| man | {मैं बोलता हूँ} | I speak |
+| woman | {मैं बोलती हूँ} | I speak |
+| {तुम} | {तुम बोलते हो, बोलती हो} | you speak |
+| polite you | {आप बोलते हैं, बोलती हैं} | you speak |
+| he, she | {वो बोलता है, बोलती है} | he, she speaks |
+@g Saying "don't"
+Put {नहीं} right before the verb. The final {हूँ} or {है} is often dropped: {मैं नहीं [समझता|समझती]।} I don't understand.
+@s
+मैं थोड़ी हिंदी [बोलता|बोलती] हूँ। = I speak a little Hindi.
+क्या आप अंग्रेज़ी बोलते हैं? = Do you speak English?
+मैं नहीं [समझता|समझती]। = I don't understand.
+आप कहाँ रहते हैं? = Where do you live?
+मैं लंदन में [रहता|रहती] हूँ। = I live in London.
+आप क्या काम करते हैं? = What work do you do?
+वो रोज़ चाय पीती है। = She drinks tea every day.
+कबीर सिनेमा में काम करता है। = Kabir works at the cinema.
+हम कभी कभी फ़िल्म देखते हैं। = We sometimes watch a film.
+तुम रोज़ क्या करते हो? = What do you do every day?
+वो हमेशा यहाँ आता है। = He always comes here.
+बच्चे हिंदी पढ़ते हैं। = The children study Hindi.
+@d What do you do? | Rain on a tin roof. Kabir and Zoya share a table and a plate of snacks.
+Kabir: आप लंदन में क्या करती हैं? = What do you do in London?
+Zoya: मैं फ़िल्मों में काम करती हूँ। = I work in films.
+Kabir: सच? आप हीरोइन हैं? = Really? You're a heroine?
+Zoya: नहीं! मैं फ़िल्में काटती हूँ। एडिटर हूँ। = No! I cut films. I'm an editor.
+Kabir: वाह। और मैं फ़िल्में दिखाता हूँ। = Wow. And I show films.
+Zoya: लोग रोज़ आते हैं? = Do people come every day?
+Kabir: नहीं। कभी कभी दस लोग, कभी कभी दो। = No. Sometimes ten people, sometimes two.
+Zoya: सिर्फ़ दो? = Only two?
+Kabir: हाँ। दादी और बंटी। = Yes. Dadi and Bunty.
+Bunty: मैं हमेशा आता हूँ! मैं पैसे नहीं देता! = I always come! I don't pay!
+@q What is Zoya's job? | Film editor | Actress | Journalist
+@q Why does Bunty always come? | He gets in free | He sells tickets | He loves the chairs
+@t आप कहाँ रहते हैं और क्या काम करते हैं? = Where do you live and what work do you do? > मैं लंदन में [रहता|रहती] हूँ और फ़िल्मों में काम [करता|करती] हूँ। = I live in London and work in films.
+@t आप रोज़ क्या करते हैं? = What do you do every day? > मैं रोज़ चाय [पीता|पीती] हूँ और थोड़ी हिंदी [पढ़ता|पढ़ती] हूँ। = Every day I drink tea and study a little Hindi.
+
+#L What I like | Talk about likes and dislikes
+@w
+पसंद = liked, pleasing
+प्यार/m = love
+गाना/m = song
+संगीत/m = music
+नाच/m = dance
+मौसम/m = weather
+बारिश/f = rain
+रंग/m = colour
+लाल = red
+नीला = blue
+खेल/m = game, sport
+सुनना = to listen, hear
+नफ़रत/f = hatred
+सबसे = most of all
+कौन सा = which one
+दिल/m = heart
+इसलिए = that's why, so
+क्योंकि = because
+@g Pleasing to me
+Just like {चाहिए}, liking runs through {मुझे}: {मुझे चाय पसंद है।} is "To me tea is pleasing."
+| {मुझे गाने पसंद हैं।} | I like songs. (plural, so {हैं}) |
+| {मुझे नाचना पसंद है।} | I like dancing. (the -na form is "-ing") |
+| {क्या आपको बारिश पसंद है?} | Do you like rain? |
+@g The "to me" family
+| {मैं} → {मुझे} | to me |
+| {तुम} → {तुम्हें} | to you |
+| {आप} → {आपको} | to you (polite) |
+| {वो} → {उसे} | to him, her |
+| {हम} → {हमें} | to us |
+@s
+मुझे चाय पसंद है। = I like tea.
+मुझे हिंदी गाने बहुत पसंद हैं। = I like Hindi songs a lot.
+तुम्हें क्या पसंद है? = What do you like?
+उसे बारिश पसंद नहीं है। = He doesn't like rain.
+आपको कौन सा रंग पसंद है? = Which colour do you like?
+मुझे फ़िल्में देखना पसंद है। = I like watching films.
+मुझे अपने शहर से प्यार है। = I love my city.
+दादी को पुराने गाने पसंद हैं। = Dadi likes old songs.
+मुझे नीला रंग सबसे ज़्यादा पसंद है। = I like the colour blue most of all.
+मौसम अच्छा है, इसलिए मैं ख़ुश हूँ। = The weather is good, so I'm happy.
+हमें खेल पसंद है। = We like sport.
+@d The locked room | The power goes out. In the dark, Zoya tries her grandmother's key in the little door.
+Kabir: आपको पुरानी फ़िल्में पसंद हैं? = Do you like old films?
+Zoya: बहुत। नानी को भी पसंद हैं। = Very much. My grandmother likes them too.
+Kabir: उन्हें कौन सी फ़िल्म सबसे ज़्यादा पसंद है? = Which film does she like the most?
+Zoya: वो नहीं बोलतीं। वो सिर्फ़ एक गाना सुनती हैं। = She doesn't say. She only listens to one song.
+Kabir: कौन सा गाना? = Which song?
+Zoya: मालूम नहीं। लेकिन मुझे वो गाना बहुत पसंद है। = I don't know. But I like that song very much.
+Kabir: ज़ोया… दरवाज़ा! = Zoya… the door!
+Zoya: ये मेरी चाबी है… और ये दरवाज़ा… = This is my key… and this door…
+Kabir: खुला है! = It's open!
+Zoya: अंदर क्या है? = What is inside?
+Kabir: फ़िल्म। एक पुरानी फ़िल्म। = Film. An old film.
+@q What does Zoya's key open? | The little locked door | The front gate | Dadi's shop
+@q What is inside? | An old film | Money | A letter
+@c Films say love in many ways. {मुझे तुमसे प्यार है} and {मैं तुमसे प्यार [करता|करती] हूँ} both mean "I love you".
+@t आपको क्या पसंद है? = What do you like? > मुझे फ़िल्में देखना और गाने सुनना पसंद है। = I like watching films and listening to songs.
+@t आपको कौन सा मौसम पसंद है? = What weather do you like? > मुझे बारिश पसंद है। = I like rain.

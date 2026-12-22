@@ -1,0 +1,606 @@
+#R 4 | Sounding natural | The small words and verb pairs that make Hindi sound like Hindi.
+#L Verbs in pairs | Use jaana, lena and dena to add colour to a verb
+@w
+भूल जाना = to forget (completely)
+सो जाना = to fall asleep
+आ जाना = to arrive, come along
+ले जाना = to take away
+ले आना = to bring
+रख लेना = to keep (for yourself)
+बेच देना = to sell off
+बता देना = to tell (and be done)
+कर लेना = to do (for yourself)
+सुन लेना = to listen (and take in)
+टूट जाना = to get broken
+मर जाना = to die
+बाजा/m = musical instrument
+हारमोनियम/m = harmonium
+कबाड़ी/m = scrap dealer
+बारात/f = groom's wedding procession
+बैंड/m = band
+शायद ही = hardly
+@g The second verb is flavour
+Hindi loves pairing two verbs. The first carries the meaning. The second loses its own meaning and tells you **how** it happened.
+| + {जाना} | complete, a change of state | {सो जाओ} go to sleep |
+| + {लेना} | for the doer's own benefit | {खा लो} eat up (do yourself good) |
+| + {देना} | for someone else, or letting go | {बता दो} tell me, out with it |
+@g When to use them
+Use them for single, finished events: {वो आ गया} (he's here!). Skip them, as a rule, with {नहीं} and for things still in progress. {मैंने खाया} is a bare fact; {मैंने खा लिया} is "I've eaten, done".
+@s
+वो सो गई। = She fell asleep.
+खाना खा लो। = Eat your food.
+मुझे सब बता दो। = Tell me everything.
+मैं अपना फ़ोन घर पर भूल [गया|गई]। = I forgot my phone at home.
+उसने गाड़ी बेच दी। = He sold the car.
+दरवाज़ा खोल दो। = Open the door (for someone).
+पानी ले आओ। = Bring some water.
+मेरा दिल टूट गया। = My heart broke.
+पैसे रख लो। = Keep the money.
+पुलिस आ गई! = The police are here!
+मेरी बात सुन लो। = Hear me out.
+वो सब कुछ ले गया। = He took everything away.
+@d Where music sleeps | They turn the old music room upside down.
+Zoya: “जहाँ संगीत सोता है।” संगीत का कमरा यही है ना? = "Where the music sleeps." This is the music room, isn't it?
+Kabir: हाँ। हमने सब कुछ देख लिया। यहाँ कुछ नहीं है। = Yes. We've looked at everything. There's nothing here.
+Zoya: संगीत कहाँ सोता है… बाजे के अंदर! = Where does music sleep… inside an instrument!
+D'Souza: नूर के पास एक हारमोनियम था। लाल रंग का। = Noor had a harmonium. A red one.
+Zoya: वो कहाँ गया? = Where did it go?
+Dadi: हे भगवान… = Oh God…
+Kabir: दादी? बता दो। = Dadi? Tell us.
+Dadi: मैंने… मैंने उसे बेच दिया। = I… I sold it.
+Zoya: बेच दिया! किसको? = Sold it! To whom?
+Dadi: कबाड़ी को। तीस साल पहले। घर में पैसे नहीं थे। = To the scrap dealer. Thirty years ago. There was no money in the house.
+Bunty: एक मिनट। लाल हारमोनियम? = Hang on. A red harmonium?
+Bunty: मेरे मामा के बैंड में एक लाल हारमोनियम है! = There's a red harmonium in my uncle's band!
+Kabir: बंटी, आज तुमने सब ठीक कर दिया! = Bunty, today you've put everything right!
+@q Where do they think the reel is? | Inside a red harmonium | Under the stage | At the scrap yard
+@q Why did Dadi sell it? | The family had no money | It was broken | Rana forced her
+@t आप क्या भूल गए? = What did you forget? > मैं अपनी चाबी घर पर भूल [गया|गई]। = I forgot my keys at home.
+@t दोस्त का दिल टूट गया है। क्या बोलेंगे? = A friend's heart is broken. What do you say? > रो लो, यार। फिर खाना खा लो। सब ठीक हो जाएगा। = Have a cry, mate. Then eat something. Everything will be all right.
+
+#L Suddenly, violently, foolishly | Hear the drama in baithna, daalna, uthna and padna
+@w
+कर बैठना = to do foolishly
+मार डालना = to kill (off)
+बोल उठना = to speak up suddenly
+चल पड़ना = to set off
+हँस पड़ना = to burst out laughing
+रो पड़ना = to burst into tears
+जाने देना = to let go
+पीछे पड़ना = to pester, chase after
+मामा/m = uncle (mother's brother)
+दूल्हा/m = groom
+दुल्हन/f = bride
+मेहंदी/f = henna
+ढोल/m = drum
+मंडप/m = wedding canopy
+रिश्तेदार/m = relative
+तोहफ़ा/m = gift
+बिन बुलाए = uninvited
+भीड़/f = crowd
+@g Verbs with attitude
+| + {बैठना} | foolishly, regrettably | {मैं क्या कर [बैठा|बैठी]!} What have I done! |
+| + {डालना} | forcefully, violently | {मार डाला!} Killed (me)! |
+| + {उठना} | suddenly, from inside | {वो बोल उठी} she spoke up |
+| + {पड़ना} | bursting out, unplanned | {वो हँस पड़ा} he burst out laughing |
+@g Letting someone
+**-ne** + {देना} = let: {मुझे जाने दो।} Let me go. {उसे बोलने दो।} Let him speak. {जाने दो} on its own means "forget it, let it go".
+@s
+मुझे जाने दो! = Let me go!
+वो अचानक रो पड़ी। = She suddenly burst into tears.
+मैं ये क्या कर [बैठा|बैठी]! = What have I gone and done!
+उसने सब को मार डाला। = He killed them all.
+सब लोग हँस पड़े। = Everyone burst out laughing.
+जाने दो, यार। = Let it go, mate.
+वो मेरे पीछे पड़ा है। = He won't leave me alone.
+हम सुबह चल पड़े। = We set off in the morning.
+मुझे सोने दो। = Let me sleep.
+दुल्हन बहुत सुंदर लग रही है। = The bride is looking very beautiful.
+उसे अपनी बात कहने दो। = Let her have her say.
+गर्मी ने मार डाला! = The heat has killed me!
+@d The wrong wedding | The band is playing at a grand wedding. Three uninvited guests walk in.
+Guard: आप लोग? दूल्हे की तरफ़ से या दुल्हन की? = You people? From the groom's side or the bride's?
+Bunty: दूल्हे की। = The groom's.
+Kabir: दुल्हन की। = The bride's.
+Zoya: हम… दोनों के रिश्तेदार हैं! = We're… relatives of both!
+Guard: दोनों के? = Of both?
+Bunty: जाने दो ना, भाई। बहुत भूख लगी है। = Let us in, brother. We're very hungry.
+Guard: अच्छा, जाओ। तोहफ़ा वहाँ रख दो। = Fine, go. Put the gift over there.
+Kabir: बंटी! तोहफ़ा लाए हो? = Bunty! Did you bring a gift?
+Bunty: हाँ। समोसे। = Yes. Samosas.
+Zoya: वो देखो! लाल हारमोनियम! = Look there! The red harmonium!
+Bunty: मामा जी! मामा जी, इधर! = Uncle! Uncle, over here!
+Aunty: अरे, ये लड़की कितनी प्यारी है! किसकी बेटी हो, बेटा? = Oh, how lovely this girl is! Whose daughter are you, dear?
+Zoya: मैं… मैं दुल्हन की दोस्त की बहन की… दोस्त हूँ। = I'm… I'm the bride's friend's sister's… friend.
+Aunty: बहुत अच्छा! मेरा बेटा डॉक्टर है! = Wonderful! My son is a doctor!
+@q What does Bunty bring as a gift? | Samosas | A harmonium | Money
+@q What does the aunty hint at? | A match for her son | A better seat | Calling the police
+@c Weddings are Hindi cinema's favourite setting. Know these: {मेहंदी} (henna night), {संगीत} (song and dance night), {बारात} (groom's procession) and {विदाई} (the bride's tearful farewell).
+@t आप कभी कुछ बेवक़ूफ़ी कर बैठे हैं? = Have you ever done something silly? > हाँ, एक बार मैं ग़लत ट्रेन में [बैठ गया|बैठ गई]! = Yes, once I got on the wrong train!
+@t कोई आपके पीछे पड़ा है। क्या बोलेंगे? = Someone keeps pestering you. What do you say? > बस करो! मुझे जाने दो। = Enough! Let me go.
+
+#L If only, if so | Set conditions and bargain with the future
+@w
+तो = then, so
+अगर … तो = if … then
+वैसे = by the way, actually
+शर्त/f = condition, bet
+सौदा/m = deal
+नुक़सान/m = loss, harm
+फ़ायदा/m = benefit, profit
+मानो = agree! suppose
+मना करना = to refuse, forbid
+राज़ी = willing, agreed
+क़ीमत/f = price
+क़िस्मत/f = luck, fate
+हालत/f = condition, state
+असर/m = effect
+संभालना = to handle, take care of
+टूटना = to break
+बजाना = to play (an instrument)
+मुफ़्त = free of charge
+@g agar … to
+English often drops "then". Hindi often drops "if" but keeps {तो}: {(अगर) बारिश हुई, तो हम नहीं जाएँगे।}
+| likely future | {अगर तुम आओगे, तो मैं [आऊँगा|आऊँगी]} | if you come, I'll come |
+| one-off "if" | {अगर तुम आओ, तो…} | if you were to come… |
+| past form = "the moment that" | {अगर वो आया, तो…} | if he does come… |
+@g to, everywhere
+{तो} on its own is a favourite film word. {तो?} So what? {मैं तो जा [रहा|रही] हूँ} Well, **I'm** going. {सुनो तो} Just listen. {नहीं तो} No, not at all; or else.
+@s
+अगर तुम आओगे, तो मैं भी [आऊँगा|आऊँगी]। = If you come, I will come too.
+अगर बारिश हुई, तो हम घर पर रहेंगे। = If it rains, we'll stay home.
+अगर तुम चाहो, तो हम चल सकते हैं। = If you want, we can go.
+तो? अब क्या होगा? = So? What happens now?
+मेरी एक शर्त है। = I have one condition.
+इसमें मेरा क्या फ़ायदा है? = What's in it for me?
+अगर उसने मना किया, तो? = What if he refuses?
+क़िस्मत हमारे साथ है। = Luck is with us.
+अगर तुम्हें कुछ हुआ, तो मैं मर [जाऊँगा|जाऊँगी]। = If anything happens to you, I'll die.
+ये मुफ़्त है क्या? = Is this free?
+सब मैं संभाल [लूँगा|लूँगी]। = I'll handle everything.
+नहीं तो बहुत नुक़सान होगा। = Otherwise there'll be a big loss.
+@d Mama ji's price | Behind the wedding stage, the bandmaster polishes his trumpet.
+Bunty: मामा जी, ये हारमोनियम हमें चाहिए। = Uncle, we need this harmonium.
+Mama: ये? ये मेरे बैंड की जान है! = This? This is the life of my band!
+Zoya: अगर आप हमें एक रात के लिए दें, तो हम कल वापस कर देंगे। = If you give it to us for one night, we'll return it tomorrow.
+Mama: और अगर टूट गया, तो? = And if it breaks?
+Kabir: तो हम नया ख़रीद देंगे। = Then we'll buy you a new one.
+Mama: हम्म। मेरी एक शर्त है। = Hmm. I have one condition.
+Zoya: बोलिए। = Tell us.
+Mama: मेरा गायक बीमार है। अगर तुम लोग अभी गाना गाओगे, तो हारमोनियम तुम्हारा। = My singer is ill. If you people sing right now, the harmonium is yours.
+Kabir: गाना? यहाँ? पाँच सौ लोगों के सामने? = Sing? Here? In front of five hundred people?
+Zoya: मुझे सिर्फ़ एक हिंदी गाना आता है। = I only know one Hindi song.
+Kabir: नानी वाला? = Your grandmother's one?
+Zoya: अगर मैं भूल गई, तो? = What if I forget it?
+Kabir: तो मेरी तरफ़ देख लेना। = Then look at me.
+@q What does the bandmaster want? | They must sing | A thousand rupees | A new trumpet
+@q What does Kabir offer Zoya? | To look at him if she forgets | To sing alone | To run away
+@t अगर कल छुट्टी होगी, तो आप क्या करेंगे? = If tomorrow is a holiday, what will you do? > अगर कल छुट्टी होगी, तो मैं देर तक [सोऊँगा|सोऊँगी]। = If tomorrow is a holiday, I'll sleep late.
+@t अगर आपको बहुत पैसा मिले, तो? = What if you got a lot of money? > तो मैं पूरी दुनिया [घूमूँगा|घूमूँगी] और अपने परिवार को एक घर [दूँगा|दूँगी]। = Then I'll travel the whole world and give my family a house.
+
+#L What might have been | Regret, imagine and wish
+@w
+काश = if only, I wish
+अफ़सोस/m = regret, pity
+पछताना = to regret
+वरना = otherwise
+शायद = perhaps
+मुमकिन = possible
+नामुमकिन = impossible
+सुनाई देना = to be heard
+दिखाई देना = to be seen, appear
+तूफ़ान/m = storm
+छाता/m = umbrella
+भीगना = to get wet
+ताली/f = clapping
+तारीफ़/f = praise
+मुझसे पहले = before me
+मिल पाना = to manage to meet
+वक़्त पर = on time
+ज़िंदा = alive
+@g If it had been otherwise
+For things that did **not** happen, use the **-ta** form alone in both halves.
+{अगर मैं अमीर [होता|होती], तो ये सिनेमा ख़रीद [लेता|लेती]।} If I were rich, I would buy this cinema.
+For the past, add {होता}: {अगर तुम आते, तो मज़ा आता।} If you'd come, it would've been fun. {मैंने सोचा होता तो…} If I'd thought about it…
+@g kaash
+{काश} starts a wish and takes the same form: {काश तुम यहाँ होते!} If only you were here! Whole songs are built on this one word.
+@s
+काश मैं वहाँ [होता|होती]! = If only I were there!
+अगर मेरे पास पैसे होते, तो मैं दे [देता|देती]। = If I had money, I would give it.
+अगर तुमने मुझे बताया होता, तो मैं [आता|आती]। = If you had told me, I would have come.
+मैं तुम्हारी जगह [होता|होती], तो ऐसा नहीं [करता|करती]। = In your place, I wouldn't do that.
+काश वो ज़िंदा होते। = If only he were alive.
+ये नामुमकिन है! = This is impossible!
+मुझे अफ़सोस है। = I'm sorry about it. (I regret it.)
+तुम बाद में पछताओगे। = You will regret it later.
+हम बारिश में भीग गए। = We got wet in the rain.
+मुझे कुछ सुनाई नहीं दे रहा। = I can't hear anything.
+वो नहीं होता, तो मैं मर [जाता|जाती]। = Without him, I'd have died.
+वो वक़्त पर नहीं आया। = He didn't come on time.
+@d After the song | The wedding crowd roars. Outside, the rain begins. One umbrella, two people, one harmonium.
+Kabir: ज़ोया! सब लोग तालियाँ बजा रहे थे! = Zoya! Everyone was clapping!
+Zoya: अगर तुम सामने न होते, तो मैं भाग जाती। = If you hadn't been in front of me, I'd have run away.
+Kabir: काश नानी ये देख पातीं। = If only your Nani could have seen it.
+Zoya: अगर वो उस रात नहीं जातीं, तो सब अलग होता। = If she hadn't left that night, everything would be different.
+Kabir: हाँ। शायद ये स्टूडियो आज भी चलता। = Yes. Perhaps this studio would be running even today.
+Zoya: और मैं यहाँ पैदा होती। हिंदी अच्छी होती! = And I'd have been born here. My Hindi would be good!
+Kabir: तुम्हारी हिंदी अच्छी है। = Your Hindi is good.
+Zoya: झूठे! = Liar!
+Kabir: सच। अगर तुम मुझे पहले मिलतीं… = It's true. If you'd met me earlier…
+Zoya: तो? = Then what?
+Kabir: तो… तो हमारे पास एक बड़ा छाता होता। = Then… then we'd have a bigger umbrella.
+Zoya: बस? यही कहना था? = That's it? That's what you wanted to say?
+Bunty: अरे! ऑटो आ गया! जल्दी करो! = Hey! The auto's here! Hurry up!
+@q Why didn't Zoya run away? | Kabir was in front of her | The door was locked | The band stopped her
+@q What does Kabir almost do? | Confess his feelings | Drop the harmonium | Go back to the wedding
+@t अगर आप एक दिन के लिए हीरो होते, तो क्या करते? = If you were a film star for a day, what would you do? > मैं सब से हाथ [मिलाता|मिलाती] और एक गाना [गाता|गाती]! = I'd shake everyone's hand and sing a song!
+@t आपको किस बात का अफ़सोस है? = What do you regret? > काश मैंने हिंदी बचपन में सीखी होती। = If only I had learned Hindi in childhood.
+
+#L May it be so | Suggest, allow, wish and doubt politely
+@w
+भगवान/m = God
+ख़ुदा/m = God (Urdu)
+दुआ/f = prayer, blessing
+आशीर्वाद/m = blessing
+सलामत = safe and sound
+मुबारक = congratulations, blessed
+ताकि = so that
+चाहे = whether, even if
+कहीं = somewhere; what if
+ग़लत = wrong
+सही = right, correct
+सावधान = careful
+ख़तरा/m = danger
+हो सकता है = it's possible
+पेंच/m = screw
+नाज़ुक = delicate
+हिलाना = to shake, move
+साँस/f = breath
+@g The "may it" form
+Take the future and drop {-गा}: {जाएगा} → {जाए}, {करूँगा} → {करूँ}. It covers everything uncertain or wished for.
+| offers | {मैं जाऊँ?} | Shall I go? |
+| let's | {चलें?} | Shall we go? |
+| wishes | {ख़ुश रहो!} | May you be happy! |
+| purpose | {ताकि वो सुने} | so that he hears |
+| maybe | {शायद वो आए} | he may come |
+@g Phrases that switch it on
+{हो सकता है कि…} it may be that… {मैं [चाहता|चाहती] हूँ कि…} I want that… {ज़रूरी है कि…} it's necessary that… {कहीं … न हो} I hope it isn't…
+@s
+मैं क्या करूँ? = What should I do?
+क्या हम चलें? = Shall we go?
+भगवान करे, सब ठीक हो। = God willing, all will be well.
+हो सकता है कि वो न आए। = It's possible that he won't come.
+मैं [चाहता|चाहती] हूँ कि तुम ख़ुश रहो। = I want you to be happy.
+धीरे बोलो, ताकि कोई न सुने। = Speak softly, so that nobody hears.
+शादी मुबारक हो! = Congratulations on your wedding!
+कहीं वो चोर तो नहीं? = What if he's a thief?
+क्या मैं आपसे कुछ पूछूँ? = May I ask you something?
+जो भी हो, सच बोलो। = Whatever happens, tell the truth.
+हमेशा ख़ुश रहो, बेटा। = Always be happy, child.
+उसे बोलो कि यहाँ आए। = Tell him to come here.
+@d Opening the harmonium | One in the morning. Everyone holds their breath around the red box.
+D'Souza: सावधान। ये बहुत पुराना है। = Careful. It's very old.
+Kabir: मैं खोलूँ? = Shall I open it?
+D'Souza: नहीं, ज़ोया खोले। उसके हाथ हल्के हैं। = No, let Zoya open it. Her hands are light.
+Zoya: कहीं टूट न जाए… = I hope it doesn't break…
+Dadi: भगवान करे, अंदर हो। = God willing, it's inside.
+Bunty: और अगर न हो? = And if it isn't?
+Dadi: चुप! शुभ शुभ बोलो। = Hush! Say only lucky things.
+Zoya: एक पेंच… दो… तीन… = One screw… two… three…
+Kabir: कुछ दिख रहा है? = Can you see anything?
+Zoya: कोई साँस न ले! = Nobody breathe!
+Zoya: कपड़ा है। और कपड़े के अंदर… = There's cloth. And inside the cloth…
+D'Souza: या ख़ुदा। आख़िरी रील। = My God. The last reel.
+Dadi: दीदी, तुमने संभालकर रखी थी। = Didi, you kept it safe.
+@q Who opens the harmonium? | Zoya | Kabir | D'Souza
+@q What does Dadi tell Bunty? | To say only lucky things | To make tea | To get out
+@c {शुभ शुभ बोलो} (speak auspiciously) is what you say when someone mentions a bad outcome. It is India's "touch wood".
+@t दोस्त बीमार है। उसके लिए क्या चाहेंगे? = A friend is ill. What do you wish for them? > मैं [चाहता|चाहती] हूँ कि तुम जल्दी ठीक हो जाओ। अपना ध्यान रखो। = I want you to get well soon. Take care of yourself.
+@t आज शाम क्या करें? = What shall we do this evening? > चलो, फ़िल्म देखें! या बाहर खाना खाएँ? = Come on, let's watch a film! Or shall we eat out?
+
+#L How it feels | Say how things seem, look and feel
+@w
+लगना = to seem, feel, strike
+अच्छा लगना = to like, enjoy, feel good
+बुरा लगना = to feel hurt
+अजीब = strange
+महसूस करना = to feel
+घबराहट/f = nervousness
+शर्म/f = shame, shyness
+शर्माना = to be shy
+नाराज़ = upset, annoyed
+हैरान = surprised, amazed
+परेशान = worried, bothered
+उदास = sad
+ख़ुशी/f = happiness
+दुख/m = sorrow
+आँसू/m = tear
+चेहरे पर = on one's face
+एहसास/m = feeling, realisation
+दोस्ती/f = friendship
+@g The many lives of lagna
+| {मुझे अच्छा लगता है} | I like it |
+| {मुझे बुरा लगा} | I felt hurt |
+| {तुम सुंदर लग रही हो} | you look beautiful |
+| {ठंड लग रही है} | I'm feeling cold |
+| {आग लग गई} | a fire broke out |
+| {एक घंटा लगेगा} | it'll take an hour |
+| {वो हँसने लगी} | she started laughing |
+One picture explains them all: something **attaches** itself to someone or something.
+@g pasand or achha lagna?
+{मुझे गाने पसंद हैं} states your taste. {मुझे ये गाना अच्छा लगा} reports the effect it had on you. When a character says {तुम मुझे अच्छी लगती हो}, it means "I like you", in the romantic sense.
+@s
+मुझे यहाँ अच्छा लगता है। = I like it here.
+तुम आज बहुत सुंदर लग रही हो। = You are looking very beautiful today.
+उसे मेरी बात बुरी लगी। = He was hurt by what I said.
+मुझे ठंड लग रही है। = I'm feeling cold.
+क्या तुम मुझसे नाराज़ हो? = Are you upset with me?
+मुझे अजीब सा लग रहा है। = I have a strange feeling.
+वो बहुत उदास लग रहा था। = He was looking very sad.
+तुम मुझे अच्छे लगते हो। = I like you. (to a man)
+मुझे घबराहट हो रही है। = I'm feeling nervous.
+उसकी आँखों में आँसू थे। = There were tears in her eyes.
+ये सुनकर मैं हैरान रह [गया|गई]। = I was stunned to hear this.
+मुझे शर्म आती है। = I feel shy. (or: I am ashamed.)
+@d Two cups of tea | Four in the morning. The others are asleep between the cinema seats.
+Zoya: तुम्हें नींद नहीं आ रही? = Can't you sleep?
+Kabir: नहीं। अजीब सा लग रहा है। = No. I have a strange feeling.
+Zoya: घबराहट? = Nerves?
+Kabir: ख़ुशी भी, डर भी। अगर सब ठीक हो गया, तो तुम वापस चली जाओगी। = Happiness and fear. If everything works out, you'll go back.
+Zoya: तुम्हें बुरा लगेगा? = Will you mind?
+Kabir: बंटी को बहुत बुरा लगेगा। = Bunty will mind terribly.
+Zoya: सिर्फ़ बंटी को? = Only Bunty?
+Kabir: दादी को भी। = Dadi too.
+Zoya: और? = And?
+Kabir: और… कुर्सियों को। कुर्सियाँ तुम्हें पसंद करती हैं। = And… the chairs. The chairs like you.
+Zoya: मुझे भी यहाँ अच्छा लगता है। कुर्सियाँ, चाय… सब। = I like it here too. The chairs, the tea… all of it.
+Kabir: सब? = All of it?
+Zoya: सब। = All of it.
+Bunty: तुम दोनों चुप हो जाओ। मुझे रोना आ रहा है। = Will you two be quiet. You're making me cry.
+@q What is Kabir afraid of? | Zoya going back | Rana winning | The dark
+@q Who else is awake? | Bunty | Dadi | D'Souza
+@t आपको कब सबसे अच्छा लगता है? = When do you feel best? > जब मैं दोस्तों के साथ [होता|होती] हूँ, तब मुझे सबसे अच्छा लगता है। = I feel best when I'm with friends.
+@t आपको किस बात से ग़ुस्सा आता है? = What makes you angry? > जब लोग झूठ बोलते हैं, तब मुझे बहुत ग़ुस्सा आता है। = I get very angry when people lie.
+
+#L Tiny words, big attitude | Use hi, bhi, to, na and yaar like a native
+@w
+ही = only, exactly, very (emphasis)
+भी = also, even
+ना = right? (softener)
+तो सही = just (do it), at least
+सिर्फ़ = only
+बिल्कुल = absolutely
+सच में = really
+पागल = crazy
+दिमाग़/m = brain, mind
+बकवास/f = nonsense
+मज़ाक़/m = joke
+मज़ाक़ करना = to joke
+छोड़ो = drop it, leave it
+अरे = hey, oh
+हाय = oh! alas!
+चल = come on (to a close friend)
+क़सम से = I swear
+ख़ैर = anyway
+@g hi pins the spotlight
+{ही} sits right after the word it stresses.
+| {मैं ही [जाऊँगा|जाऊँगी]} | **I** will go, no one else |
+| {मैं कल ही [जाऊँगा|जाऊँगी]} | I'll go **tomorrow itself** |
+| {मैं [जाऊँगा|जाऊँगी] ही} | I **will** go, come what may |
+It fuses with some words: {अभी, यहीं, वहीं, यही, वही, तुम्हीं}.
+@g na, to and bhi
+{ना} at the end begs agreement: {तुम आओगे ना?} You'll come, won't you? Attached to a command it coaxes: {बताओ ना!} Oh, do tell! {भी} with a negative means "not even": {एक भी आदमी नहीं} not a single person.
+@s
+तुम आओगे ना? = You'll come, won't you?
+मैं ही पागल [था|थी]। = I was the crazy one.
+तुम पागल हो क्या? = Are you crazy or what?
+ये बकवास है! = This is nonsense!
+मैं मज़ाक़ कर [रहा था|रही थी]। = I was joking.
+बताओ ना, प्लीज़! = Come on, tell me, please!
+सिर्फ़ तुम ही मेरी मदद कर सकते हो। = Only you can help me.
+कोई भी नहीं आया। = Nobody at all came.
+मुझे कुछ भी नहीं चाहिए। = I don't want anything at all.
+छोड़ो यार, जाने दो। = Drop it, mate, let it go.
+सुनो तो सही! = Just listen, will you!
+तुम भी ना! = Oh, you! (You're impossible!)
+@d The great argument | One reel, two opinions. It is film cement versus digital scanning.
+Zoya: इसे हाथ मत लगाओ! पहले स्कैन करना ही पड़ेगा। = Don't touch it! It simply has to be scanned first.
+D'Souza: स्कैन? ये फ़िल्म है, फ़ोटोकॉपी नहीं! = Scan? This is film, not a photocopy!
+Kabir: अरे, सुनो तो सही, दोनों! = Hey, just listen, both of you!
+Zoya: ये पागल हैं क्या? रील टूट जाएगी! = Is he crazy? The reel will break!
+D'Souza: मैं पागल? मैंने ये काम तुम्हारे जन्म से पहले किया है! = Me, crazy? I did this work before you were born!
+Kabir: अंकल, वो भी सही है ना। = Uncle, she has a point too, you know.
+D'Souza: तुम तो उसकी तरफ़ ही रहोगे! = You'd take her side, of course!
+Bunty: हाँ, सबको पता है क्यों। = Yeah, everybody knows why.
+Kabir: बंटी! = Bunty!
+Bunty: क्या? मैंने कुछ भी नहीं कहा! = What? I didn't say a thing!
+Dadi: बस! एक ही रास्ता है। पहले अंकल साफ़ करेंगे, फिर ज़ोया स्कैन करेगी। = Enough! There's only one way. First Uncle will clean it, then Zoya will scan it.
+Zoya: …ये भी ठीक है। = …That's fine too.
+D'Souza: हम्म। चाय तो पिला दो। = Hmm. At least give me some tea.
+@q What are they fighting about? | How to treat the reel | Who owns the film | Who makes the tea
+@q Who settles it? | Dadi | Kabir | Bunty
+@t दोस्त बोलता है कि वो चाँद पर गया था। क्या बोलेंगे? = A friend says he went to the moon. What do you say? > क्या बकवास है! मज़ाक़ कर रहे हो ना? = What nonsense! You're joking, right?
+@t दोस्त को पार्टी में बुलाइए। = Invite a friend to a party. > यार, कल मेरे घर पार्टी है। आओगे ना? बहुत मज़ा आएगा! = Mate, there's a party at my place tomorrow. You'll come, won't you? It'll be great fun!
+
+#L Get it done | Say what gets done, and get others to do things
+@w
+करवाना = to get done (by someone)
+बनवाना = to get made
+बुलवाना = to send for
+सिखाना = to teach
+पिलाना = to give to drink
+खिलाना = to feed
+सुलाना = to put to sleep
+हँसाना = to make laugh
+रुलाना = to make cry
+जलाना = to burn, light
+जलना = to burn (by itself)
+धोना = to wash
+मरम्मत/f = repair
+क़ानून/m = law
+सरकार/f = government
+गिरफ़्तार करना = to arrest
+जाँच/f = investigation, test
+अनुमति/f = permission (formal)
+@g Chains of doing
+Many verbs come in threes: it happens, someone does it, someone has it done.
+| {बनना} | {बनाना} | {बनवाना} |
+| be made | make | have made |
+| {जलना} | {जलाना} | {जलवाना} |
+| burn | set alight | have burned |
+| {देखना} | {दिखाना} | {दिखवाना} |
+| see | show | have shown |
+@g The passive: past form + jaana
+{यहाँ हिंदी बोली जाती है।} Hindi is spoken here. {उसे मार दिया गया।} He was killed. With {से} and a negative it means "can't bear to": {मुझसे देखा नहीं जाता।} I can't bear to watch.
+@s
+मैंने गाड़ी ठीक करवाई। = I got the car fixed.
+यहाँ हिंदी बोली जाती है। = Hindi is spoken here.
+उसे गिरफ़्तार कर लिया गया। = He was arrested.
+मुझसे ये नहीं होगा। = I won't be able to do this.
+माँ बच्चे को खाना खिला रही है। = The mother is feeding the child.
+तुम मुझे हमेशा हँसाते हो। = You always make me laugh.
+मुझे हिंदी सिखाओगे? = Will you teach me Hindi?
+डॉक्टर को बुलवाओ! = Send for the doctor!
+ये घर मेरे दादा ने बनवाया था। = My grandfather had this house built.
+उसे रुलाओ मत। = Don't make her cry.
+सड़क बंद कर दी गई है। = The road has been closed.
+मुझसे चला नहीं जाता। = I can't walk (any more).
+@d Frame by frame | A borrowed scanner hums in the projection room. Pictures appear on a laptop.
+Zoya: रील साफ़ की जा चुकी है। अब स्कैन हो रही है। = The reel has been cleaned. Now it's being scanned.
+Kabir: कुछ दिखा? = Can you see anything?
+Zoya: नानी गा रही हैं… पीछे कोई खड़ा है। = Nani is singing… someone's standing behind.
+D'Souza: फ़िल्म वहीं रोको! = Stop the film right there!
+Zoya: उसके हाथ में क्या है? = What's in his hand?
+Kabir: बोतल। वो कुछ गिरा रहा है… = A bottle. He's pouring something…
+D'Souza: वो स्टूडियो जला रहा है। = He's burning the studio.
+Zoya: कैमरा चल रहा था! आग फ़िल्म में रिकॉर्ड हो गई! = The camera was running! The fire got recorded on film!
+Kabir: चेहरा? चेहरा दिखाओ! = The face? Show the face!
+Zoya: विक्रम मल्होत्रा। राणा का बाप। = Vikram Malhotra. Rana's father.
+Dadi: उसने किसी से नहीं करवाया। उसने ख़ुद किया। = He didn't have it done by anyone. He did it himself.
+Kabir: मीरा जी को बुलवाओ। अभी! = Send for Meera ji. Now!
+@q What did the camera record? | Vikram starting the fire | Noor leaving | A wedding
+@q Who do they send for? | The lawyer | The doctor | The police
+@t आपने हाल में क्या ठीक करवाया? = What have you had fixed recently? > मैंने अपना फ़ोन ठीक करवाया। वो टूट गया था। = I got my phone fixed. It had broken.
+@t आपको कौन हँसाता है? = Who makes you laugh? > मेरा छोटा भाई मुझे हमेशा हँसाता है। = My little brother always makes me laugh.
+
+#L Chai-shai and wala | Play with echoes, doubles and the magic word wala
+@w
+वाला = the one, the … guy, about to
+चायवाला/m = tea seller
+धीरे धीरे = slowly, gradually
+कभी न कभी = some day or other
+कोई न कोई = someone or other
+अलग अलग = different, separate
+साथ साथ = side by side
+बीच में = in the middle
+गपशप/f = gossip
+चाय-वाय = tea and so on
+आस-पास = around, nearby
+इधर-उधर = here and there
+दाम/m = price
+रसीद/f = receipt
+नमूना/m = sample, "a character"
+दुकानदार/m = shopkeeper
+जुगाड़/m = clever makeshift fix
+ख़ाली = empty, free
+@g wala does everything
+| {चायवाला} | the tea man |
+| {नीला वाला} | the blue one |
+| {दिल्ली वाले} | people from Delhi |
+| {मैं जाने [वाला|वाली] हूँ} | I'm about to go |
+| {घर वाले} | the family, folks at home |
+@g Say it twice
+Repeat a word for "each", "all over" or "bit by bit": {गरम गरम चाय} (piping hot tea), {घर घर में} (in every home), {चलते चलते} (while walking along).
+Swap the first letter for **v** or **sh** to mean "and all that stuff": {चाय-वाय}, {काम-वाम}, {शादी-वादी}. It can sound dismissive: {मुझे प्यार-व्यार नहीं चाहिए।}
+@s
+मुझे नीला वाला दिखाइए। = Show me the blue one.
+मैं अभी निकलने [वाला|वाली] हूँ। = I'm just about to leave.
+धीरे धीरे सब सीख जाओगे। = Slowly, slowly you'll learn it all.
+चलो, चाय-वाय पीते हैं। = Come on, let's have tea or something.
+गरम गरम समोसे खाओ! = Eat piping hot samosas!
+फ़िल्म शुरू होने वाली है। = The film is about to begin.
+घर वाले क्या कहेंगे? = What will the family say?
+कोई न कोई रास्ता होगा। = There must be some way or other.
+वो इधर-उधर देख रहा था। = He was looking here and there.
+बात करते करते रात हो गई। = Night fell as we talked and talked.
+जुगाड़ हो जाएगा, चिंता मत करो। = We'll rig something up, don't worry.
+मुझे शादी-वादी नहीं करनी! = I don't want to get married and all that!
+@d Chor Bazaar | They need a rare lamp for the projector. Bunty knows a guy who knows a guy.
+Bunty: यहाँ सब मिलता है। पंखा-वंखा, रेडियो-वेडियो… = You get everything here. Fans and things, radios and things…
+Shopkeeper: आइए मैडम! पुराना वाला चाहिए या नया वाला? = Come, madam! Do you want an old one or a new one?
+Zoya: प्रोजेक्टर वाला बल्ब। बड़ा वाला। = A projector bulb. The big kind.
+Shopkeeper: वो? मुंबई में सिर्फ़ दो थे। एक अभी बिकने वाला है। = That? There were only two in Mumbai. One is about to be sold.
+Kabir: किसको? = To whom?
+Shopkeeper: एक बड़ी गाड़ी वाले साहब को। = To a gentleman with a big car.
+Zoya: राणा! वो बल्ब क्यों ख़रीद रहा है? = Rana! Why is he buying a bulb?
+Kabir: ताकि हम फ़िल्म न दिखा सकें। = So that we can't show the film.
+Bunty: भाई, दाम बोलो। = Brother, name your price.
+Shopkeeper: वो दस हज़ार दे रहे हैं। = He's paying ten thousand.
+Bunty: हम… दो हज़ार, और ज़िंदगी भर गरम गरम समोसे! = We'll give… two thousand, and piping hot samosas for life!
+Shopkeeper: …चटनी के साथ? = …With chutney?
+Bunty: हरी वाली भी, लाल वाली भी। = The green one and the red one.
+@q Who else wants the bulb? | Rana | Mr D'Souza | The police
+@q How do they win it? | Money plus samosas for life | They steal it | They pay ten thousand
+@t आप अभी क्या करने वाले हैं? = What are you about to do? > मैं अभी खाना खाने [वाला|वाली] हूँ। = I'm just about to eat.
+@t शादी में क्या क्या होता है? = What all happens at a wedding? > खाना-वाना, नाच-गाना, और बहुत सारे रिश्तेदार! = Food and all, singing and dancing, and lots of relatives!
+
+#L Aap, tum, tu | Shift closeness, argue and make up
+@w
+तू = you (intimate or rude)
+तेरा = your (intimate or rude)
+तुझे = to you (intimate or rude)
+बहस/f = argument, debate
+झगड़ा/m = fight, quarrel
+राय/f = opinion
+सहमत = in agreement
+ग़लतफ़हमी/f = misunderstanding
+माफ़ी/f = forgiveness, apology
+माफ़ करना = to forgive
+हक़/m = right, claim
+लालच/m = greed
+रिश्वत/f = bribe
+ठुकराना = to reject, turn down
+साफ़ साफ़ = clearly, plainly
+वजह/f = reason
+ईमानदार = honest
+मतलबी = selfish
+@g Climbing down the ladder
+Watch for the moment a character changes "you". It is a plot event.
+- {आप} → {तुम}: we're friends now, or something more.
+- {तुम} → {तू}: we're inseparable, or I'm furious.
+- {तुम} → {आप}: ice. The relationship just died.
+| {तू है} | {तू करता है} | {तू कर!} |
+| {तुम हो} | {तुम करते हो} | {तुम करो!} |
+| {आप हैं} | {आप करते हैं} | {आप कीजिए!} |
+@g Disagreeing without a war
+{मुझे ऐसा नहीं लगता} I don't think so. {आपकी बात सही है, लेकिन…} You have a point, but… {मैं सहमत नहीं हूँ} I don't agree. {असल में…} Actually…
+@s
+तू कहाँ है? = Where are you? (close friend)
+तेरा दिमाग़ ख़राब है क्या? = Are you out of your mind?
+मैं तुझे सब [बताऊँगा|बताऊँगी]। = I'll tell you everything.
+मुझे माफ़ कर दो। = Forgive me.
+तुम्हें कोई हक़ नहीं है। = You have no right.
+मैं आपसे सहमत नहीं हूँ। = I don't agree with you.
+ये सब एक ग़लतफ़हमी है। = This is all a misunderstanding.
+साफ़ साफ़ बोलो। = Say it plainly.
+क्या वजह है? = What is the reason?
+मुझे ऐसा नहीं लगता। = I don't think so.
+हमारा झगड़ा ख़त्म। दोस्त? = Our fight is over. Friends?
+तुम बहुत मतलबी हो! = You are so selfish!
+@d Interval cliffhanger | Rana finds Zoya alone at the gate. He holds out an envelope.
+Rana: ज़ोया जी, लंदन में आपके लिए एक नौकरी है। बड़ा स्टूडियो। = Zoya ji, there's a job for you in London. A big studio.
+Zoya: आप साफ़ साफ़ बोलिए। आपको क्या चाहिए? = Speak plainly. What do you want?
+Rana: सिर्फ़ वो रील। और आप आज रात उड़ जाइए। = Only that reel. And you fly out tonight.
+Zoya: ये रिश्वत है। मुझे नहीं चाहिए। = This is a bribe. I don't want it.
+Rana: सोच लीजिए। = Think it over.
+Kabir: ज़ोया? ये लिफ़ाफ़ा… टिकट? तुम जा रही हो? = Zoya? This envelope… a ticket? You're leaving?
+Zoya: नहीं! कबीर, ये एक ग़लतफ़हमी है। = No! Kabir, this is a misunderstanding.
+Kabir: आप जाइए, ज़ोया जी। = Please go, Zoya ji.
+Zoya: “आप”? अब मैं “आप” हो गई? = "Aap"? So now I'm "aap"?
+Bunty: कबीर! ज़ोया! अंदर आओ! जल्दी! = Kabir! Zoya! Come inside! Quick!
+Kabir: क्या हुआ? = What happened?
+Bunty: रील… रील ग़ायब है! = The reel… the reel is gone!
+@q Why does "aap" hurt Zoya? | It makes them strangers again | It is grammatically wrong | It means "liar"
+@q What has happened inside? | The reel has vanished | Dadi has fallen | The lamp broke
+@t दोस्त नाराज़ है। माफ़ी माँगिए। = A friend is upset. Apologise. > मुझे माफ़ कर दो, यार। ग़लती मेरी थी। = Forgive me, mate. It was my mistake.
+@t क्या पैसा सबसे ज़रूरी चीज़ है? = Is money the most important thing? > मैं सहमत नहीं हूँ। मुझे लगता है कि परिवार और दोस्त ज़्यादा ज़रूरी हैं। = I don't agree. I think family and friends are more important.

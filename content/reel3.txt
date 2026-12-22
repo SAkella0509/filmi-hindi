@@ -1,0 +1,571 @@
+#R 3 | Telling stories | Say what happened, what you used to do and what you have to do.
+#L She came, she left | Tell simple stories in the past
+@w
+गया = went (m)
+आया = came (m)
+हुआ = happened, became
+मिला = met, was found (m)
+पहुँचा = arrived (m)
+गिरना = to fall
+भागना = to run, run away
+मरना = to die
+बचना = to be saved, survive
+रुकना = to stop, stay
+निकलना = to come out, set off
+अचानक = suddenly
+आख़िर = in the end, after all
+आवाज़/f = voice, sound
+धुआँ/m = smoke
+सीढ़ी/f = stairs, ladder
+लौटना = to return
+बीता = passed, gone by
+@g Past simple for coming, going and being
+For verbs of movement and change, add **-a, -i, -e** to the stem. It agrees with the doer.
+| {लड़का आया} | the boy came |
+| {लड़की आई} | the girl came |
+| {लोग आए} | the people came |
+Two irregulars to know cold: {जाना} → {गया, गई, गए} and {होना} → {हुआ, हुई, हुए}.
+@g Hua: the film word
+{क्या हुआ?} (What happened? What's wrong?) may be the most common line in Hindi films. The usual reply is {कुछ नहीं} (nothing), and it is always a lie.
+@s
+क्या हुआ? = What happened?
+वो कल लंदन से आई। = She came from London yesterday.
+मैं बाज़ार [गया|गई]। = I went to the market.
+हम रात को पहुँचे। = We arrived at night.
+बच्चा सीढ़ी से गिर गया। = The child fell down the stairs.
+चोर भाग गया! = The thief ran away!
+वो बच गई। = She survived.
+अचानक एक आवाज़ आई। = Suddenly there was a sound.
+तुम कब लौटे? = When did you return?
+कुछ नहीं हुआ। = Nothing happened.
+मुझे तुम्हारा फ़ोन मिला। = I found your phone.
+कई साल बीत गए। = Many years went by.
+@d What Dadi saw | At last Dadi sits down. Nobody touches their tea.
+Kabir: दादी, उस रात क्या हुआ? = Dadi, what happened that night?
+Dadi: मैं दस साल की थी। मैं स्टूडियो में सो रही थी। = I was ten years old. I was sleeping in the studio.
+Dadi: अचानक धुआँ आया। मैं उठी और भागी। = Suddenly smoke came. I got up and ran.
+Zoya: फिर? = And then?
+Dadi: मैं सीढ़ी पर गिर गई। तब नूर दीदी आई। = I fell on the stairs. Then Noor didi came.
+Zoya: नानी? = My grandmother?
+Dadi: हाँ। वो आग में वापस आई। मेरे लिए। = Yes. She came back into the fire. For me.
+Dadi: हम दोनों बाहर निकले। हम बच गए। = We both got out. We were saved.
+Zoya: और उसके बाद? = And after that?
+Dadi: अगले दिन वो चली गई। कभी नहीं लौटी। = The next day she left. She never came back.
+@q Who saved little Shanti? | Noor | D'Souza | The studio owner
+@q What did Noor do the next day? | She left for good | She finished the film | She went to the police
+@c {दीदी} means older sister. It is used for any woman a bit older than you, just as {भैया} is for men.
+@t कल क्या हुआ? = What happened yesterday? > कल मेरे दोस्त आए। हम बाहर गए और रात को लौटे। = Yesterday my friends came. We went out and got back at night.
+@t आप यहाँ कैसे पहुँचे? = How did you get here? > मैं घर से [निकला|निकली] और ट्रेन से यहाँ [पहुँचा|पहुँची]। = I left home and got here by train.
+
+#L Who did it? | Say who ate, saw, said and broke what
+@w
+ने = marks the doer in the past
+किया = did
+दिया = gave
+लिया = took
+खाया = ate
+पिया = drank
+देखा = saw
+सुना = heard
+कहा = said
+लिखना = to write
+तोड़ना = to break
+चुराना = to steal
+मारना = to hit, kill
+चिट्ठी/f = letter
+राज़/m = secret
+चोर/m = thief
+ग़लती/f = mistake
+छुपाना = to hide (something)
+@g The "ne" rule
+When someone **did something to something** in the past, the doer gets {ने}, and the verb agrees with the **object**.
+| {कबीर ने खाना खाया} | food is masculine → {खाया} |
+| {कबीर ने रोटी खाई} | roti is feminine → {खाई} |
+| {ज़ोया ने खाना खाया} | still {खाया}: Zoya's gender doesn't count |
+Forms: {मैंने, तुमने, आपने, उसने, हमने, उन्होंने, किसने}.
+@g When to skip it
+No {ने} with coming, going and being ({आना, जाना, होना, बैठना, सोना}), and none with {लाना, बोलना, भूलना}. If the object has {को}, the verb freezes in the **-a** form: {मैंने ज़ोया को देखा।}
+@s
+मैंने खाना खाया। = I ate food.
+उसने चाय पी। = She drank tea.
+तुमने क्या कहा? = What did you say?
+किसने किया? = Who did it?
+मैंने कुछ नहीं किया। = I didn't do anything.
+उन्होंने मुझे एक चिट्ठी दी। = They gave me a letter.
+क्या तुमने वो फ़िल्म देखी? = Did you see that film?
+चोर ने पैसे चुराए। = The thief stole the money.
+मैंने तुम्हारी आवाज़ सुनी। = I heard your voice.
+हमने एक ग़लती की। = We made a mistake.
+उसने मेरा दिल तोड़ा। = He broke my heart.
+आपने मुझे क्यों नहीं बताया? = Why didn't you tell me?
+@d The letter | Dadi opens an old biscuit tin. Inside lies a folded letter.
+Dadi: नूर दीदी ने मुझे ये दिया। = Noor didi gave me this.
+Zoya: चिट्ठी! आपने ये किसी को दिखाई? = A letter! Did you show this to anyone?
+Dadi: नहीं। मैंने वादा किया था। = No. I had promised.
+Kabir: दादी! आपने मुझे कभी नहीं बताया! = Dadi! You never told me!
+Dadi: तुमने कभी नहीं पूछा। = You never asked.
+Zoya: “शांति, मैंने उसे देखा। उसने आग लगाई।” = "Shanti, I saw him. He set the fire."
+Kabir: किसने? = Who did?
+Zoya: नानी ने नाम नहीं लिखा। = Nani didn't write the name.
+Zoya: “सच आख़िरी रील में है। मैंने उसे छुपा दिया।” = "The truth is in the last reel. I have hidden it."
+Bunty: अरे बाप रे! = Oh my goodness!
+@q What did Noor see? | Someone starting the fire | A thief taking money | The film burning
+@q Where is the proof? | In the last reel | In the letter | In the biscuit tin
+@c {अरे बाप रे!} is literally "oh father!" Use it for shock of any size, from a big bill to a tiger.
+@t आपने आज क्या खाया? = What did you eat today? > मैंने दाल और रोटी खाई, और चाय पी। = I ate lentils and roti, and drank tea.
+@t आपने कौन सी फ़िल्म देखी? = Which film did you watch? > मैंने एक पुरानी हिंदी फ़िल्म देखी। मुझे बहुत पसंद आई। = I watched an old Hindi film. I liked it a lot.
+
+#L Have you ever? | Talk about experiences and what had already happened
+@w
+कभी = ever
+कभी नहीं = never
+पहली बार = first time
+बार/f = time, occasion
+अब तक = until now
+किसी = someone (before a postposition)
+खोना = to lose
+पाना = to get, attain
+समझा = understood
+सोचना = to think
+मुलाक़ात/f = meeting
+विदेश/m = abroad, foreign land
+मेहनत/f = hard work
+कमाना = to earn
+नौकरी/f = job
+शादी/f = wedding, marriage
+जन्म/m = birth
+दीवार/f = wall
+@g Have done, had done
+Take the past form and add "to be".
+| {मैंने देखा है} | I have seen |
+| {मैंने देखा था} | I had seen, I saw (a while back) |
+| {वो आई है} | she has come |
+| {वो आई थी} | she had come, she came (then) |
+@g Hindi uses "had" more than English
+For anything finished some time ago, Hindi likes {था}: {मैं पिछले साल दिल्ली [गया था|गई थी]।} English would just say "I went to Delhi last year."
+@s
+क्या आप कभी भारत गए हैं? = Have you ever been to India?
+मैंने ये फ़िल्म देखी है। = I have seen this film.
+मैं पहली बार मुंबई [आया|आई] हूँ। = I have come to Mumbai for the first time.
+मैंने ऐसा कभी नहीं सोचा था। = I had never thought so.
+उसने बहुत मेहनत की है। = She has worked very hard.
+क्या तुमने खाना खाया है? = Have you eaten?
+मैंने उसे कहीं देखा है। = I've seen him somewhere.
+तुमने वादा किया था! = You had promised!
+उनकी शादी दिल्ली में हुई थी। = Their wedding was in Delhi.
+मेरा जन्म लंदन में हुआ था। = I was born in London.
+वो अब तक नहीं आया है। = He hasn't come yet.
+हमने सब कुछ खो दिया है। = We have lost everything.
+@d On the roof | Night. The city hums below. Kabir and Zoya share one packet of peanuts.
+Kabir: तुमने कभी ऐसा शहर देखा है? = Have you ever seen a city like this?
+Zoya: कभी नहीं। लंदन बड़ा है, लेकिन चुप है। = Never. London is big, but it's quiet.
+Kabir: तुम यहाँ क्यों आई हो? सिर्फ़ नानी के लिए? = Why have you come here? Just for your grandmother?
+Zoya: मैंने अपनी नौकरी छोड़ दी है। = I have quit my job.
+Kabir: क्या! क्यों? = What! Why?
+Zoya: मैंने दस साल मेहनत की थी। लेकिन मैं ख़ुश नहीं थी। = I had worked hard for ten years. But I wasn't happy.
+Kabir: और अब? = And now?
+Zoya: अब… मुझे पहले कभी ऐसा नहीं लगा था। = Now… I've never felt this way before.
+Kabir: कैसा? = What way?
+Zoya: कुछ नहीं। मूँगफली ख़त्म हो गई है। = Nothing. The peanuts are finished.
+@q What has Zoya given up? | Her job | Her flat | Her search
+@q What does she do at the end? | Dodges the question | Confesses her love | Leaves for London
+@t क्या आपने कभी भारतीय खाना खाया है? = Have you ever eaten Indian food? > हाँ, मैंने बहुत बार खाया है। मुझे बहुत पसंद है। = Yes, I have eaten it many times. I like it a lot.
+@t आप पिछले साल कहाँ गए थे? = Where did you go last year? > पिछले साल मैं इटली [गया था|गई थी]। = Last year I went to Italy.
+
+#L When I was little | Describe how life used to be
+@w
+बचपन/m = childhood
+स्कूल/m = school
+खेलना = to play
+सड़क पर = on the road, in the street
+बगीचा/m = garden
+पेड़/m = tree
+नदी/f = river
+गाँव/m = village
+पड़ोसी/m = neighbour
+डाँटना = to scold
+शरारत/f = mischief
+अक्सर = often
+हर = every
+उन दिनों = in those days
+छुट्टी/f = holiday, day off
+बताया = told
+बिजली/f = electricity, lightning
+पतंग/f = kite
+@g Used to
+Swap {हूँ} or {है} for {था, थी, थे} and a habit moves into the past.
+| {मैं खेलता हूँ} | I play |
+| {मैं खेलता था} | I used to play |
+@g Was doing
+The same trick works with {रहा}.
+| {मैं खेल रहा हूँ} | I am playing |
+| {मैं खेल रहा था} | I was playing |
+A common pattern is "I was doing X when Y happened": {मैं सो [रहा था|रही थी], तब फ़ोन आया।}
+@s
+बचपन में मैं यहाँ [खेलता था|खेलती थी]। = In childhood I used to play here.
+हम हर रविवार फ़िल्म देखते थे। = We used to watch a film every Sunday.
+मेरी नानी कहानियाँ सुनाती थीं। = My grandmother used to tell stories.
+मैं सो [रहा था|रही थी]। = I was sleeping.
+तुम उस समय क्या कर रहे थे? = What were you doing at that time?
+बारिश हो रही थी और बिजली नहीं थी। = It was raining and there was no electricity.
+पहले मैं बहुत [डरता था|डरती थी]। = I used to be very scared before.
+वो मुझे रोज़ चिट्ठी लिखता था। = He used to write me a letter every day.
+हम गाँव में रहते थे। = We used to live in a village.
+टीचर अक्सर डाँटते थे। = The teacher often used to scold us.
+वो किसी से बात कर रही थी। = She was talking to someone.
+गाँव में एक नदी बहती थी। = A river used to flow in the village.
+@d Kabir's cinema childhood | Kabir shows Zoya pencil marks on the projection room wall.
+Zoya: ये दीवार पर क्या है? = What's this on the wall?
+Kabir: मेरी ऊँचाई! पापा हर साल लिखते थे। = My height! Dad used to write it every year.
+Zoya: तुम बचपन में यहाँ रहते थे? = You used to live here as a child?
+Kabir: हाँ। मैं स्कूल के बाद यहाँ आता था। फ़िल्म देखता था। = Yes. I used to come here after school. I'd watch films.
+Zoya: रोज़? = Every day?
+Kabir: रोज़। दादी डाँटती थीं। लेकिन वो भी मेरे साथ देखती थीं। = Every day. Dadi used to scold me. But she'd watch with me too.
+Zoya: मैं भी नानी के साथ हिंदी फ़िल्में देखती थी। = I used to watch Hindi films with my grandmother too.
+Kabir: समझती थीं? = Did you understand them?
+Zoya: कुछ नहीं! बस रोती थी, जब वो रोती थीं। = Nothing! I just cried when she cried.
+Kabir: फिर तुम सब समझती थीं। = Then you understood everything.
+@q What is on the wall? | Marks of Kabir's height | Film names | Phone numbers
+@q What did little Zoya do during Hindi films? | Cried when her grandmother cried | Slept | Sang along
+@t बचपन में आप क्या करते थे? = What did you use to do in childhood? > बचपन में मैं दोस्तों के साथ बाहर [खेलता था|खेलती थी]। = In childhood I used to play outside with friends.
+@t कल रात आप क्या कर रहे थे? = What were you doing last night? > कल रात मैं एक हिंदी फ़िल्म देख [रहा था|रही थी]। = Last night I was watching a Hindi film.
+
+#L I have to go | Talk about needs, duties and advice
+@w
+पड़ना = to have to; to fall
+चाहिए = should
+ज़रूरी = necessary, important
+सच बोलना = to tell the truth
+इजाज़त/f = permission
+दवा/f = medicine
+डॉक्टर/m = doctor
+आराम/m = rest
+आराम करना = to rest
+कोर्ट/m = court
+वकील/m = lawyer
+फ़ीस/f = fee
+भरोसा/m = trust
+भरोसा करना = to trust
+ध्यान/m = attention, care
+ध्यान रखना = to take care
+फ़ैसला/m = decision
+मजबूर = forced, helpless
+@g Three levels of "must"
+All of them use the "to me" form plus a **-na** verb.
+| {मुझे जाना है} | I have to go, I'm meant to go |
+| {मुझे जाना चाहिए} | I should go |
+| {मुझे जाना पड़ेगा} | I'll be forced to go |
+@g The object pulls the strings
+The **-na** verb and what follows agree with the object: {मुझे चाय पीनी है} (tea is feminine), {मुझे काम करना है} (work is masculine). Many speakers skip this in casual talk, so don't let it slow you down.
+@s
+मुझे जाना है। = I have to go.
+आपको डॉक्टर के पास जाना चाहिए। = You should go to the doctor.
+मुझे रोज़ काम करना पड़ता है। = I have to work every day.
+तुम्हें सच बोलना पड़ेगा। = You will have to tell the truth.
+हमें वकील से मिलना चाहिए। = We should meet a lawyer.
+तुम्हें आराम करना चाहिए। = You should rest.
+मुझे कुछ कहना है। = I have to say something.
+अपना ध्यान रखना। = Take care of yourself.
+मुझ पर भरोसा करो। = Trust me.
+आपको इतना काम नहीं करना चाहिए। = You shouldn't work so much.
+मुझे ये फ़ैसला लेना पड़ा। = I had to take this decision.
+क्या मुझे टिकट लेना पड़ेगा? = Will I have to get a ticket?
+@d We need a lawyer | Advocate Meera Joshi's office is above a sweet shop. Papers cover every chair.
+Meera: बैठिए। काग़ज़ नीचे रख दीजिए। क्या करना है? = Sit. Put the papers on the floor. What needs doing?
+Kabir: हमें अपना सिनेमा बचाना है। = We have to save our cinema.
+Meera: राणा के पास काग़ज़ हैं। आपको सबूत लाना पड़ेगा। = Rana has papers. You will have to bring proof.
+Zoya: एक रील है। उसमें सब सच है। = There's a reel. The whole truth is in it.
+Meera: अच्छा! कहाँ है? = Good! Where is it?
+Zoya: वही तो ढूँढना है। = That's what we have to find.
+Meera: फिर जल्दी ढूँढिए। हमें बीस तारीख़ को कोर्ट जाना है। = Then find it fast. We have to go to court on the twentieth.
+Kabir: और फ़ीस? हमारे पास ज़्यादा पैसे नहीं हैं। = And the fee? We don't have much money.
+Meera: मुझे पैसे नहीं चाहिए। मेरे पिता इस सिनेमा में रोज़ जाते थे। = I don't want money. My father used to go to this cinema every day.
+Bunty: मैडम, आपको फ़्री समोसे मिलेंगे! = Madam, you'll get free samosas!
+@q What must they bring to court? | Proof | Money | Mr D'Souza
+@q Why does Meera work for free? | Her father loved the cinema | She is Kabir's aunt | She hates Rana
+@t आज आपको क्या करना है? = What do you have to do today? > आज मुझे बहुत काम करना है, और दोस्त से मिलना है। = Today I have to do a lot of work, and meet a friend.
+@t मेरे सिर में दर्द है। मुझे क्या करना चाहिए? = I have a headache. What should I do? > आपको दवा लेनी चाहिए और आराम करना चाहिए। = You should take medicine and rest.
+
+#L First this, then that | Link actions into a smooth story
+@w
+पहनना = to wear, put on
+कपड़ा/m = cloth, clothes
+नहाना = to bathe
+तैयार होना = to get ready
+नाश्ता/m = breakfast
+सोचकर = having thought
+डिब्बा/m = box, tin, compartment
+खिड़की/f = window
+अँधेरा/m = darkness
+रोशनी/f = light
+चिल्लाना = to shout
+मुस्कुराना = to smile
+पकड़ना = to catch, grab
+फिर से = again
+तुरंत = immediately
+के बजाय = instead of
+हाथ मिलाना = to shake hands
+दौड़ना = to run
+@g Having done: -kar
+Glue {कर} to a stem to say "having done, after doing". It lets one sentence carry a whole chain of events.
+{घर जाकर, खाना खाकर, मैं सो [गया|गई]।} I went home, ate and fell asleep. The verb {करना} itself becomes {करके}.
+@g Began to
+**-ne** + {लगना} means "to start doing": {वो रोने लगी।} She began to cry. {बारिश होने लगी।} It started to rain.
+@s
+खाना खाकर जाना। = Eat before you go.
+वो मुझे देखकर मुस्कुराई। = She saw me and smiled.
+घर जाकर फ़ोन करना। = Call me when you get home.
+सोचकर बताओ। = Think about it and tell me.
+वो अचानक रोने लगी। = She suddenly began to cry.
+बारिश होने लगी। = It started raining.
+नहाकर तैयार हो जाओ। = Bathe and get ready.
+काम ख़त्म करके आओ। = Finish the work and come.
+दरवाज़ा खोलकर देखो। = Open the door and look.
+वो चिल्लाने लगा। = He started shouting.
+मैं दौड़कर [आया|आई]। = I came running.
+बैठकर बात करते हैं। = Let's sit and talk.
+@d The hidden camera room | Zoya notices a wall that sounds hollow. She knocks again.
+Zoya: कबीर, सुनो। ये दीवार अलग है। = Kabir, listen. This wall is different.
+Kabir: हाथ लगाकर देखता हूँ… अंदर कुछ नहीं है! = Let me feel it… there's nothing inside!
+Bunty: हटो! मैं दौड़कर तोड़ता हूँ! = Move! I'll take a run and break it!
+Kabir: बंटी, रुको! = Bunty, stop!
+Zoya: अरे! वो गिर गया! = Oh! He fell!
+Bunty: मैं ठीक हूँ… यहाँ बहुत अँधेरा है। = I'm fine… it's very dark in here.
+Kabir: रोशनी लेकर आओ! = Bring a light!
+Zoya: ये एक कमरा है। देखो, नानी के कपड़े! = It's a room. Look, Nani's clothes!
+Kabir: और एक डिब्बा। खोलकर देखें? = And a tin. Shall we open it and look?
+Zoya: रील का डिब्बा है! लेकिन… = It's a reel tin! But…
+Kabir: ख़ाली है। कोई रील लेकर चला गया। = It's empty. Someone took the reel and left.
+@q How do they get through the wall? | Bunty runs into it | Zoya finds a key | Dadi opens it
+@q What is in the reel tin? | Nothing | The last reel | A letter
+@t सुबह उठकर आप क्या करते हैं? = What do you do after getting up in the morning? > मैं उठकर [नहाता|नहाती] हूँ, नाश्ता करके काम पर [जाता|जाती] हूँ। = I get up, bathe, have breakfast and go to work.
+@t घर पहुँचकर आप क्या करेंगे? = What will you do when you get home? > घर पहुँचकर मैं खाना [बनाऊँगा|बनाऊँगी] और फ़िल्म [देखूँगा|देखूँगी]। = When I get home I'll cook and watch a film.
+
+#L The one who… | Describe exactly who or what you mean
+@w
+जो = who, which, that
+जिस = who, which (before a postposition)
+जहाँ = where, the place where
+जितना = as much as
+जैसा = like, as
+वही = the very same
+कुछ भी = anything
+कोई भी = anyone
+जो भी = whatever, whoever
+चमकना = to shine
+मतलब/m = meaning
+शब्द/m = word
+वाक्य/m = sentence
+बग़ल में = next to
+नक़्शा/m = map
+निशान/m = mark, sign
+असली = real, genuine
+नक़ली = fake
+@g Pairs that point: jo … woh
+English says "the man who came is my brother". Hindi makes a matched pair: {जो आदमी आया, वो मेरा भाई है।} Literally "which man came, he is my brother".
+| {जो … वो} | the one who … he |
+| {जहाँ … वहाँ} | where … there |
+| {जब … तब} | when … then |
+| {जितना … उतना} | as much … that much |
+| {जैसा … वैसा} | as … so |
+@g Before a postposition
+{जो} becomes {जिस}, or {जिन} in the plural: {जिस लड़की को मैं [जानता|जानती] हूँ, वो यहाँ नहीं है।} The girl I know isn't here.
+@s
+जो लड़का वहाँ खड़ा है, वो मेरा भाई है। = The boy standing there is my brother.
+जो तुम चाहो, वो करो। = Do whatever you want.
+जहाँ तुम जाओगे, वहाँ मैं [आऊँगा|आऊँगी]। = Where you go, I will come.
+जब मैं [छोटा था|छोटी थी], तब हम गाँव में रहते थे। = When I was small, we lived in a village.
+इस शब्द का मतलब क्या है? = What does this word mean?
+जितना चाहिए, उतना लो। = Take as much as you need.
+ये वही आदमी है! = This is the very same man!
+मुझे जो पसंद है, वो बहुत महँगा है। = What I like is very expensive.
+जिसने ये किया, वो यहीं है। = The one who did this is right here.
+कुछ भी हो, मैं तुम्हारे साथ हूँ। = Whatever happens, I am with you.
+जो होगा, देखा जाएगा। = We'll deal with whatever comes.
+ये असली है या नक़ली? = Is this real or fake?
+@d The man in the photo | Behind Noor's mirror, Zoya finds a second photograph.
+Zoya: ये वही जगह है जहाँ आग लगी थी। = This is the very place where the fire broke out.
+D'Souza: हाँ। और जो आदमी बीच में खड़ा है, वो मालिक था। अनवर साहब। = Yes. And the man standing in the middle was the owner. Anwar sahab.
+Kabir: और जो उनकी बग़ल में है? = And the one next to him?
+D'Souza: वो प्रोड्यूसर था। विक्रम मल्होत्रा। = That was the producer. Vikram Malhotra.
+Zoya: मल्होत्रा? जिसका बेटा… = Malhotra? Whose son…
+Kabir: राणा मल्होत्रा! ये राणा का बाप है! = Rana Malhotra! This is Rana's father!
+D'Souza: जिस दिन आग लगी, उस दिन वो यहीं था। = The day of the fire, he was right here.
+Zoya: मतलब जिसने आग लगाई… = Meaning the one who set the fire…
+D'Souza: उसी ने ज़मीन भी ली। = Is the same one who took the land.
+Kabir: और जो काग़ज़ राणा के पास हैं, वो नक़ली हैं! = And the papers Rana has are fake!
+@q Who was Vikram Malhotra? | The producer, and Rana's father | The cinema's owner | The film's hero
+@q What does Kabir now believe about the papers? | They are fake | They are lost | They are his
+@t जो दोस्त आपको सबसे अच्छा लगता है, वो कैसा है? = What is the friend you like best like? > जो दोस्त मुझे सबसे अच्छा लगता है, वो बहुत हँसता है। = The friend I like best laughs a lot.
+@t आप जहाँ रहते हैं, वो जगह कैसी है? = What is the place where you live like? > मैं जहाँ [रहता|रहती] हूँ, वहाँ बहुत पेड़ हैं। = Where I live there are a lot of trees.
+
+#L He said that… | Report what people said, thought and felt
+@w
+कि = that
+क्योंकि = because
+अगर = if
+या = or
+वरना = or else, otherwise
+फिर भी = even so, still
+इसलिए = therefore
+विश्वास/m = belief
+लगता है = it seems
+उम्मीद/f = hope
+शक/m = doubt, suspicion
+यक़ीन/m = certainty, belief
+ख़बर/f = news
+अफ़वाह/f = rumour
+इल्ज़ाम/m = accusation
+इनकार/m = refusal, denial
+मानना = to accept, agree, believe
+समझाना = to explain, persuade
+@g ki = that
+{कि} joins a report to its verb: {उसने कहा कि वो आएगी।} She said that she would come. Hindi keeps the **original words' tense**. She said "I will come", so Hindi keeps "will".
+@g It seems to me
+{मुझे लगता है कि…} is the natural way to say "I think that…". Use it constantly. {मुझे लगा कि…} means "I thought that…", often with the hint that you were wrong.
+@s
+मुझे लगता है कि वो सच बोल रही है। = I think she is telling the truth.
+उसने कहा कि वो कल आएगा। = He said that he will come tomorrow.
+मुझे उम्मीद है कि सब ठीक होगा। = I hope that everything will be okay.
+मुझे यक़ीन नहीं होता! = I can't believe it!
+जल्दी चलो, वरना देर हो जाएगी। = Hurry up, otherwise we'll be late.
+चाय या कॉफ़ी? = Tea or coffee?
+मुझे पता है कि तुम थके हुए हो। = I know that you are tired.
+मुझे लगा कि तुम नहीं आओगे। = I thought you wouldn't come.
+वो बीमार थी, फिर भी आई। = She was ill, still she came.
+तुम्हें किस पर शक है? = Whom do you suspect?
+वो मेरी बात नहीं मानता। = He doesn't listen to me.
+मैंने पूछा कि वो कहाँ है। = I asked where he was.
+@d Bad news | A newspaper reporter has printed Rana's version. Bunty reads it aloud.
+Bunty: सुनो! “राणा साहब ने कहा कि सिनेमा ख़तरनाक है।” = Listen! "Mr Rana said that the cinema is dangerous."
+Kabir: ये झूठ है! = That's a lie!
+Bunty: “उन्होंने बताया कि छत गिर सकती है।” = "He stated that the roof may fall."
+Zoya: मुझे लगता है कि वो लोगों को डराना चाहता है। = I think he wants to scare people.
+Dadi: और ये? “एक विदेशी लड़की पुरानी फ़िल्म चुराने आई है।” = And this? "A foreign girl has come to steal an old film."
+Zoya: क्या! उसे कैसे पता कि मैं फ़िल्म ढूँढ रही हूँ? = What! How does he know that I'm looking for a film?
+Kabir: क्योंकि किसी ने उसे बताया है। = Because somebody has told him.
+Bunty: सब मुझे क्यों देख रहे हैं? = Why is everyone looking at me?
+Kabir: बंटी… = Bunty…
+Bunty: मैंने सिर्फ़ अपने भाई को बताया! और उसने वादा किया कि वो चुप रहेगा! = I only told my cousin! And he promised he'd keep quiet!
+@q What does the paper say about the cinema? | It is dangerous | It has been sold | It has won a prize
+@q How did Rana learn about the film? | Bunty told his cousin | Zoya told him | D'Souza wrote to him
+@c {भाई} covers brothers, cousins, friends and total strangers. In Mumbai films, {भाई} can also mean a gang boss.
+@t हिंदी के बारे में आपको क्या लगता है? = What do you think about Hindi? > मुझे लगता है कि हिंदी सुंदर है, और इतनी मुश्किल नहीं है। = I think Hindi is beautiful, and not that hard.
+@t आपके दोस्त ने आज क्या कहा? = What did your friend say today? > उसने कहा कि वो कल मेरे घर आएगा। = He said that he will come to my house tomorrow.
+
+#L Better, best, worst | Compare people, places and things
+@w
+से ज़्यादा = more than
+सबसे अच्छा = best
+बेहतर = better
+ख़राब = bad, spoiled
+तेज़ = fast, sharp, loud
+धीमा = slow, quiet
+मोटा = fat, thick
+पतला = thin
+भारी = heavy
+हल्का = light
+मीठा = sweet
+कड़वा = bitter
+ताक़तवर = powerful
+कमज़ोर = weak
+होशियार = clever
+बेवक़ूफ़/m = fool, stupid
+इतना = so much, this much
+बराबर = equal
+@g Comparing with "se"
+Hindi has no "-er". Put {से} (than) after the thing you compare with: {दिल्ली मुंबई से ठंडी है।} Delhi is colder than Mumbai. Literally "Delhi from Mumbai cold is".
+| {उससे बड़ा} | bigger than him |
+| {सबसे बड़ा} | biggest (bigger than all) |
+@g As … as
+Use {जितना} or {इतना}: {वो तुम्हारे जितना लंबा है।} He is as tall as you. {इतना … कि} means "so … that": {मैं इतना [थका था|थकी थी] कि सो [गया|गई]।}
+@s
+मेरा भाई मुझसे बड़ा है। = My brother is older than me.
+ये सबसे अच्छी फ़िल्म है। = This is the best film.
+चाय कॉफ़ी से सस्ती है। = Tea is cheaper than coffee.
+तुम मुझसे ज़्यादा होशियार हो। = You are cleverer than me.
+ये बैग बहुत भारी है। = This bag is very heavy.
+दुनिया में सबसे मुश्किल काम क्या है? = What is the hardest job in the world?
+थोड़ा और तेज़ चलो। = Go a little faster.
+इससे बेहतर कुछ नहीं है। = There is nothing better than this.
+आज मेरी तबीयत कल से बेहतर है। = My health is better today than yesterday.
+सच कड़वा होता है। = The truth is bitter.
+वो इतना ख़ुश है कि नाच रहा है। = He's so happy that he's dancing.
+प्यार पैसे से बड़ा होता है। = Love is bigger than money.
+@d The great samosa contest | To raise money, Dadi sells samosas. A rival stall opens across the road.
+Bunty: दादी के समोसे मुंबई में सबसे अच्छे हैं! = Dadi's samosas are the best in Mumbai!
+Rival: मेरे समोसे उनसे बड़े हैं! = My samosas are bigger than hers!
+Bunty: बड़े हैं, लेकिन ठंडे हैं! = They're bigger, but they're cold!
+Rival: और सस्ते भी हैं! = And cheaper too!
+Zoya: मैं दोनों खाकर बताती हूँ। = I'll eat both and tell you.
+Rival: बोलो, किसका बेहतर है? = Say it, whose is better?
+Zoya: आपका समोसा हल्का है… = Your samosa is light…
+Rival: सुना? सुना? = Hear that? Hear that?
+Zoya: …क्योंकि अंदर कुछ नहीं है। दादी का सबसे अच्छा है! = …because there's nothing inside. Dadi's is the best!
+Dadi: ये लड़की मेरे पोते से ज़्यादा होशियार है। = This girl is cleverer than my grandson.
+Kabir: दादी! = Dadi!
+@q What is wrong with the rival samosa? | It has no filling | It is too spicy | It is too big
+@q Whom does Dadi call cleverer than Kabir? | Zoya | Bunty | The rival
+@t आपके लिए सबसे अच्छा खाना कौन सा है? = Which food is best for you? > मेरे लिए मेरी माँ का खाना सबसे अच्छा है। = For me, my mother's food is the best.
+@t शहर बेहतर है या गाँव? = Is the city better or the village? > मुझे लगता है कि गाँव शहर से शांत और साफ़ है। = I think the village is quieter and cleaner than the city.
+
+#L Already done | Say what is finished, and handle phone calls
+@w
+चुकना = to have already done
+ख़त्म = finished
+अभी अभी = just now
+अभी तक = still, up to now
+हैलो = hello (on the phone)
+लाइन/f = line
+नंबर/m = number
+संदेश/m = message
+आवाज़ आना = to be audible
+पार्सल/m = parcel
+पता/m = address; knowledge
+ट्रेन/f = train
+सामान/m = luggage, stuff
+पुराने ज़माने का = old-fashioned, from the old days
+दीदी/f = older sister
+नाना/m = grandfather (mother's side)
+बेचारा = poor thing
+धोखा/m = betrayal, deception
+@g Already: stem + chuka
+{मैं खा [चुका|चुकी] हूँ।} I have already eaten. No {ने} is needed, and {चुका} agrees with the doer.
+| {वो जा चुका है} | he has already left |
+| {ट्रेन जा चुकी थी} | the train had already gone |
+@g On the phone
+- {हैलो, कौन बोल रहा है?} Hello, who's speaking?
+- {क्या … से बात हो सकती है?} May I speak to …?
+- {आवाज़ नहीं आ रही है।} I can't hear you.
+- {मैं बाद में फ़ोन [करूँगा|करूँगी]।} I'll call later.
+@s
+मैं खाना खा [चुका|चुकी] हूँ। = I have already eaten.
+वो जा चुकी है। = She has already left.
+ट्रेन जा चुकी थी। = The train had already gone.
+क्या फ़िल्म शुरू हो चुकी है? = Has the film already started?
+हैलो, कौन बोल रहा है? = Hello, who is speaking?
+आपकी आवाज़ नहीं आ रही है। = I can't hear you.
+मैं अभी अभी [पहुँचा|पहुँची] हूँ। = I have only just arrived.
+वो अभी तक सो रहा है। = He is still sleeping.
+बहुत देर हो चुकी है। = It is already too late.
+मैं बाद में फ़ोन [करूँगा|करूँगी]। = I will call later.
+उसने मुझे धोखा दिया। = He betrayed me.
+आपका पता क्या है? = What is your address?
+@d Calling London | Zoya calls her grandmother. The line crackles.
+Noor: हैलो? कौन बोल रहा है? = Hello? Who's speaking?
+Zoya: नानी, मैं ज़ोया। मैं मुंबई में हूँ। = Nani, it's Zoya. I'm in Mumbai.
+Noor: मुंबई? आवाज़ नहीं आ रही, बेटा। = Mumbai? I can't hear you, child.
+Zoya: नानी, मैं रोशनी में हूँ। मैंने आपकी फ़िल्म देख ली है। = Nani, I'm at Roshni. I have watched your film.
+Noor: … = …
+Zoya: नानी? आप सुन रही हैं? = Nani? Are you listening?
+Noor: मैं वो सब भूल चुकी हूँ। = I have already forgotten all that.
+Zoya: शांति दादी नहीं भूलीं। वो यहाँ हैं। = Shanti Dadi hasn't forgotten. She's here.
+Noor: शांति… ज़िंदा है? = Shanti… is alive?
+Dadi: दीदी? नूर दीदी? = Didi? Noor didi?
+Noor: मेरी शांति! मेरी छोटी शांति! = My Shanti! My little Shanti!
+Zoya: नानी, आख़िरी रील कहाँ है? = Nani, where is the last reel?
+Noor: जहाँ संगीत सोता है। वहाँ देखो। = Where the music sleeps. Look there.
+@q What does Noor first say about the past? | She has forgotten it | She is proud of it | She wants to return
+@q What is her clue? | Look where the music sleeps | Look under the stairs | Ask the police
+@t क्या आप आज का काम ख़त्म कर चुके हैं? = Have you already finished today's work? > नहीं, अभी तक नहीं। मैं शाम तक ख़त्म [करूँगा|करूँगी]। = No, not yet. I'll finish by evening.
+@t दोस्त को फ़ोन कीजिए। = Phone a friend. (Open the call.) > हैलो, मैं बोल [रहा|रही] हूँ। कैसे हो? क्या तुम आज मिल सकते हो? = Hello, it's me. How are you? Can you meet today?

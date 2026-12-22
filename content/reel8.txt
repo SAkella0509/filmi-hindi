@@ -1,0 +1,601 @@
+#R 8 | Every kind of Hindi | Lucknow to Hyderabad: the accents, dialects and slang films are full of.
+
+#L After you, no, after you | Follow the exquisite politeness of Lucknow
+@w
+तहज़ीब/f = refined manners, culture
+आदाब/m = greetings (Urdu, courtly)
+तशरीफ़/f = your gracious presence
+फ़रमाना = to say, command (of others)
+गुज़ारिश/f = humble request
+ज़हमत/f = trouble, bother
+नाचीज़/m = this humble person
+ख़ाकसार/m = your humble servant
+दौलतख़ाना/m = your (grand) home
+ग़रीबख़ाना/m = my (humble) home
+नज़ाकत/f = delicacy, grace
+मेज़बान/m = host
+इजाज़त/f = permission
+शिकवा/m = complaint, grievance
+लिहाज़/m = consideration, respect
+ख़िदमत/f = service
+@g You go up, I go down
+Lucknow Urdu raises you and lowers me, in every word.
+| Ordinary | Lucknow |
+| {बैठिए} | {तशरीफ़ रखिए} |
+| {आइए} | {तशरीफ़ लाइए} |
+| {बोलिए} | {फ़रमाइए} |
+| {आपका घर} | {आपका दौलतख़ाना} |
+| {मेरा घर} | {मेरा ग़रीबख़ाना} |
+| {मैं} | {हम} or {ये नाचीज़} |
+@g "We" for "I"
+In Lucknow and across the Hindi heartland, {हम} is used for one person: {हम आ रहे हैं} can mean "I'm coming". A woman may still say {हम आ रहे हैं}, with the masculine plural verb.
+@s
+आदाब! तशरीफ़ लाइए। = Greetings! Please come in.
+फ़रमाइए, मैं आपकी क्या ख़िदमत कर [सकता|सकती] हूँ? = Tell me, how can I be of service?
+पहले आप। = After you.
+नहीं नहीं, पहले आप। = No no, after you.
+आपका दौलतख़ाना कहाँ है? = Where is your (grand) home?
+कभी हमारे ग़रीबख़ाने पर भी आइए। = Do visit our humble home some time.
+आपने आने की ज़हमत क्यों की? = Why did you go to the trouble of coming?
+एक गुज़ारिश है। = I have a humble request.
+हमें इजाज़त दीजिए। = Please allow me to take my leave.
+बड़ों का लिहाज़ करो। = Show consideration for your elders.
+हमें आपसे कोई शिकवा नहीं है। = I have no complaint against you.
+आपकी तारीफ़? = And you are? (May I know your name?)
+@d The slowest door in India | Lucknow station. Bunty and an elderly gentleman have reached the same train door.
+Nawab: आदाब। पहले आप। = Greetings. After you.
+Bunty: नहीं नहीं अंकल, पहले आप! = No no uncle, after you!
+Nawab: मियाँ, आप मेहमान हैं। तशरीफ़ ले जाइए। = Young man, you are the guest. Please go ahead.
+Bunty: आप बड़े हैं। पहले आप। = You're older. After you.
+Nawab: नाचीज़ को शर्मिंदा न कीजिए। = Don't embarrass this humble soul.
+Bunty: नाचीज़ कौन है? और कोई आ रहा है? = Who's Nacheez? Is somebody else coming?
+Nawab: हा हा! नाचीज़ यानी मैं। आपकी तारीफ़? = Ha ha! Nacheez means me. And you are?
+Bunty: तारीफ़? जी, मैं बहुत अच्छा हूँ, सब कहते हैं! = Praise? Well, I'm very nice, everyone says so!
+Nawab: मियाँ, हम आपका नाम पूछ रहे हैं। = Young man, I am asking your name.
+Bunty: ओह! बंटी। दीदी! अंकल! ट्रेन चलने लगी! = Oh! Bunty. Didi! Uncle! The train's started moving!
+Nawab: कोई बात नहीं। अगली ट्रेन में… पहले आप। = Never mind. On the next train… after you.
+@q Why do they miss the train? | Each insists the other go first | The door is locked | They have no tickets
+@q What does "nacheez" mean here? | "I", said humbly | A snack | A friend's name
+@c The {पहले आप} joke is a very old one: two gentlemen of Lucknow so polite that their train leaves without them. Hindi films still use it.
+@t कोई मेहमान आपके घर आया है। स्वागत कीजिए। = A guest has come to your home. Welcome them. > आदाब, तशरीफ़ लाइए! आपने आने की ज़हमत की, बहुत शुक्रिया। फ़रमाइए, चाय लेंगे या शरबत? = Greetings, please come in! You took the trouble of coming, thank you so much. Tell me, will you have tea or sherbet?
+@t किसी से बहुत अदब से मदद माँगिए। = Ask someone for help very politely. > माफ़ कीजिए, एक गुज़ारिश है। अगर आपको ज़हमत न हो, तो क्या आप मुझे रास्ता बता सकते हैं? = Excuse me, I have a request. If it's no trouble, could you show me the way?
+
+#L Scene kya hai? | Talk like a Delhi college kid
+@w
+भाई = bro (to anyone)
+जुगाड़/m = clever fix, workaround
+पंगा/m = trouble, fight
+चौड़ा होना = to swagger
+झकास = awesome (slang)
+फ़ालतू = pointless, useless
+चेप होना = to be clingy (slang)
+फट्टू/m = coward (rude slang)
+टशन/m = style, attitude
+कांड/m = scandal, disaster
+भसड़/f = total chaos (slang)
+सही है = nice, cool
+ढाबा/m = roadside eatery
+छोले भटूरे = chickpeas with fried bread
+धाँसू = smashing, terrific
+टेंशन/f = stress, worry
+@g Delhi in five words
+| {भाई} | starts and ends any sentence |
+| {सीन क्या है?} | What's the plan? |
+| {जुगाड़ हो जाएगा} | We'll find a way round it |
+| {पंगा मत ले} | Don't pick a fight |
+| {भसड़ मची है} | It's chaos |
+@g Shortcuts you'll hear
+Delhi uses {तू} fast and freely with friends, drops {है}, and says {मेरे को} and {तेरे को} instead of {मुझे} and {तुझे}. {तेरे को पता है क्या?} is normal on the street and wrong in an exam. Understand it, use the standard form yourself.
+@s
+भाई, सीन क्या है? = Bro, what's the plan?
+टेंशन मत ले, जुगाड़ हो जाएगा। = Don't stress, we'll find a way.
+मुझसे पंगा मत लेना। = Don't mess with me.
+क्या बात कर रहा है भाई! = No way, bro!
+यार, बहुत भसड़ मची है। = Man, it's total chaos.
+फ़ालतू बातें मत कर। = Don't talk rubbish.
+चल, मिलते हैं। = Right, see you.
+मेरे को क्या पता? = How would I know? (street style)
+बड़ा कांड हो गया। = There's been a disaster.
+वो बहुत चौड़ा हो रहा है। = He's swaggering about.
+सही है भाई, धाँसू! = Nice, bro, terrific!
+चल छोड़, पार्टी दे। = Forget it, you owe us a treat.
+@d The parking spot | Outside a Delhi dhaba. One parking space, two cars, three brothers. Bunty steps out.
+Vicky: ओए भाई! ये मेरी जगह है। = Oi, bro! This is my spot.
+Bunty: नाम लिखा है क्या? = Is your name written on it?
+Vicky: तू जानता नहीं मेरा बाप कौन है! = You don't know who my father is!
+Bunty: तेरे को नहीं पता? घर जाकर मम्मी से पूछ! = You don't know? Go home and ask your mum!
+Kabir: बंटी, पंगा मत ले! भाई, माफ़ करना, ये मुंबई से है। = Bunty, don't pick a fight! Bro, sorry, he's from Mumbai.
+Vicky: मुंबई? फ़िल्मों वाले हो? = Mumbai? Are you film people?
+Bunty: ये देख, डायरेक्टर मैडम। और मैं हीरो। = Look here, the director madam. And I'm the hero.
+Vicky: क्या बात कर रहा है भाई! मेरे को भी रोल दे दे! = No way, bro! Give me a role too!
+Zoya: रोल मिल जाएगा। पहले पार्किंग का जुगाड़ करो। = You'll get a role. First sort out some parking.
+Vicky: टेंशन मत लो मैडम! छोटू! गाड़ी हटा! = Don't stress, madam! Chhotu! Move the car!
+Bunty: सही है भाई। चल, छोले भटूरे मेरी तरफ़ से। = Nice, bro. Come on, chhole bhature on me.
+@q What calms Vicky down? | They are film people | Bunty pays him | The police arrive
+@q What does Zoya ask of him? | To sort out parking | To act a scene | To apologise
+@c {तू जानता नहीं मेरा बाप कौन है} ("you don't know who my father is") is such a Delhi cliché that films use it as a joke.
+@t आपका दोस्त टेंशन में है। क्या बोलेंगे? = Your friend is stressed. What will you say? > भाई, टेंशन मत ले। कुछ न कुछ जुगाड़ हो जाएगा। चल, चाय पीते हैं। = Bro, don't stress. We'll find some way round it. Come on, let's have tea.
+@t आज शाम का सीन क्या है? = What's the plan this evening? > कुछ ख़ास नहीं यार। शायद फ़िल्म [देखूँगा|देखूँगी]। तू भी चल, मज़ा आएगा। = Nothing special, man. Maybe I'll watch a film. You come too, it'll be fun.
+
+#L Oye, balle! | Catch the Punjabi that runs through Bollywood
+@w
+पुत्तर/m = son, child (Punjabi)
+कुड़ी/f = girl (Punjabi)
+मुंडा/m = boy (Punjabi)
+सोणा = beautiful (Punjabi)
+रब/m = God (Punjabi)
+चंगा = good, fine (Punjabi)
+की = what (Punjabi)
+गल/f = matter, thing said (Punjabi)
+नाल = with (Punjabi)
+भाँगड़ा/m = bhangra, harvest dance
+लस्सी/f = lassi, yoghurt drink
+ढोल/m = big two-sided drum
+वड्डा = big (Punjabi)
+जट्ट/m = Punjabi farmer, Jat
+गभरू/m = strapping young man (Punjabi)
+चक दे = lift it up, go for it (Punjabi)
+@g Hindi to Punjabi
+| Hindi | Punjabi |
+| {क्या} | {की} |
+| {का, की, के} | {दा, दी, दे} |
+| {साथ} | {नाल} |
+| {तुम्हारा} | {तेरा, त्वाडा} |
+| {नहीं} | {नहीं, नई} |
+| {हाथ, सात, काम} | {हत्थ, सत्त, कम्म} |
+Spot the {दा, दी, दे} and you've spotted Punjabi: {मुंडे दा नाम} is "the boy's name".
+@g Stock phrases
+- {सत श्री अकाल}: the Sikh greeting.
+- {की गल है?}: What's the matter?
+- {की हाल है?}: How are you?
+- {चंगा जी}: All right, then.
+- {तुस्सी ग्रेट हो}: You're great.
+- {रब राखा}: God keep you, goodbye.
+@s
+सत श्री अकाल जी! = Hello! (Sikh greeting)
+की हाल है पुत्तर? = How are you, son? (Punjabi)
+की गल है? = What's the matter? (Punjabi)
+ओए, चिंता की कोई गल नहीं! = Oye, nothing to worry about!
+कुड़ी बहुत सोणी है। = The girl is very beautiful.
+मुंडा पंजाब दा है। = The boy is from Punjab. (Punjabi)
+मेरे नाल चल। = Come with me. (Punjabi)
+रब दी मर्ज़ी। = It's God's will. (Punjabi)
+लस्सी पीकर नींद आ गई। = The lassi put me to sleep.
+ढोल बजते ही सब नाचने लगे। = Everyone started dancing the moment the drum struck up.
+तुस्सी ग्रेट हो जी! = You're great! (Punjabi)
+चंगा जी, रब राखा। = All right then, God keep you. (Punjabi)
+@d The bhangra test | Sardar ji's courtyard. His granddaughter Simran is choosing dancers for her cousin's wedding.
+Simran: ओए, मुंबई वाले मुंडे! नाचना आता है? = Oye, Mumbai boys! Can you dance?
+Bunty: मैडम, मैं पैदा ही नाचते हुए हुआ था। = Madam, I was born dancing.
+Simran: चल फिर, ढोल बजाओ! कंधे ऊपर! बल्ले बल्ले! = Come on then, strike up the drum! Shoulders up! Balle balle!
+Kabir: मुझसे नहीं होगा। मेरे दो पैर नहीं, दो डंडे हैं। = I can't do it. I don't have two legs, I have two sticks.
+Sardar: पुत्तर, भाँगड़ा पैरों से नहीं, दिल नाल होता है! = Son, bhangra isn't done with the feet, it's done with the heart!
+Zoya: कबीर, हाथ ऐसे करो, जैसे बल्ब लगा रहे हो। = Kabir, do your hands like this, as if you were screwing in a bulb.
+Kabir: और पैर? = And the feet?
+Zoya: जैसे ज़मीन गरम हो! = As if the ground were hot!
+Simran: वाह जी वाह! सोणी जोड़ी है! = Bravo! What a lovely couple!
+Zoya: हम… जोड़ी नहीं हैं। = We're… not a couple.
+Sardar: ओए, रब नूँ सब पता है! ढोल बंद क्यों हो गया? = Oye, God knows everything! Why has the drum stopped?
+Bunty: ढोल वाला लस्सी पीकर सो गया! = The drummer drank lassi and fell asleep!
+@q What does Sardar ji say bhangra is done with? | The heart | The feet | The drum
+@q Why does the music stop? | The drummer fell asleep | It started raining | Zoya got angry
+@c Punjabi fills Bollywood songs because so many film families came from Punjab. You don't need to speak it. Fifty words will unlock most wedding songs.
+@t शादी में ढोल बज रहा है। दोस्तों को बुलाइए। = The drum is playing at a wedding. Call your friends. > ओए, सब आ जाओ! ढोल बज रहा है और तुम बैठे हो? चलो, भाँगड़ा करते हैं! = Oye, everyone come! The drum is playing and you're sitting down? Come on, let's do bhangra!
+@t पंजाब के बारे में आप क्या जानते हैं? = What do you know about Punjab? > पंजाब के लोग बड़े दिल वाले होते हैं। वहाँ की लस्सी और भाँगड़ा पूरी दुनिया में मशहूर है। = People from Punjab are big-hearted. The lassi and bhangra from there are famous all over the world.
+
+#L Wrestler country | Follow the blunt Hindi of Haryana
+@w
+ताऊ/m = father's elder brother; old man (Haryana)
+छोरा/m = boy (Haryanvi)
+छोरी/f = girl (Haryanvi)
+म्हारा = our, my (Haryanvi)
+थारा = your (Haryanvi)
+के = what (Haryanvi)
+कोनी = not (Haryanvi)
+घणा = a lot, very (Haryanvi)
+लठ/m = heavy stick
+कुश्ती/f = wrestling
+दाँव/m = move, stake
+पटकना = to slam down
+गबरू = strong and handsome
+मिट्टी/f = soil, clay
+पसीना/m = sweat
+सोना उगलना = to yield gold (of fields)
+@g The Haryanvi sound
+| Hindi | Haryanvi |
+| {क्या} | {के} |
+| {हमारा, तुम्हारा} | {म्हारा, थारा} |
+| {लड़का, लड़की} | {छोरा, छोरी} |
+| {बहुत} | {घणा} |
+| {नहीं} | {कोनी, ना} |
+| {मैंने} | {मन्ने} |
+| {है} | {सै} |
+So {के बात सै?} is simply {क्या बात है?}
+@g Blunt isn't rude
+Haryanvi uses {तू} for nearly everyone, even elders, and sentences are short and dry. The humour is deadpan. Don't take it as anger.
+@s
+के बात सै? = What's the matter? (Haryanvi)
+के हाल सै ताऊ? = How are you, uncle? (Haryanvi)
+म्हारी छोरी घणी तगड़ी सै। = Our girl is very strong. (Haryanvi)
+मन्ने कोनी बेरा। = I don't know. (Haryanvi)
+थारा गाँव कौन सा सै? = Which is your village? (Haryanvi)
+कुश्ती मिट्टी में होती है। = Wrestling is done on clay.
+उसने एक ही दाँव में पटक दिया। = He slammed him down with a single move.
+पसीना बहाओ, तब जीत मिलेगी। = Shed sweat, then you'll win.
+छोरा गबरू है, पर अक़्ल कम है। = The boy is strapping but short on brains.
+ये खेत सोना उगलते हैं। = These fields yield gold.
+बेटी किसी से कम नहीं है। = A daughter is second to none.
+सीधी बात करो, घुमाओ मत। = Talk straight, don't go round in circles.
+@d Pinky's match | The village wrestling ground. The boys of the next village have come to laugh at Tau's granddaughter Pinky.
+Tau: के देख रहे हो? छोरी पहली बार देखी सै के? = What are you staring at? Never seen a girl before?
+Vicky: ताऊ, छोरियाँ कुश्ती नहीं लड़तीं! = Tau, girls don't wrestle!
+Pinky: अच्छा? आ जा अखाड़े में। = Is that so? Step into the ring.
+Zoya: ताऊ जी, उसे चोट लग जाएगी! = Tau ji, she'll get hurt!
+Tau: किसको? छोरे को? हाँ, लग सकती सै। = Who? The boy? Yes, he might.
+Bunty: एक… दो… अरे! उसने तो पटक दिया! एक सेकंड भी नहीं लगा! = One… two… hey! She's slammed him! It didn't even take a second!
+Vicky: मेरा पैर फिसल गया था! = My foot slipped!
+Pinky: तो दोबारा आ जा। मिट्टी यहीं है। = Then come again. The clay's still here.
+Vicky: नहीं नहीं, बहन जी, मैं समझ गया। = No no, sister, I've understood.
+Tau: म्हारी छोरी छोरों से कम सै के? = Is our girl any less than the boys?
+Zoya: ताऊ जी, पिंकी को मेरी फ़िल्म में लेना है! = Tau ji, I want Pinky in my film!
+Tau: ले जा। पर किराया मन्ने कोनी देना। = Take her. But I'm not paying the fare.
+@q Who wins the bout? | Pinky | Vicky | Nobody
+@q What excuse does Vicky give? | His foot slipped | He was ill | The sun was in his eyes
+@t आपको कौन सा खेल पसंद है और क्यों? = Which sport do you like and why? > मुझे कुश्ती देखना पसंद है, क्योंकि उसमें ताक़त और अक़्ल दोनों चाहिए। एक ही दाँव में सब बदल जाता है। = I like watching wrestling, because it takes both strength and brains. Everything changes with a single move.
+@t आपने किस चीज़ के लिए पसीना बहाया है? = What have you sweated for? > मैंने हिंदी के लिए बहुत पसीना बहाया है। शुरुआत में कुछ समझ नहीं आता था, पर मैंने हार नहीं मानी। = I've sweated a lot for Hindi. At first I understood nothing, but I didn't give up.
+
+#L Ka ho? | Follow the heartland: UP and Bihar on screen
+@w
+भइया/m = brother (heartland style)
+बबुआ/m = dear boy (Bhojpuri)
+हमार = my, our (Bhojpuri)
+तोहार = your (Bhojpuri)
+बा = is (Bhojpuri)
+काहे = why (heartland)
+बिटिया/f = dear daughter
+गमछा/m = checked cotton towel-scarf
+बाहुबली/m = strongman, local boss
+दबंग = fearless, domineering
+कट्टा/m = home-made pistol
+रंगदारी/f = extortion money
+लौंडा/m = lad (rough)
+ठेकेदार/m = contractor
+कोतवाली/f = main police station
+मुखिया/m = village head
+@g Heartland Hindi
+| Standard | Heartland |
+| {मैं जा रहा हूँ} | {हम जा रहे हैं} |
+| {क्यों} | {काहे} |
+| {क्या} | {का} |
+| {मेरा, तुम्हारा} | {हमार, तोहार} (Bhojpuri) |
+| {है} | {बा} (Bhojpuri), {है} |
+| {वह, यह} | {ऊ, ई} |
+So {का हो? सब ठीक बा?} is "Hey there, everything all right?"
+@g The -wa tail
+Names and nouns grow a friendly (or mocking) tail: {रमेश} becomes {रमेशवा}, {फ़ोन} becomes {फ़ोनवा}. {बिटिया} and {बबुआ} are tender versions of {बेटी} and {बाबू}.
+@s
+का हो, सब ठीक बा? = Hey there, is everything all right? (Bhojpuri)
+काहे परेशान हो रहे हो? = Why are you getting worried?
+हम कल आएँगे। = I'll come tomorrow. (heartland "we")
+हमार बात सुनो बिटिया। = Listen to me, dear. (heartland)
+ई का हो रहा है? = What's going on here? (heartland)
+तोहार नाम का बा? = What's your name? (Bhojpuri)
+इस इलाक़े में मुखिया जी का राज चलता है। = The village head rules in this area.
+ठेकेदार से रंगदारी माँगी गई। = Extortion money was demanded from the contractor.
+हम किसी से नहीं डरते। = I'm not afraid of anyone.
+गमछा कंधे पर रखकर वो बाहर निकला। = He went out with his scarf on his shoulder.
+इहाँ आओ, बैठो। = Come here, sit. (heartland)
+भौकाल मत दिखाओ। = Don't try to show off your power.
+@d The strongman's visit | A tea stall in a small town in eastern UP. Three jeeps arrive in a cloud of dust, and the tea stall goes quiet.
+Bahubali: का हो? ई कौन लोग हैं? = Well now? Who are these people?
+Bunty: भइया, हम… फ़िल्म वाले हैं। = Bhaiya, we're… film people.
+Bahubali: फ़िल्म? हमारे इलाक़े में? बिना पूछे? = A film? In my area? Without asking?
+Dadi: काहे चिल्ला रहे हो बबुआ? बैठो, चाय पियो। = Why are you shouting, dear boy? Sit, have some tea.
+Bahubali: अम्मा, आप… हमको बबुआ बोलीं? = Amma, you… called me "babua"?
+Dadi: और का बोलें? तुम्हारी उम्र का हमारा बेटा है। = What else should I say? I have a son your age.
+Bahubali: …हमार अम्मा भी ऐसे ही बोलती थीं। = …My mother used to talk just like that.
+Zoya: भइया, अनवर साहब का नाम सुना है? = Bhaiya, have you heard the name Anwar sahab?
+Bahubali: अरे! हमारे बाबूजी उनके साथ काम करते थे। एक पन्ना छोड़ गए थे। = Oh! My father worked with him. He left a page behind.
+Bahubali: अब कोई आप लोगों को छू भी नहीं सकता। हम हैं न! = Now nobody can so much as touch you. I'm here!
+Bunty: भइया, बस एक सेल्फ़ी? = Bhaiya, just one selfie?
+@q How does Dadi soften the strongman? | She calls him "babua" and offers tea | She pays him | She threatens him
+@q What did his father leave? | A page from Anwar | A gun | A jeep
+@c {हम} for "I" isn't grand here, just everyday. Crime series set in UP and Bihar are full of it, together with {का}, {काहे} and {ई}.
+@t आपके इलाक़े में लोग कैसे बोलते हैं? = How do people talk in your area? > हमारे यहाँ लोग बहुत तेज़ बोलते हैं और आधे शब्द खा जाते हैं। बाहर वालों को समझने में समय लगता है। = Where I'm from people talk very fast and swallow half the words. It takes outsiders time to understand.
+@t कोई ग़ुस्से में है। उसे शांत कीजिए। = Someone is angry. Calm them down. > अरे भइया, काहे परेशान हो रहे हो? बैठो, चाय पियो, आराम से बात करते हैं। = Oh brother, why are you getting upset? Sit, have some tea, let's talk calmly.
+
+#L The burning steps | Understand Sanskrit-rich Hindi: ritual, faith and death
+@w
+घाट/m = riverside steps
+आरती/f = lamp ceremony
+पूजा/f = worship
+श्लोक/m = Sanskrit verse
+आत्मा/f = soul
+मोक्ष/m = liberation
+अस्थि/f = ashes, bones (after cremation)
+चिता/f = funeral pyre
+संसार/m = the world
+मोह-माया/f = worldly attachment, illusion
+प्रसाद/m = blessed food
+तपस्या/f = penance, long devotion
+कर्म/m = deeds, karma
+विसर्जन/m = immersion in water
+प्रणाम = respectful greeting
+कल्याण/m = welfare, blessing
+@g Spotting Sanskrit Hindi
+Priests, holy men and epics use Sanskrit words where daily speech uses Persian or plain ones.
+| Daily | Sanskritised |
+| {दुनिया} | {संसार} |
+| {रूह} | {आत्मा} |
+| {पानी} | {जल} |
+| {औरत} | {स्त्री} |
+| {शुरू} | {आरंभ} |
+| {इंतज़ार} | {प्रतीक्षा} |
+@g What people say at a death
+{उनकी आत्मा को शांति मिले}, "may their soul find peace". {भगवान को यही मंज़ूर था}, "this was God's will". And {हिम्मत रखो}, "stay strong". For the news itself: {वो नहीं रहे}, "he is no more", {उनका देहांत हो गया}, "he passed away".
+@s
+प्रणाम पंडित जी। = My respects, Pandit ji.
+कल्याण हो, पुत्री। = Blessings on you, daughter.
+उनकी आत्मा को शांति मिले। = May their soul find peace.
+सब मोह-माया है। = It's all worldly illusion.
+जैसा कर्म करोगे, वैसा फल मिलेगा। = As you sow, so shall you reap.
+गंगा आरती शाम को होती है। = The Ganga lamp ceremony is held in the evening.
+यहाँ जूते उतार दीजिए। = Please take off your shoes here.
+प्रसाद दोनों हाथों से लो। = Take the blessed food with both hands.
+मृत्यु जीवन का अंत नहीं है। = Death is not the end of life.
+उनका देहांत पिछले साल हुआ। = They passed away last year.
+नदी में दीये तैर रहे हैं। = Lamps are floating on the river.
+संसार में कुछ भी स्थायी नहीं है। = Nothing in the world is permanent.
+@d Lamps on the river | Varanasi, dusk. Hundreds of small lamps on the water. An old priest is waiting on the bottom step.
+Pandit: आओ पुत्री। मैं प्रतीक्षा कर रहा था। = Come, daughter. I was waiting.
+Zoya: प्रणाम। आपको पता था कि मैं आऊँगी? = My respects. You knew I would come?
+Pandit: जो नदी से निकलता है, वो सागर तक पहुँचता है। = What leaves the river reaches the ocean.
+Bunty: पंडित जी, हिंदी में बोलिए ना। = Pandit ji, please say it in Hindi.
+Pandit: हिंदी ही है, पुत्र। थोड़ी पुरानी है। = It is Hindi, son. Just a little old.
+Pandit: अनवर यहाँ आया था। उसने पूछा, "अंत कैसे लिखूँ?" = Anwar came here. He asked, "How do I write the ending?"
+Zoya: और आपने क्या कहा? = And what did you say?
+Pandit: मैंने कहा, देखो इन दीयों को। कौन सा दीया आख़िरी है? = I said, look at these lamps. Which lamp is the last one?
+Zoya: कोई भी नहीं। कोई न कोई नया दीया जलाता रहता है। = None of them. Someone or other keeps lighting a new one.
+Pandit: यही उसका उत्तर था। वो रोया, फिर हँसा, फिर ये दे गया। = That was his answer. He wept, then he laughed, then he left this.
+Zoya: एक और पन्ना। ख़ाली? = Another page. Blank?
+Pandit: ख़ाली नहीं, पुत्री। आरंभ है। = Not blank, daughter. A beginning.
+@q What does the last page contain? | Nothing at all | A map | A poem
+@q What do the lamps teach Anwar? | There is no last one | The river is dangerous | Prayer needs silence
+@t आपके हिसाब से मरने के बाद क्या होता है? = What do you think happens after death? > ये कोई नहीं जानता। कुछ लोग आत्मा में विश्वास करते हैं। मुझे लगता है कि इंसान अपने कर्मों में ज़िंदा रहता है। = Nobody knows that. Some people believe in the soul. I think a person lives on in what they did.
+@t दोस्त के घर में किसी का देहांत हो गया है। क्या कहेंगे? = Someone has died in a friend's family. What will you say? > मुझे सुनकर बहुत दुख हुआ। उनकी आत्मा को शांति मिले। हिम्मत रखो, मैं तुम्हारे साथ हूँ। = I was very sorry to hear it. May their soul find peace. Stay strong, I'm with you.
+
+#L Desert guests | Follow Rajasthan, forts and tall tales
+@w
+पधारना = to arrive, grace (honorific)
+रेगिस्तान/m = desert
+ऊँट/m = camel
+रेत का टीला = sand dune
+क़िला/m = fort
+ठाकुर/m = landowning lord
+ठकुराइन/f = lady of the estate
+घूँघट/m = veil drawn over the face
+लोकगीत/m = folk song
+कठपुतली/f = string puppet
+प्यास/f = thirst
+मेहमाननवाज़ी/f = hospitality
+जौहर/m = mass self-immolation (history)
+वीरता/f = bravery
+राजपूत/m = Rajput
+शान/f = pride, splendour
+@g Rajasthani colour
+| {पधारो} | Please come (welcome) |
+| {म्हारो देस} | my land |
+| {खम्मा घणी} | a deep greeting |
+| {बन्ना, बन्नी} | groom, bride; young sir, young lady |
+| {कोनी} | not |
+| {हुकुम} | sir, "at your command" |
+@g Words for honour
+Thakurs and Rajputs in films talk about {आन} (honour), {बान} (code) and {शान} (pride). {प्राण जाए पर वचन न जाए} is the proverb behind half their plots: "life may go, but not one's word".
+@s
+पधारिए हुकुम! = Welcome, sir!
+रेगिस्तान में रात को ठंड होती है। = It's cold in the desert at night.
+ऊँट पर बैठना आसान नहीं है। = Sitting on a camel isn't easy.
+इस क़िले में तीन सौ कमरे हैं। = There are three hundred rooms in this fort.
+प्यास से गला सूख गया। = My throat went dry with thirst.
+मेहमान भगवान होता है। = A guest is God.
+प्राण जाए पर वचन न जाए। = Life may go, but not one's word.
+वो घूँघट में मुस्कुराई। = She smiled behind her veil.
+दूर से लोकगीत सुनाई दे रहा है। = A folk song can be heard from far away.
+ठाकुर साहब अपनी शान के लिए जीते हैं। = Thakur sahab lives for his pride.
+यहाँ सौ साल से कोई नहीं रहता। = No one has lived here for a hundred years.
+कठपुतली का खेल शुरू होने वाला है। = The puppet show is about to begin.
+@d Puppets by firelight | A camp in the dunes outside Jaisalmer. A puppeteer sets up a tiny stage, and one of the puppets looks oddly familiar.
+Puppeteer: पधारो सा! आज की कहानी: एक फ़िल्म वाला और एक अधूरी फ़िल्म। = Welcome! Today's story: a film-maker and an unfinished film.
+Zoya: कबीर! वो कठपुतली… अनवर साहब हैं! = Kabir! That puppet… it's Anwar sahab!
+Puppeteer: फ़िल्म वाला रेगिस्तान में आया। बोला, मुझे अंत चाहिए। = The film-maker came to the desert. He said, I need an ending.
+Puppeteer: रेत ने कहा, मुझमें कोई अंत नहीं है। हर टीला चलता रहता है। = The sand said, there's no ending in me. Every dune keeps moving.
+Bunty: रेत बोलती है? = The sand talks?
+Dadi: चुप! कहानी सुनो। = Shh! Listen to the story.
+Puppeteer: तो फ़िल्म वाले ने अपनी आख़िरी रील रेत में दबा दी। ख़ाली रील। = So the film-maker buried his last reel in the sand. An empty reel.
+Kabir: ख़ाली रील क्यों दबाई? = Why bury an empty reel?
+Puppeteer: ताकि कोई आए, उसे भरे। दादाजी ये खेल पचास साल से दिखाते थे। = So that someone would come and fill it. My grandfather showed this play for fifty years.
+Zoya: यानी वो चाहते थे कि अंत कोई और बनाए। = So he wanted somebody else to make the ending.
+Kabir: कोई और नहीं, ज़ोया। तुम। = Not somebody else, Zoya. You.
+Bunty: ऊँट मेरी टोपी खा गया! = The camel has eaten my hat!
+@q What did the film-maker bury? | An empty reel | A treasure | A letter
+@q What does Zoya realise? | He wanted someone else to make the ending | The film is lost for ever | The puppeteer is lying
+@t आपने कोई पुराना क़िला या महल देखा है? = Have you seen an old fort or palace? > हाँ, मैंने एक बहुत पुराना क़िला देखा है। वहाँ खड़े होकर लगता था जैसे वक़्त थम गया हो। = Yes, I've seen a very old fort. Standing there it felt as if time had stopped.
+@t मेहमान के लिए आप क्या करते हैं? = What do you do for a guest? > मेहमान के आते ही मैं पानी और चाय [पूछता|पूछती] हूँ। हमारे यहाँ कहते हैं कि मेहमान भगवान होता है। = The moment a guest arrives I offer water and tea. We say that a guest is God.
+
+#L Hyderabad, hau! | Enjoy the comic music of Dakhni
+@w
+हौ = yes (Dakhni)
+नक्को = no, don't want (Dakhni)
+कायकू = why (Dakhni)
+मेरेकू = to me (Dakhni)
+बोले तो = I mean, that is
+बिरयानी/f = biryani
+मियाँ = mister, mate (Muslim address)
+पोट्टा/m = lad (Dakhni)
+हल्लू = slowly, gently (Dakhni)
+चारमीनार/m = the Charminar, Hyderabad
+सुस्ताना = to rest, take it easy
+मसख़रा/m = joker
+दावत/f = feast, invitation to eat
+लज़ीज़ = delicious
+चटोरा = fond of tasty food
+नख़रा/m = fuss, airs
+@g Dakhni in one table
+| Standard | Hyderabad |
+| {हाँ} | {हौ} |
+| {नहीं चाहिए} | {नक्को} |
+| {क्यों} | {कायकू} |
+| {मुझे} | {मेरेकू} |
+| {लोग, बातें} | {लोगाँ, बाताँ} |
+| {धीरे} | {हल्लू} |
+Add {-आँ} for plurals and you're halfway there.
+@g Drawn-out and deadpan
+Hyderabadi humour stretches vowels and never hurries. {क्या बाताँ करते मियाँ} is "what are you talking about, mate", said as if there were no work in the world.
+@s
+हौ मियाँ, चलते। = Yeah mate, let's go. (Dakhni)
+मेरेकू नक्को। = I don't want it. (Dakhni)
+कायकू टेंशन ले रहे? = Why are you stressing? (Dakhni)
+क्या बाताँ करते आप! = The things you say! (Dakhni)
+हल्लू चलो मियाँ। = Go slowly, mate. (Dakhni)
+यहाँ की बिरयानी लज़ीज़ होती है। = The biryani here is delicious.
+आज हमारे यहाँ दावत है। = There's a feast at our place today.
+इतने नख़रे मत करो। = Don't make such a fuss.
+वो एक नंबर का मसख़रा है। = He's a first-class joker.
+थोड़ा सुस्ता लो, फिर चलेंगे। = Rest a little, then we'll go.
+मैं बहुत [चटोरा|चटोरी] हूँ। = I'm a real lover of tasty food.
+चारमीनार के पास चूड़ियाँ मिलती हैं। = You can get bangles near the Charminar.
+@d The biryani negotiation | An old café near the Charminar. The owner, Salim, has all the time in the world.
+Salim: आओ मियाँ, बैठो। हल्लू हल्लू। = Come, mate, sit. Easy, easy.
+Bunty: चार बिरयानी, जल्दी! = Four biryanis, quickly!
+Salim: जल्दी? जल्दी नक्को मियाँ। बिरयानी कू वक़्त होना। = Quickly? No quickly, mate. A biryani needs time.
+Kabir: ठीक है, कितनी देर? = All right, how long?
+Salim: कायकू पूछ रहे? घर में बच्चे रो रहे क्या? = Why are you asking? Are there children crying at home?
+Zoya: हमारी ट्रेन है, तीन घंटे में। = We have a train, in three hours.
+Salim: हौ, तो बहुत टाइम है। पहले चाय पियो, फिर बाताँ करते, फिर बिरयानी। = Right, then there's plenty of time. First drink tea, then we'll chat, then biryani.
+Dadi: मुझे ये आदमी बहुत पसंद है। = I like this man very much.
+Salim: अम्मा, आप समझते। ये बच्चे लोगाँ भागते रहते। = Amma, you understand. These youngsters are always running.
+Bunty: अंकल… ये तो… मेरी आँखों में आँसू आ गए। इतनी लज़ीज़! = Uncle… this is… I have tears in my eyes. So delicious!
+Salim: देखे? जल्दी में बनती तो रोते क्या? = See? If it had been made in a hurry, would you be crying?
+@q What does Salim refuse to do? | Hurry | Serve them | Take money
+@q Why does Bunty cry? | The biryani is so good | It is too spicy | They miss the train
+@t आपको खाने में क्या पसंद है? = What do you like to eat? > मैं बहुत [चटोरा|चटोरी] हूँ। मुझे बिरयानी सबसे ज़्यादा पसंद है, लेकिन वो जल्दी में नहीं बननी चाहिए। = I really love tasty food. I like biryani best, but it mustn't be made in a hurry.
+@t दोस्त को दावत पर बुलाइए। = Invite a friend to a feast. > रविवार को हमारे यहाँ दावत है। बिना नख़रे किए आ जाना। और हाँ, भूखे पेट आना! = There's a feast at our place on Sunday. Come without making a fuss. And yes, come hungry!
+
+#L The village council | Follow rural dramas: land, debt and justice
+@w
+पंचायत/f = village council
+सरपंच/m = head of the council
+साहूकार/m = moneylender
+क़र्ज़/m = debt, loan
+सूद/m = interest (on a loan)
+ज़मींदार/m = landlord
+किसान/m = farmer
+फ़सल/f = crop, harvest
+सूखा/m = drought
+गिरवी/f = pawn, mortgage
+हल/m = plough; solution
+अँगूठा लगाना = to put one's thumbprint
+बँटवारा/m = division, partition
+फ़ैसला सुनाना = to announce a verdict
+मवेशी/m = cattle
+कुआँ/m = well
+@g Money trouble in Hindi
+| {क़र्ज़ लेना} | to take a loan |
+| {क़र्ज़ चुकाना} | to pay off a debt |
+| {ज़मीन गिरवी रखना} | to mortgage land |
+| {सूद पर सूद} | interest upon interest |
+| {पाई-पाई चुकाना} | to repay every last penny |
+@g Formal village talk
+The council speaks in set phrases: {पंचों का फ़ैसला सबको मानना होगा}, "everyone will have to accept the council's decision", and {पंच परमेश्वर}, the idea that the council speaks with the voice of God.
+@s
+इस साल सूखा पड़ा है। = There's a drought this year.
+फ़सल बर्बाद हो गई। = The crop was ruined.
+मैंने साहूकार से क़र्ज़ लिया है। = I've taken a loan from the moneylender.
+उसने ज़मीन गिरवी रख दी। = He mortgaged his land.
+मैं पाई-पाई चुका [दूँगा|दूँगी]। = I'll pay back every last penny.
+पंचायत ने फ़ैसला सुनाया। = The council announced its verdict.
+सरपंच जी, मेरे साथ न्याय कीजिए। = Head sir, give me justice.
+पढ़ना नहीं आता था, तो अँगूठा लगा दिया। = He couldn't read, so he put his thumbprint on it.
+भाइयों में ज़मीन का बँटवारा हो गया। = The land was divided between the brothers.
+कुएँ में पानी नहीं बचा। = There's no water left in the well.
+किसान आसमान की तरफ़ देखता रहा। = The farmer kept looking at the sky.
+हर समस्या का हल होता है। = Every problem has a solution.
+@d Under the banyan | A village council beneath a huge tree. A farmer is about to lose his land, and Meera has come along for the ride.
+Sarpanch: हरिया, साहूकार कहता है कि तूने दो लाख का क़र्ज़ लिया था। = Hariya, the moneylender says you took a loan of two lakhs.
+Hariya: माई-बाप, मैंने बीस हज़ार लिए थे। = Your Honours, I took twenty thousand.
+Sahukar: काग़ज़ पर इसका अँगूठा लगा है। दो लाख साफ़ लिखा है। = His thumbprint is on the paper. It clearly says two lakhs.
+Hariya: मुझे पढ़ना नहीं आता, सरपंच जी। = I can't read, Sarpanch ji.
+Meera: मैं वकील हूँ। क्या मैं काग़ज़ देख सकती हूँ? = I'm a lawyer. May I see the paper?
+Sahukar: ये पंचायत है, कचहरी नहीं! = This is a village council, not a court!
+Sarpanch: देखने दो। सच को देखने से डर कैसा? = Let her look. Why fear someone looking at the truth?
+Meera: ये स्याही देखिए। "बीस हज़ार" पुराना है। आगे का शून्य कल लिखा गया है। = Look at this ink. "Twenty thousand" is old. The extra zero was written yesterday.
+Sarpanch: साहूकार! ये क्या है? = Moneylender! What is this?
+Sahukar: ये… लिखने में ग़लती हो गई होगी। = This… must have been a slip of the pen.
+Sarpanch: पंचायत का फ़ैसला है: हरिया की ज़मीन हरिया की रहेगी। = It is the council's decision: Hariya's land will remain Hariya's.
+Hariya: बिटिया, तुमने मेरी जान बचा ली। = Daughter, you've saved my life.
+@q How was Hariya cheated? | An extra zero was added | He was given fake notes | His crop was stolen
+@q Who spots it? | Meera | The Sarpanch | Zoya
+@t गाँव और शहर की ज़िंदगी में क्या फ़र्क़ है? = What's the difference between village and city life? > गाँव में सब एक दूसरे को जानते हैं, पर काम कम है। शहर में काम है, लेकिन पड़ोसी का नाम तक नहीं पता। = In a village everyone knows each other, but there's less work. In the city there's work, but you don't even know your neighbour's name.
+@t आपने कभी किसी से पैसे उधार लिए हैं? = Have you ever borrowed money from anyone? > हाँ, एक दोस्त से लिए थे। मैंने दो महीने में पाई-पाई चुका दी, ताकि दोस्ती बनी रहे। = Yes, from a friend. I paid back every last penny in two months, so that the friendship would last.
+
+#L All aboard | Follow a carriage where everyone speaks differently
+@w
+सहयात्री/m = fellow passenger
+सामान/m = luggage, stuff
+खिड़की वाली सीट = window seat
+चायवाला/m = tea seller
+टीटी/m = ticket inspector
+जुर्माना/m = fine, penalty
+अड्डा/m = stand, den, hangout
+राज्य/m = state
+बोली/f = dialect, speech
+लहजा/m = accent, tone of voice
+हमवतन/m = fellow countryman
+मेलजोल/m = mingling, social contact
+नसीब/m = fate, fortune
+ऊपर वाली बर्थ = upper berth
+मिल-बाँटकर = sharing together
+क़ौम/f = community, nation
+@g Whose Hindi is it?
+Use these flags to place a speaker within one sentence.
+| Hear this | Think |
+| {की गल है जी} | Punjab |
+| {के बात सै} | Haryana |
+| {का हो, काहे} | UP, Bihar |
+| {हौ, नक्को} | Hyderabad |
+| {अपुन, बोले तो} | Mumbai |
+| {पधारो, हुकुम} | Rajasthan |
+| {फ़रमाइए, तशरीफ़} | Lucknow |
+@g When you don't understand
+Even native speakers ask. {ज़रा फिर से कहेंगे?} "Would you say that again?" {आपका मतलब … से है?} "Do you mean …?" {ये कौन सी बोली है?} "Which dialect is this?"
+@s
+ज़रा फिर से कहेंगे? = Would you say that again?
+ये कौन सी बोली है? = Which dialect is this?
+आपका लहजा बहुत प्यारा है। = Your accent is lovely.
+आप किस राज्य से हैं? = Which state are you from?
+थोड़ा खिसकिए, प्लीज़। = Please move up a little.
+ये खिड़की वाली सीट मेरी है। = This window seat is mine.
+टिकट दिखाइए, नहीं तो जुर्माना लगेगा। = Show your ticket or there'll be a fine.
+आइए, मिल-बाँटकर खाते हैं। = Come, let's share the food.
+हर कोस पर बोली बदल जाती है। = The dialect changes every few miles.
+सफ़र में अजनबी भी अपने लगते हैं। = On a journey even strangers feel like family.
+मेरा सामान ऊपर रख दीजिए। = Please put my luggage up there.
+हम सब एक ही मिट्टी के हैं। = We are all of the same soil.
+@d Seven Indias, one carriage | The long train home to Mumbai. Everyone they met seems to have a cousin in this carriage.
+Sardar: ओए, थोड़ा खिसको जी! की गल है, सीट पूरी आपकी है? = Oye, move up a bit! What's this, is the whole seat yours?
+Tau: के बात सै? मैं पहले बैठा सूँ। = What's the matter? I sat here first.
+Nawab: जनाब, लड़िए मत। पहले आप बैठिए। नहीं, पहले आप। = Gentlemen, don't fight. You sit first. No, you first.
+Salim: मियाँ, कायकू चिल्ला रहे? बिरयानी होना? = Mate, why are you shouting? Want some biryani?
+Tiger: ए, टीटी आया! बोले तो, टिकट निकालो सब लोग! = Hey, the inspector's here! I mean, everybody get your tickets out!
+Bahubali: हमसे टिकट माँगेगा? काहे? = He'll ask me for a ticket? Why?
+Dadi: बबुआ, टिकट दिखाओ। = Babua, show your ticket.
+Bahubali: जी अम्मा। = Yes, Amma.
+Zoya: कबीर, सुनो। सात लोग, सात बोलियाँ। और मुझे सब समझ आ रहा है! = Kabir, listen. Seven people, seven dialects. And I understand it all!
+Kabir: तो बताओ, अब अंत मिल गया? = So tell me, have you found the ending now?
+Zoya: अंत नहीं। लेकिन मुझे पता है कि फ़िल्म किसके बारे में है। = Not the ending. But I know who the film is about.
+Zoya: इन सबके बारे में। = About all of them.
+@q What surprises Zoya? | She understands every dialect | Tiger is on the train | There are no seats
+@q What does she now know? | Who the film is about | Where the reel is | Who Anwar's son is
+@c There's an old saying: {कोस-कोस पर बदले पानी, चार कोस पर बानी}. The water changes every couple of miles, the speech every eight.
+@t ट्रेन में सामने वाले से बात शुरू कीजिए। = Start a conversation with the person opposite you on a train. > नमस्ते, आप कहाँ तक जा रहे हैं? आपका लहजा बहुत प्यारा है। आप किस राज्य से हैं? आइए, मिल-बाँटकर खाते हैं। = Hello, how far are you going? Your accent is lovely. Which state are you from? Come, let's share the food.
+@t आपके देश में कितनी तरह की बोलियाँ हैं? = How many kinds of dialects are there in your country? > बहुत सारी। उत्तर और दक्षिण के लोग अलग बोलते हैं, और कभी-कभी एक दूसरे की बात समझ में नहीं आती। = A great many. People in the north and south speak differently, and sometimes they don't understand each other.

@@ -1,0 +1,579 @@
+#R 2 | Daily life | Make plans, get around the city, talk about now, before and later.
+#L What's happening? | Say what is going on right now
+@w
+अभी = right now
+नाचना = to dance
+गाना = to sing
+हँसना = to laugh
+रोना = to cry
+बैठना = to sit
+खड़ा = standing
+चलना = to walk, move, work
+सोना = to sleep
+बात करना = to talk
+इंतज़ार करना = to wait
+ढूँढना = to search for
+हीरो/m = hero, leading man
+हीरोइन/f = heroine, leading lady
+पर्दा/m = screen, curtain
+लोग/m = people
+साथ = with, together
+के साथ = with (someone)
+@g Right now: raha, rahi, rahe
+For things happening at this moment, use the bare verb stem + {रहा, रही, रहे} + a form of "to be".
+| man | {मैं बोल रहा हूँ} | I am speaking |
+| woman | {मैं बोल रही हूँ} | I am speaking |
+| group, respect | {वो बोल रहे हैं} | they are speaking |
+Compare: {मैं चाय पीता हूँ} (I drink tea, in general) and {मैं चाय पी रहा हूँ} (I'm drinking tea now).
+@g Near-future plans too
+Just like English, this form covers plans: {मैं कल दिल्ली जा [रहा|रही] हूँ।} I'm going to Delhi tomorrow.
+@s
+तुम क्या कर रहे हो? = What are you doing?
+मैं चाय पी [रहा|रही] हूँ। = I am drinking tea.
+वो लड़की नाच रही है। = That girl is dancing.
+बच्चे हँस रहे हैं। = The children are laughing.
+दादी बाहर बैठी हैं। = Dadi is sitting outside.
+हम फ़िल्म देख रहे हैं। = We are watching a film.
+कौन गा रहा है? = Who is singing?
+मैं तुम्हारा इंतज़ार कर [रहा|रही] हूँ। = I am waiting for you.
+तुम क्यों रो रही हो? = Why are you crying?
+वो अपने दोस्त के साथ बात कर रहा है। = He is talking with his friend.
+मैं अपनी चाबी ढूँढ [रहा|रही] हूँ। = I am looking for my key.
+फ़ोन नहीं चल रहा है। = The phone isn't working.
+@d The girl on the screen | Kabir threads the old film into the projector. The screen flickers to life.
+Zoya: क्या हो रहा है? = What's happening?
+Kabir: एक लड़की आ रही है। वो गा रही है। = A girl is coming. She's singing.
+Zoya: वो नाच रही है… बारिश में! = She's dancing… in the rain!
+Kabir: और ये हीरो उसके साथ चल रहा है। = And this hero is walking with her.
+Zoya: कबीर, ये गाना! = Kabir, this song!
+Kabir: क्या? = What?
+Zoya: ये नानी का गाना है! = This is my grandmother's song!
+Kabir: तुम रो रही हो? = Are you crying?
+Zoya: नहीं… हाँ। वो लड़की मेरी नानी है। = No… yes. That girl is my grandmother.
+Kabir: तुम्हारी नानी हीरोइन हैं? = Your grandmother is a heroine?
+@q What is the girl on screen doing? | Singing and dancing in the rain | Crying in a car | Waiting at a station
+@q What has Zoya just learned? | Her grandmother acted in films | The film is broken | Kabir knows the song
+@t आप अभी क्या कर रहे हैं? = What are you doing right now? > मैं हिंदी पढ़ [रहा|रही] हूँ और चाय पी [रहा|रही] हूँ। = I am studying Hindi and drinking tea.
+@t बाहर क्या हो रहा है? = What is happening outside? > बाहर लोग चल रहे हैं और बारिश हो रही है। = Outside people are walking and it is raining.
+
+#L What time is it? | Tell the time and talk about your week
+@w
+समय/m = time
+बजे = o'clock
+घंटा/m = hour
+मिनट/m = minute
+दिन/m = day
+रात/f = night
+शाम/f = evening
+दोपहर/f = afternoon
+हफ़्ता/m = week
+महीना/m = month
+साल/m = year
+सोमवार/m = Monday
+शुक्रवार/m = Friday
+रविवार/m = Sunday
+जल्दी = quickly, early
+देर/f = lateness, a while
+आधा = half
+शुरू होना = to begin
+@g Clock time
+{छह बजे हैं} means "it's six". The same {बजे} means "at": {मैं छह बजे आता हूँ}, I come at six.
+| {साढ़े पाँच बजे} | half past five |
+| {सवा पाँच बजे} | quarter past five |
+| {पौने पाँच बजे} | quarter to five |
+| {डेढ़ बजे} | half past one |
+| {ढाई बजे} | half past two |
+@g Yesterday and tomorrow are one word
+{कल} means both. The verb tells you which. {परसों} does the same trick for "the day before yesterday" and "the day after tomorrow".
+@s
+कितने बजे हैं? = What time is it?
+अभी छह बजे हैं। = It is six o'clock now.
+फ़िल्म कितने बजे शुरू होती है? = What time does the film start?
+फ़िल्म साढ़े सात बजे शुरू होती है। = The film starts at half past seven.
+मैं सुबह जल्दी [उठता|उठती] हूँ। = I get up early in the morning.
+वो रविवार को काम नहीं करता। = He doesn't work on Sundays.
+बहुत देर हो रही है। = It's getting very late.
+एक घंटा इंतज़ार कीजिए। = Please wait an hour.
+मेरे पास समय नहीं है। = I don't have time.
+हम हर शुक्रवार फ़िल्म देखते हैं। = We watch a film every Friday.
+आज कौन सा दिन है? = What day is it today?
+रात को बहुत ठंड है। = It is very cold at night.
+@d A man in a white car | Monday morning. An expensive car stops outside the cinema.
+Bunty: कबीर! जल्दी आओ! = Kabir! Come quickly!
+Kabir: अभी सुबह के आठ बजे हैं, यार। = It's eight in the morning, mate.
+Bunty: बाहर एक बड़ी गाड़ी है। राणा साहब आ रहे हैं। = There's a big car outside. Mr Rana is coming.
+Kabir: राणा? आज? वो हर महीने आता है। = Rana? Today? He comes every month.
+Zoya: राणा कौन है? = Who is Rana?
+Kabir: बिल्डर है। उसे ये जगह चाहिए। = He's a builder. He wants this place.
+Rana: नमस्ते, कबीर। समय क्या हो रहा है? = Hello, Kabir. What time is it getting to be?
+Kabir: आठ बजे हैं। = It's eight.
+Rana: नहीं। तुम्हारा समय ख़त्म हो रहा है। = No. Your time is running out.
+@q Who is Rana? | A builder who wants the cinema | A film star | Kabir's uncle
+@q What time does he arrive? | Eight in the morning | Eight at night | Six in the evening
+@c {साहब} after a name means "sir" or "Mr". Said with a sneer, it turns into an insult.
+@t आप कितने बजे उठते हैं? = What time do you get up? > मैं सुबह सात बजे [उठता|उठती] हूँ। = I get up at seven in the morning.
+@t रविवार को आप क्या करते हैं? = What do you do on Sundays? > रविवार को मैं घर पर [रहता|रहती] हूँ और फ़िल्म [देखता|देखती] हूँ। = On Sundays I stay home and watch a film.
+
+#L What I have | Talk about possessions, illness and feelings
+@w
+के पास = with, "have" (things you own)
+काग़ज़/m = paper, document
+फ़ोन/m = phone
+टिकट/m = ticket
+सवाल/m = question
+जवाब/m = answer
+भूख/f = hunger
+प्यास/f = thirst
+नींद/f = sleep, sleepiness
+दर्द/m = pain
+बुख़ार/m = fever
+सिर/m = head
+डर/m = fear
+ग़ुस्सा/m = anger
+ज़रूरत/f = need
+परेशानी/f = trouble, worry
+ज़मीन/f = land, ground
+मालिक/m = owner
+@g Hindi has no verb "to have"
+Instead it splits "have" into three kinds.
+| things you own | {मेरे पास फ़ोन है} | near me a phone is |
+| relatives, body parts | {मेरे दो भाई हैं} | my two brothers are |
+| feelings, illness | {मुझे भूख लगी है} | to me hunger has struck |
+@g Hungry, thirsty, sleepy, scared
+All of these happen **to** you, so they use {मुझे}.
+- {मुझे प्यास लगी है।} I'm thirsty.
+- {मुझे नींद आ रही है।} I'm sleepy. (sleep is coming to me)
+- {मुझे डर लग रहा है।} I'm scared.
+- {मुझे ग़ुस्सा आ रहा है।} I'm getting angry.
+@s
+मेरे पास पैसे नहीं हैं। = I don't have money.
+क्या आपके पास टिकट है? = Do you have a ticket?
+मुझे भूख लगी है। = I am hungry.
+मुझे नींद आ रही है। = I'm sleepy.
+मेरे सिर में दर्द है। = I have a headache.
+उसे बुख़ार है। = She has a fever.
+मेरे पास एक सवाल है। = I have a question.
+उसके तीन बच्चे हैं। = He has three children.
+मुझे तुम्हारी ज़रूरत है। = I need you.
+डरो मत, मैं यहाँ हूँ। = Don't be afraid, I'm here.
+उसके पास दो गाड़ियाँ हैं। = He has two cars.
+इस सवाल का जवाब क्या है? = What is the answer to this question?
+@d The papers | Rana walks around the hall, tapping the walls with his ring.
+Rana: ये दीवार पुरानी है। ये छत भी पुरानी है। = This wall is old. This roof is old too.
+Kabir: आपको क्या चाहिए, राणा साहब? = What do you want, Mr Rana?
+Rana: ये ज़मीन। मेरे पास काग़ज़ हैं। = This land. I have papers.
+Kabir: कौन से काग़ज़? = What papers?
+Rana: ज़मीन के काग़ज़। मालिक मैं हूँ। = The land papers. I am the owner.
+Dadi: झूठ! = Lies!
+Rana: आपके पास कोई सबूत है, दादी जी? = Do you have any proof, Dadi ji?
+Dadi: … = …
+Rana: नहीं है। मेरे पास समय भी है, और पैसा भी। = You don't. I have time, and money too.
+Zoya: मुझे इस आदमी से डर लग रहा है। = I'm scared of this man.
+Kabir: मुझे डर नहीं लग रहा। मुझे ग़ुस्सा आ रहा है। = I'm not scared. I'm getting angry.
+@q What does Rana claim to have? | Papers for the land | The missing film | A new cinema
+@q How does Kabir feel? | Angry | Sleepy | Scared
+@t क्या आपको भूख लगी है? = Are you hungry? > हाँ, मुझे बहुत भूख लगी है। मुझे कुछ खाना चाहिए। = Yes, I'm very hungry. I want some food.
+@t आपके पास क्या क्या है? = What things do you have? > मेरे पास एक फ़ोन, कुछ किताबें और एक पुरानी गाड़ी है। = I have a phone, some books and an old car.
+
+#L This, that and the other | Bend words correctly before in, on, to and from
+@w
+इस = this (before a postposition)
+उस = that (before a postposition)
+इन = these (before a postposition)
+उन = those (before a postposition)
+किस = whom, which (before a postposition)
+को = to, on (days)
+तक = until, up to
+के लिए = for
+के बारे में = about
+के बाद = after
+से पहले = before
+चेहरा/m = face
+आँख/f = eye
+हाथ/m = hand
+बाल/m = hair
+नाम लेना = to say someone's name
+जानना = to know
+पता होना = to know (a fact)
+@g Everyone bends before a postposition
+| {ये} → {इस} | {इस कमरे में} | in this room |
+| {वो} → {उस} | {उस लड़के को} | to that boy |
+| {कौन} → {किस} | {किस का घर?} | whose house? |
+| plural → **-on** | {लोगों को, लड़कियों से} | to people, from girls |
+Feminine singular words stay the same: {लड़की को}, {किताब में}.
+@g Two ways to know
+{जानना} is for people and skills: {मैं उसे [जानता|जानती] हूँ}, I know him. {पता है} is for facts, and it uses {मुझे}: {मुझे पता है}, I know. {मुझे नहीं पता} is the everyday "I don't know".
+@s
+इस शहर में बहुत लोग हैं। = There are many people in this city.
+ये चाय आपके लिए है। = This tea is for you.
+उस आदमी का नाम क्या है? = What is that man's name?
+मुझे नहीं पता। = I don't know.
+क्या आप उसे जानते हैं? = Do you know him?
+खाने के बाद हम चलते हैं। = After the meal we'll go.
+ये किसकी गाड़ी है? = Whose car is this?
+मैं इस फ़िल्म के बारे में कुछ नहीं [जानता|जानती]। = I know nothing about this film.
+सुबह से शाम तक काम है। = There is work from morning until evening.
+उन लड़कियों को हिंदी आती है। = Those girls know Hindi.
+उसकी आँखें बहुत सुंदर हैं। = Her eyes are very beautiful.
+बच्चों को ये गाना पसंद है। = The children like this song.
+@d A face in the film | They pause the film on one frame. A tall man stands beside young Noor.
+Zoya: इस आदमी का नाम क्या है? = What is this man's name?
+Kabir: मुझे नहीं पता। पुराना हीरो है। = I don't know. He's an old-time hero.
+Zoya: और इसके पीछे कौन है? वो छोटी लड़की? = And who's behind him? That little girl?
+Kabir: ये चेहरा… मैं इस चेहरे को जानता हूँ। = This face… I know this face.
+Zoya: कौन है? = Who is it?
+Kabir: ये आँखें। ये मेरी दादी की आँखें हैं! = These eyes. These are my grandmother's eyes!
+Zoya: दादी? इस फ़िल्म में? = Dadi? In this film?
+Bunty: दादी के बारे में हमें कुछ नहीं पता, यार! = We know nothing about Dadi, mate!
+Kabir: दादी! आप इन लोगों को जानती हैं? = Dadi! Do you know these people?
+Dadi: चाय ठंडी हो रही है। = The tea is getting cold.
+@q Whose face does Kabir recognise? | His grandmother's | His mother's | Rana's
+@q How does Dadi react? | She changes the subject | She cries | She tells them everything
+@t आप हिंदी सिनेमा के बारे में क्या जानते हैं? = What do you know about Hindi cinema? > मुझे थोड़ा पता है। मुझे इसके गाने बहुत पसंद हैं। = I know a little. I really like its songs.
+@t ये किताब किसके लिए है? = Who is this book for? > ये किताब मेरी बहन के लिए है। = This book is for my sister.
+
+#L Come here, sit down! | Give instructions, warnings and invitations
+@w
+आओ = come! (friendly)
+जाओ = go!
+रुको = stop! wait!
+सुनो = listen!
+देखो = look!
+बताना = to tell
+देना = to give
+लेना = to take
+रखना = to put, keep
+खोलना = to open
+बंद करना = to close, turn off
+उठना = to get up
+छोड़ना = to leave, let go
+मत = don't
+चुप = silent, quiet
+सीधा = straight
+धीरे = slowly, softly
+चिंता/f = worry
+@g Three strengths of command
+| to {तू} | stem alone | {बोल!} {जा!} |
+| to {तुम} | stem + **-o** | {बोलो!} {जाओ!} |
+| to {आप} | stem + **-iye** | {बोलिए।} {जाइए।} |
+Four odd ones: {करना} → {कीजिए}, {देना} → {दीजिए}, {लेना} → {लीजिए}, {पीना} → {पीजिए}.
+@g Don't!
+Use {मत} for a direct "don't": {मत जाओ!} Don't go! Signs and polite speech use {न}: {चिंता न करें।} Please don't worry. The plain infinitive also works as a softer instruction for later: {मुझे फ़ोन करना।} Do call me.
+@s
+इधर आओ। = Come here.
+यहाँ बैठिए। = Please sit here.
+मेरी बात सुनो। = Listen to me.
+दरवाज़ा बंद करो। = Close the door.
+मुझे सच बताओ। = Tell me the truth.
+चिंता मत करो। = Don't worry.
+धीरे बोलिए, प्लीज़। = Please speak slowly.
+मुझे मत छोड़ो! = Don't leave me!
+चुप रहो और सुनो। = Be quiet and listen.
+उठो, बहुत देर हो रही है! = Get up, it's getting very late!
+ये काग़ज़ मेज़ पर रखो। = Put this paper on the table.
+एक मिनट रुकिए। = Wait one minute, please.
+@d Dadi takes command | Dadi arrives with four brooms and announces a cleaning day.
+Dadi: उठो! सब लोग उठो! = Get up! Everybody up!
+Bunty: दादी, अभी सुबह है। मुझे सोने दो। = Dadi, it's still morning. Let me sleep.
+Dadi: मत सोओ। ये झाड़ू लो। = Don't sleep. Take this broom.
+Kabir: दादी, आप बैठिए। हम करते हैं। = Dadi, you sit. We'll do it.
+Dadi: चुप! तुम वो कुर्सियाँ साफ़ करो। = Hush! You clean those chairs.
+Zoya: और मैं? मुझे बताइए। = And me? Tell me.
+Dadi: तुम मेरे साथ आओ। वो खिड़की खोलो। = You come with me. Open that window.
+Zoya: दादी, एक बात बताइए। वो फ़िल्म… = Dadi, tell me one thing. That film…
+Dadi: बातें मत करो। काम करो! = Don't chatter. Work!
+Bunty: देखो, देखो! चूहा! = Look, look! A mouse!
+Dadi: उसे भी एक झाड़ू दो। = Give him a broom too.
+@q What is everyone doing today? | Cleaning the cinema | Watching a film | Cooking
+@q What does Dadi want to give the mouse? | A broom | Some food | A name
+@t बच्चे सड़क पर हैं। क्या बोलेंगे? = Children are in the road. What do you say? > रुको! सड़क पर मत जाओ। इधर आओ। = Stop! Don't go in the road. Come here.
+@t आपका दोस्त आपके घर आता है। क्या बोलेंगे? = A friend comes to your home. What do you say? > आओ, बैठो! चाय पियो। चिंता मत करो। = Come, sit! Have tea. Don't worry.
+
+#L Auto! Auto! | Take a ride, ask for and follow directions
+@w
+ऑटो/m = auto-rickshaw
+दाएँ = right (direction)
+बाएँ = left
+सीधे = straight ahead
+मोड़/m = turn, corner
+पुल/m = bridge
+मंदिर/m = temple
+मस्जिद/f = mosque
+अस्पताल/m = hospital
+किराया/m = fare, rent
+मीटर/m = meter
+रास्ता/m = way, route
+पहुँचना = to arrive, reach
+उतरना = to get down, get off
+लगना = to take (time); to feel, seem
+कैसे = how, by what means
+पैदल = on foot
+ट्रैफ़िक/m = traffic
+@g From, to and by
+| {घर से} | from home |
+| {स्टेशन तक} | as far as the station |
+| {ऑटो से} | by auto |
+{से} does triple duty: from, by and with (a tool). Going "to" a place needs no word at all: {मैं दिल्ली जा [रहा|रही] हूँ।}
+@g How long does it take?
+Time "attaches" itself with {लगना}: {कितना समय लगता है?} How long does it take? {एक घंटा लगता है।} It takes an hour.
+@s
+भैया, बांद्रा चलोगे? = Brother, will you go to Bandra?
+मीटर से चलो। = Go by the meter.
+यहाँ से दाएँ जाइए। = Go right from here.
+पुल के बाद बाएँ मुड़िए। = Turn left after the bridge.
+सीधे चलिए, फिर मंदिर के पास रुकिए। = Go straight, then stop near the temple.
+कितना समय लगता है? = How long does it take?
+पैदल दस मिनट लगते हैं। = It takes ten minutes on foot.
+बस, यहाँ रोक दो। = That's it, stop here.
+अस्पताल का रास्ता कौन सा है? = Which is the way to the hospital?
+ट्रैफ़िक बहुत ज़्यादा है। = There's too much traffic.
+मैं यहाँ उतर [रहा|रही] हूँ। = I'm getting off here.
+स्टेशन तक कितना किराया है? = What's the fare to the station?
+@d Bunty's shortcut | An old projectionist, Mr D'Souza, might know about the film. Bunty drives.
+Zoya: बांद्रा यहाँ से कितनी दूर है? = How far is Bandra from here?
+Bunty: बस, बीस मिनट लगते हैं। = Just twenty minutes.
+Zoya: इस ट्रैफ़िक में? = In this traffic?
+Bunty: मुझे एक छोटा रास्ता पता है। = I know a shortcut.
+Kabir: नहीं, बंटी! सीधे चलो! = No, Bunty! Go straight!
+Bunty: यहाँ से बाएँ, फिर मस्जिद के पीछे से दाएँ… = Left from here, then right behind the mosque…
+Zoya: सामने गाय है! = There's a cow in front!
+Bunty: कोई बात नहीं। नमस्ते, गाय जी! = No problem. Hello, Mrs Cow!
+Kabir: हम वापस दादी की दुकान पर हैं। = We're back at Dadi's shop.
+Bunty: देखो, कितना छोटा रास्ता है! = See what a short way it is!
+Zoya: चलो, ट्रेन से चलते हैं। = Come on, let's go by train.
+@q Where does Bunty's shortcut lead? | Back to Dadi's shop | To Bandra | To the temple
+@q How will they travel now? | By train | On foot | By bus
+@t आपके घर से स्टेशन कैसे जाते हैं? = How do you get from your house to the station? > घर से सीधे जाइए, फिर पुल के बाद बाएँ। पैदल दस मिनट लगते हैं। = Go straight from the house, then left after the bridge. It takes ten minutes on foot.
+@t आप काम पर कैसे जाते हैं? = How do you go to work? > मैं ट्रेन से [जाता|जाती] हूँ। आधा घंटा लगता है। = I go by train. It takes half an hour.
+
+#L I know him, he knows me | Say who does what to whom
+@w
+मदद/f = help
+मदद करना = to help
+पूछना = to ask
+मिलना = to meet, be found
+याद/f = memory
+याद करना = to remember, miss
+याद आना = to come to mind, be missed
+कहना = to say
+बुलाना = to call, invite
+भेजना = to send
+पुलिस/f = police
+साथी/m = companion, colleague
+बूढ़ा = old (person)
+जवान = young
+प्यारा = lovely, dear
+कहानी/f = story
+पहचानना = to recognise
+कोई = someone, any
+@g Me, him, her, them
+| {मुझे} | {मुझको} | me |
+| {तुम्हें} | {तुमको} | you |
+| {उसे} | {उसको} | him, her |
+| {हमें} | {हमको} | us |
+| {उन्हें} | {उनको} | them, him or her (respect) |
+Both columns mean the same. People get {को} when they are the object: {मैं कबीर को [जानता|जानती] हूँ।} Things usually don't: {मैं फ़िल्म [देखता|देखती] हूँ।}
+@g Verbs that take "se"
+You ask **from** and speak **with** in Hindi: {उससे पूछो} (ask him), {मुझसे बात करो} (talk to me), {तुमसे मिलना है} (I want to meet you). Pronouns become {मुझसे, तुमसे, उससे, हमसे, आपसे, उनसे}.
+@s
+मेरी मदद कीजिए। = Please help me.
+मैं उसे नहीं [पहचानता|पहचानती]। = I don't recognise him.
+उससे पूछो। = Ask him.
+मुझे तुम्हारी याद आती है। = I miss you.
+दादी हमें बुला रही हैं। = Dadi is calling us.
+आपसे मिलकर ख़ुशी हुई। = Pleased to meet you.
+वो मुझसे बात नहीं करती। = She doesn't talk to me.
+मुझे उनका नाम याद नहीं है। = I don't remember their name.
+वो मुझे रोज़ फ़ोन करता है। = He phones me every day.
+मुझे एक कहानी सुनाओ। = Tell me a story.
+हम उन्हें नहीं जानते। = We don't know them.
+कोई मुझे बुला रहा है। = Someone is calling me.
+@d Mr D'Souza remembers | A tiny flat full of film posters. An old man opens the door in slippers.
+Kabir: नमस्ते, अंकल। आप डिसूज़ा साहब हैं? = Hello, Uncle. Are you Mr D'Souza?
+D'Souza: हाँ। तुम लोग कौन हो? = Yes. Who are you?
+Kabir: मैं कबीर हूँ। रोशनी टॉकीज़ से। = I'm Kabir. From Roshni Talkies.
+D'Souza: रोशनी! अंदर आओ, अंदर आओ! = Roshni! Come in, come in!
+Zoya: अंकल, क्या आप इस लड़की को पहचानते हैं? = Uncle, do you recognise this girl?
+D'Souza: नूर! मैं उसे कैसे भूल सकता हूँ? = Noor! How could I forget her?
+Zoya: मैं उनकी नातिन हूँ। = I'm her granddaughter.
+D'Souza: सच? तुम्हारी आँखें उसकी आँखें हैं। = Really? Your eyes are her eyes.
+Zoya: अंकल, हमारी मदद कीजिए। हमें इस फ़िल्म की कहानी बताइए। = Uncle, please help us. Tell us the story of this film.
+D'Souza: बैठो। मुझे सब याद है। = Sit down. I remember everything.
+@q How does D'Souza react to the photo? | He knows Noor at once | He has never seen her | He gets angry
+@q What do they ask him for? | The story of the film | Money | A ticket
+@t आपको किसकी याद आती है? = Who do you miss? > मुझे अपनी नानी की याद आती है। = I miss my grandmother.
+@t आप किसकी मदद करते हैं? = Who do you help? > मैं अपने दोस्तों की मदद [करता|करती] हूँ। = I help my friends.
+
+#L Can you? Do you want to? | Talk about ability and wishes
+@w
+सकना = can, be able to
+चाहना = to want
+आना = to come; to know how (a skill)
+कोशिश/f = attempt, try
+कोशिश करना = to try
+सीखना = to learn
+ठीक करना = to fix
+बनाना = to make, cook
+ख़रीदना = to buy
+बेचना = to sell
+दिखाना = to show
+तैरना = to swim
+सपना/m = dream
+मशीन/f = machine
+टूटा = broken
+ज़रूर = certainly, definitely
+शायद = maybe
+मौक़ा/m = chance, opportunity
+@g Can: stem + sakna
+{मैं बोल [सकता|सकती] हूँ।} I can speak. The main verb stays as a bare stem and {सकना} does all the changing. "Can't" is {नहीं … सकता}: {मैं नहीं आ [सकता|सकती]।}
+@g Want: -na + chahna
+{मैं सीखना [चाहता|चाहती] हूँ।} I want to learn. Compare the two wants.
+- A **thing**: {मुझे चाय चाहिए।}
+- An **action**: {मैं चाय पीना [चाहता|चाहती] हूँ।}
+@g Skills "come" to you
+{मुझे हिंदी आती है।} is literally "Hindi comes to me". Use it for learned skills: {क्या तुम्हें तैरना आता है?} Do you know how to swim?
+@s
+क्या आप मेरी मदद कर सकते हैं? = Can you help me?
+मैं हिंदी सीखना [चाहता|चाहती] हूँ। = I want to learn Hindi.
+मैं आज नहीं आ [सकता|सकती]। = I can't come today.
+मुझे खाना बनाना आता है। = I know how to cook.
+क्या मैं अंदर आ [सकता|सकती] हूँ? = May I come in?
+वो हीरोइन बनना चाहती है। = She wants to become a heroine.
+कोशिश करो, तुम कर सकते हो! = Try, you can do it!
+हम ये मशीन ठीक कर सकते हैं। = We can fix this machine.
+तुम क्या करना चाहते हो? = What do you want to do?
+मुझे एक मौक़ा दीजिए। = Give me one chance.
+कोई हमें रोक नहीं सकता। = No one can stop us.
+शायद वो नहीं आ सकती। = Maybe she can't come.
+@d Can it be fixed? | D'Souza visits the cinema and lays his hands on his old projector.
+D'Souza: ये मशीन मेरी पुरानी दोस्त है। = This machine is my old friend.
+Kabir: ये ठीक से नहीं चलती। क्या आप इसे ठीक कर सकते हैं? = It doesn't run properly. Can you fix it?
+D'Souza: मैं कोशिश कर सकता हूँ। = I can try.
+Zoya: मैं भी सीखना चाहती हूँ। = I want to learn too.
+D'Souza: तुम्हें क्या आता है? = What do you know how to do?
+Zoya: मुझे फ़िल्म काटना और जोड़ना आता है। = I know how to cut and join film.
+D'Souza: वाह! नूर की नातिन है! = Bravo! She's Noor's granddaughter all right!
+Kabir: हम लोगों को ये फ़िल्म दिखाना चाहते हैं। = We want to show people this film.
+D'Souza: नहीं दिखा सकते। = You can't show it.
+Kabir: क्यों नहीं? = Why not?
+D'Souza: फ़िल्म में दस रील हैं। यहाँ सिर्फ़ नौ हैं। = The film has ten reels. There are only nine here.
+@q Why can't they show the film? | One reel is missing | The projector is sold | Rana has forbidden it
+@q What can Zoya do? | Cut and join film | Repair machines | Dance
+@t आपको क्या क्या आता है? = What do you know how to do? > मुझे खाना बनाना और गाड़ी चलाना आता है। = I know how to cook and drive.
+@t आप हिंदी क्यों सीखना चाहते हैं? = Why do you want to learn Hindi? > मैं लोगों से बात करना और फ़िल्में समझना [चाहता|चाहती] हूँ। = I want to talk to people and understand films.
+
+#L Once upon a time | Say how things were
+@w
+था = was (m)
+थी = was (f)
+थे = were
+पहले = before, earlier, first
+राजा/m = king
+रानी/f = queen
+मशहूर = famous
+अमीर = rich
+ग़रीब = poor
+अकेला = alone, lonely
+आग/f = fire
+दुनिया/f = world
+ज़माना/m = era, times
+ज़िंदगी/f = life
+सच/m = truth
+झूठ/m = lie
+बीमार = ill
+मज़ा/m = fun, enjoyment
+@g Was and were
+| {मैं था, मैं थी} | I was (m, f) |
+| {वो था, वो थी} | he was, she was |
+| {हम थे} | we were |
+| {आप थे, आप थीं} | you were (m, f) |
+"I had" is built the same way: {मेरे पास गाड़ी थी।} I had a car.
+@g How every story starts
+{एक था राजा, एक थी रानी…} "There was a king, there was a queen…" Moving {था} forward gives it a fairy-tale ring. You'll hear it in films and songs.
+@s
+मैं घर पर [था|थी]। = I was at home.
+तुम कल कहाँ थे? = Where were you yesterday?
+पहले ये शहर छोटा था। = This city was small before.
+वो बहुत मशहूर हीरोइन थी। = She was a very famous heroine.
+हम बहुत ग़रीब थे, लेकिन ख़ुश थे। = We were very poor, but happy.
+ये सच नहीं था, झूठ था। = It wasn't the truth, it was a lie.
+कल बहुत मज़ा आया। = Yesterday was great fun.
+मेरे पास पैसे नहीं थे। = I had no money.
+वो अकेली थी और बीमार थी। = She was alone and ill.
+वो ज़माना अलग था। = Those were different times.
+एक गाँव में एक राजा था। = In a village there was a king.
+पार्टी कैसी थी? = How was the party?
+@d The year of the fire | D'Souza stares at the projector light as he talks.
+D'Souza: वो ज़माना अलग था। नूर बहुत मशहूर थी। = Those were different times. Noor was very famous.
+Zoya: और ये सिनेमा? = And this cinema?
+D'Souza: ये सिनेमा नहीं था। ये एक स्टूडियो था। = This wasn't a cinema. It was a studio.
+Kabir: स्टूडियो? मुझे नहीं पता था! = A studio? I didn't know!
+D'Souza: मालिक ग़रीब थे, लेकिन बहुत अच्छे आदमी थे। = The owner was poor, but he was a very good man.
+Zoya: फिर? = And then?
+D'Souza: फिर एक रात… आग। = Then one night… a fire.
+Zoya: नानी कहाँ थीं? = Where was my grandmother?
+D'Souza: अंदर थी। और एक छोटी लड़की भी। शांति। = She was inside. And a little girl too. Shanti.
+Kabir: शांति… मेरी दादी का नाम शांति है। = Shanti… my grandmother's name is Shanti.
+@q What was Roshni Talkies before? | A film studio | A palace | A hospital
+@q Who was inside during the fire? | Noor and a little girl | Rana and Noor | Nobody
+@t आप कल कहाँ थे? = Where were you yesterday? > कल मैं घर पर [था|थी]। मौसम अच्छा नहीं था। = Yesterday I was at home. The weather wasn't good.
+@t बचपन में आपका घर कैसा था? = What was your childhood home like? > हमारा घर छोटा था, लेकिन बहुत सुंदर था। = Our house was small, but very beautiful.
+
+#L Tomorrow we will | Make plans, promises and threats
+@w
+वादा/m = promise
+वादा करना = to promise
+अगला = next
+जीतना = to win
+हारना = to lose
+बदलना = to change
+वापस = back, returning
+वापस आना = to come back
+तैयार = ready
+पक्का = definite, sure
+साथ में = together
+परसों = day after tomorrow, or day before yesterday
+गिराना = to knock down, drop
+बचाना = to save
+लड़ना = to fight
+भूलना = to forget
+जब = when
+तब = then
+@g Will
+Stem + ending. The end letter shows gender, as always.
+| {मैं} | {जाऊँगा, जाऊँगी} | I will go |
+| {तुम} | {जाओगे, जाओगी} | you will go |
+| {वो} | {जाएगा, जाएगी} | he, she will go |
+| {हम, आप} | {जाएँगे} | we, you will go |
+Watch these: {होना} → {होगा} (will be), {देना} → {दूँगा}, {लेना} → {लूँगा}.
+@g "Will be" also means "must be"
+{वो घर पर होगा।} can mean "He'll be at home" or "He must be at home". Films love it: {कौन होगा?} Who could it be?
+@s
+मैं कल [आऊँगा|आऊँगी]। = I will come tomorrow.
+हम ज़रूर जीतेंगे। = We will definitely win.
+तुम क्या करोगे? = What will you do?
+सब ठीक हो जाएगा। = Everything will be all right.
+मैं तुम्हें कभी नहीं [भूलूँगा|भूलूँगी]। = I will never forget you.
+कल मौसम अच्छा होगा। = The weather will be good tomorrow.
+वो वापस आएगी, ये मेरा वादा है। = She will come back, that's my promise.
+हम अगले हफ़्ते मिलेंगे। = We will meet next week.
+क्या आप मेरे साथ चलेंगे? = Will you come with me?
+मैं सब [बदल दूँगा|बदल दूँगी]। = I will change everything.
+जब तुम आओगे, तब हम खाएँगे। = When you come, then we will eat.
+पक्का आओगे? = You'll come for sure?
+@d Thirty days | Rana returns with a printed notice and nails it to the cinema door.
+Rana: तीस दिन। फिर मैं ये सब गिरा दूँगा। = Thirty days. Then I will knock all this down.
+Kabir: आप ऐसा नहीं कर सकते। = You can't do that.
+Rana: मैं करूँगा। यहाँ एक बड़ा मॉल होगा। = I will. There will be a big mall here.
+Dadi: ये सिनेमा यहीं रहेगा। = This cinema will stay right here.
+Rana: हम देखेंगे, दादी जी। = We shall see, Dadi ji.
+Zoya: कबीर, अब हम क्या करेंगे? = Kabir, what will we do now?
+Kabir: हम लड़ेंगे। हम वो रील ढूँढेंगे। = We'll fight. We'll find that reel.
+Zoya: और फिर पूरी फ़िल्म दिखाएँगे। सबको। = And then we'll show the whole film. To everyone.
+Bunty: और मैं समोसे बेचूँगा! = And I'll sell samosas!
+Zoya: वादा? = Promise?
+Kabir: पक्का वादा। = A solid promise.
+@q What will Rana build? | A mall | A studio | A temple
+@q How long do they have? | Thirty days | Three weeks | One year
+@t कल आप क्या करेंगे? = What will you do tomorrow? > कल मैं दोस्तों से [मिलूँगा|मिलूँगी] और फिर हम फ़िल्म देखेंगे। = Tomorrow I will meet friends and then we'll watch a film.
+@t आप भारत कब जाएँगे? = When will you go to India? > मैं अगले साल [जाऊँगा|जाऊँगी]। वहाँ मैं सबसे हिंदी में बात [करूँगा|करूँगी]। = I'll go next year. There I'll talk to everyone in Hindi.

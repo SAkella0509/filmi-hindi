@@ -1,0 +1,598 @@
+#R 9 | Final cut | Spies, ghosts, gods and speeches: the hardest Hindi on screen, and your own voice in it.
+
+#L Mission briefing | Follow spy and army thrillers
+@w
+अभियान/m = campaign, mission
+सरहद/f = border
+जासूस/m = spy, detective
+जासूसी/f = spying, espionage
+गुप्त = secret, covert
+दुश्मन देश = enemy country
+तैनात = deployed, posted
+ख़ुफ़िया = secret, intelligence (adj.)
+सूत्र/m = source; formula, thread
+मुख़बिर/m = informer
+ग़द्दार/m = traitor
+नाकाबंदी/f = blockade, checkpoint
+घुसपैठ/f = infiltration
+शहीद/m = martyr, fallen soldier
+हमला करना = to attack
+आदेश/m = order, command
+रणनीति/f = strategy
+@g Clipped military Hindi
+Orders drop everything that isn't needed. The bare -na form is a command: {कोई गोली नहीं चलाना}. Status reports use {चुका}: {टीम पहुँच चुकी है}. English slips in: {कमांडर}, {टारगेट}, {ओवर}.
+@g Official passives
+| {आदेश दिया गया है} | An order has been given |
+| {सूत्रों के मुताबिक़} | According to sources |
+| {हिरासत में लिया गया} | was taken into custody |
+| {जानकारी लीक हुई है} | Information has leaked |
+@s
+ये मिशन पूरी तरह गुप्त है। = This mission is completely secret.
+सरहद पर जवान तैनात हैं। = Soldiers are deployed at the border.
+हमारे बीच कोई ग़द्दार है। = There's a traitor among us.
+सूत्रों के मुताबिक़ हमला आज रात होगा। = According to sources, the attack will be tonight.
+मेरे आदेश के बिना कोई गोली नहीं चलाएगा। = No one fires without my order.
+पूरे इलाक़े में नाकाबंदी कर दो। = Put up roadblocks across the whole area.
+दुश्मन को अंदाज़ा भी नहीं होगा। = The enemy won't have the slightest idea.
+उसकी पहचान गुप्त रखी जाए। = His identity is to be kept secret.
+हमारा एक आदमी अंदर है। = We have a man on the inside.
+वो देश के लिए शहीद हो गया। = He gave his life for the country.
+हमारे पास सिर्फ़ चौबीस घंटे हैं। = We have only twenty-four hours.
+जानकारी लीक कैसे हुई? = How did the information leak?
+@d Audition: the spy | Back at Roshni Talkies, Zoya is holding auditions. Bunty has brought his own moustache.
+Zoya: सीन एक: जासूस कंट्रोल रूम से बात कर रहा है। ऐक्शन! = Scene one: the spy is talking to the control room. Action!
+Bunty: कंट्रोल रूम, मैं सरहद पार कर चुका हूँ। मेरी पहचान गुप्त है। = Control room, I've crossed the border. My identity is secret.
+Tiger: चायवाला! ए बंटी! दो चाय भेज! = Chaiwala! Hey Bunty! Send two teas!
+Bunty: टाइगर! मेरी पहचान लीक हो गई! = Tiger! My identity has leaked!
+Zoya: कट! फिर से। = Cut! Again.
+Bunty: कंट्रोल रूम, हमारे बीच एक ग़द्दार है। उसका नाम… टाइगर है। = Control room, there's a traitor among us. His name is… Tiger.
+Tiger: अपुन ग़द्दार? अपुन तो मैनेजर है! = Me, a traitor? I'm the manager!
+Kabir: दुश्मन हमला करने वाला है। आदेश दीजिए। = The enemy is about to attack. Give the order.
+Bunty: आदेश ये है कि पहले समोसे खाए जाएँ। = The order is that first samosas shall be eaten.
+Zoya: कट! …लेकिन ये अच्छा था। इसे रखते हैं। = Cut! …But that was good. Let's keep it.
+Dadi: असली जासूस तो मैं हूँ। मुझे पता है कि कल कौन किसके साथ छत पर था। = I'm the real spy. I know who was on the roof with whom yesterday.
+@q Who ruins Bunty's scene? | Tiger, asking for tea | Kabir, by laughing | Dadi, by falling asleep
+@q What does Dadi know? | Who was on the roof together | Where the reel is | Who the traitor is
+@t एक जासूस की तरह रिपोर्ट दीजिए। = Give a report like a spy. > कंट्रोल रूम, टीम पहुँच चुकी है। सूत्रों के मुताबिक़ दुश्मन को कुछ पता नहीं है। अगले आदेश का इंतज़ार है। = Control room, the team has arrived. According to sources, the enemy knows nothing. Awaiting further orders.
+@t क्या जासूसी फ़िल्में सच्ची लगती हैं? = Do spy films seem realistic? > ज़्यादातर नहीं। असली जासूस चुपचाप काम करते होंगे। लेकिन फ़िल्म में थोड़ा रोमांच तो चाहिए। = Mostly not. Real spies must work quietly. But a film does need some thrills.
+
+#L Don't go into that room | Follow horror and suspense
+@w
+आहट/f = faint sound, footfall
+साया/m = shadow, presence
+चुड़ैल/f = witch, female ghost
+प्रेत/m = spirit of the dead
+शाप/m = curse
+डरावना = scary
+अँधेरा/m = darkness
+चीख़/f = scream
+चीख़ना = to scream
+दरवाज़ा खटखटाना = to knock at a door
+तांत्रिक/m = occult practitioner
+वहम/m = delusion, imagining things
+रोंगटे खड़े होना = to get goosebumps
+अमावस/f = moonless night
+क़ब्रिस्तान/m = cemetery
+टोटका/m = charm, superstitious remedy
+@g Sensing something
+Horror runs on "seems", "is heard" and "is seen".
+| {किसी के चलने की आवाज़ आई} | I heard someone walking |
+| {कोई दिखाई दिया} | Someone came into view |
+| {मुझे लगा कोई है} | I felt someone was there |
+| {मेरा वहम होगा} | I must be imagining it |
+{सुनाई देना} "to be audible" and {दिखाई देना} "to be visible" don't take "ne", even in the past.
+@g The three warnings
+Every haunted house has a caretaker who says {वहाँ मत जाना}, {रात को बाहर मत निकलना} and {जो गया, वो लौटकर नहीं आया}.
+@s
+ऊपर से किसी के चलने की आवाज़ आ रही है। = I can hear someone walking upstairs.
+मुझे खिड़की पर एक साया दिखाई दिया। = I saw a shadow at the window.
+डरो मत, ये तुम्हारा वहम है। = Don't be scared, you're imagining it.
+इस हवेली पर शाप है। = This mansion is cursed.
+जो अंदर गया, वो लौटकर नहीं आया। = Whoever went in never came back.
+मेरे रोंगटे खड़े हो गए। = I got goosebumps.
+पीछे मुड़कर मत देखना। = Don't look back.
+दरवाज़ा अपने आप बंद हो गया। = The door shut by itself.
+वहाँ कोई था, मैंने देखा! = There was someone there, I saw them!
+बत्ती जलाओ, अँधेरा बहुत है। = Put the light on, it's very dark.
+अचानक एक चीख़ सुनाई दी। = Suddenly a scream was heard.
+यहाँ बीस साल से कोई नहीं रहता। = Nobody has lived here for twenty years.
+@d Night shoot | Two in the morning at the empty cinema. The power has failed, and something is moving in the balcony.
+Bunty: भैया… आपने वो आहट सुनी? = Bhaiya… did you hear that sound?
+Kabir: हवा होगी। = It must be the wind.
+Bunty: हवा जूते नहीं पहनती! ऊपर कोई चल रहा है! = The wind doesn't wear shoes! Someone's walking up there!
+Zoya: मुझे भी एक साया दिखाई दिया। सफ़ेद कपड़ों में। = I saw a shadow too. In white clothes.
+Bunty: चुड़ैल! मैंने कहा था, अमावस की रात को शूटिंग मत करो! = A witch! I told you not to shoot on a moonless night!
+Kabir: श्श! दरवाज़ा अपने आप खुल रहा है… = Shh! The door is opening by itself…
+Bunty: माँ! मैं अभी बहुत छोटा हूँ! = Mummy! I'm still so young!
+Dadi: कौन चीख़ रहा है? मुझे चाय नहीं मिल रही थी। = Who's screaming? I couldn't find the tea.
+Zoya: दादी! सफ़ेद चादर में? = Dadi! In a white sheet?
+Dadi: ठंड लग रही थी। तुम सब ऐसे काँप क्यों रहे हो? = I was cold. Why are you all shaking like that?
+Kabir: ज़ोया… कैमरा चल रहा था? = Zoya… was the camera running?
+Zoya: पूरे वक़्त। बंटी, तुम्हारी चीख़ कमाल की थी! = The whole time. Bunty, your scream was superb!
+@q What was the "ghost"? | Dadi in a sheet, looking for tea | Tiger playing a trick | A curtain
+@q Why is Zoya pleased? | The camera caught it all | The power came back | She found the reel
+@t क्या आप भूतों में विश्वास करते हैं? = Do you believe in ghosts? > दिन में नहीं [करता|करती], लेकिन रात को थोड़ा डर लगता है। मुझे लगता है कि ज़्यादातर तो इंसान का वहम होता है। = Not in the daytime, but at night I get a bit scared. I think it's mostly people's imagination.
+@t कोई डरावना क़िस्सा सुनाइए। = Tell a scary story. > एक रात मैं घर में [अकेला था|अकेली थी]। अचानक ऊपर से किसी के चलने की आवाज़ आई। मेरे रोंगटे खड़े हो गए। फिर पता चला कि वो बिल्ली थी! = One night I was alone at home. Suddenly I heard someone walking upstairs. I got goosebumps. Then it turned out to be the cat!
+
+#L O king, hear me | Follow the epics and mythological Hindi
+@w
+युद्धभूमि/f = battlefield
+धनुष/m = bow
+बाण/m = arrow
+वरदान/m = boon, divine gift
+श्राप देना = to put a curse on
+राक्षस/m = demon
+देवता/m = god, deity
+पुत्र/m = son (formal)
+भ्राता/m = brother (formal)
+आज्ञा/f = command, leave (formal)
+विजय/f = victory
+पराजय/f = defeat
+वध/m = slaying
+वनवास/m = exile in the forest
+प्रतिज्ञा/f = vow
+स्वयंवर/m = ceremony where a bride chooses
+कर्तव्य/m = duty
+@g Epic grammar
+| Daily | Epic |
+| {पापा, माँ} | {पिताश्री, माताश्री} |
+| {भाई} | {भ्राता} |
+| {मुझे जाने दो} | {मुझे आज्ञा दीजिए} |
+| {हम जीते} | {हमारी विजय हुई} |
+| {मार दिया} | {वध कर दिया} |
+| {हाँ, ठीक है} | {जैसी आपकी आज्ञा} |
+Call someone with {हे}: {हे राजन}, {हे पुत्र}, {हे अर्जुन}.
+@g Two stories everyone knows
+In the {रामायण}, Prince {राम} is exiled for fourteen years, his wife {सीता} is carried off by the demon king {रावण}, and the monkey god {हनुमान} helps bring her home. In the {महाभारत}, five brothers fight their cousins for a kingdom. Film characters are compared to these people constantly: a loyal helper is a {हनुमान}, a family feud is a {महाभारत}.
+@s
+प्रणाम, पिताश्री। मुझे आज्ञा दीजिए। = My respects, father. Give me leave to go.
+ये मेरी प्रतिज्ञा है। = This is my vow.
+कर्तव्य से बड़ा कुछ नहीं। = Nothing is greater than duty.
+सत्य की सदा विजय होती है। = Truth always triumphs.
+राम को चौदह वर्ष का वनवास मिला। = Ram was given fourteen years of exile.
+उसने धनुष उठाया और बाण चलाया। = He raised his bow and shot an arrow.
+देवताओं ने उसे वरदान दिया। = The gods gave him a boon.
+जैसी आपकी आज्ञा, महाराज। = As you command, Your Majesty.
+घर में रोज़ महाभारत होता है। = There's an epic war at home every day.
+अधर्म का अंत निश्चित है। = The end of evil is certain.
+हे राजन, मेरी बात सुनिए। = O king, hear me.
+वो मेरे लिए हनुमान जैसा है। = He's as loyal as Hanuman to me.
+@d The school play | Neha's school is staging the Ramayan. The boy playing Ravan has a fever, and Bunty has volunteered.
+Neha: बंटी भैया, तुम रावण हो। डायलॉग याद हैं? = Bunty bhaiya, you're Ravan. Do you remember the lines?
+Bunty: हाँ हाँ। "हे राम! मैं लंका का राजा हूँ! तेरी पराजय निश्चित है!" = Yes yes. "O Ram! I am the king of Lanka! Your defeat is certain!"
+Ram: "रावण! सीता को लौटा दो, नहीं तो तुम्हारा वध होगा!" = "Ravan! Return Sita, or you shall be slain!"
+Bunty: "कभी नहीं! सीता यहाँ ख़ुश है, हमारे यहाँ समोसे मिलते हैं!" = "Never! Sita is happy here, we have samosas!"
+Neha: ये स्क्रिप्ट में नहीं है! = That's not in the script!
+Ram: "तो युद्ध होगा! ये लो मेरा बाण!" = "Then there shall be war! Take my arrow!"
+Bunty: "हा हा! मुझे वरदान मिला है! मैं मर नहीं सकता!" = "Ha ha! I have a boon! I cannot die!"
+Neha: बंटी भैया, मरना है! सब इंतज़ार कर रहे हैं! = Bunty bhaiya, you have to die! Everyone's waiting!
+Bunty: "आह! ठीक है! मैं मर गया! लेकिन मैं लौटकर आऊँगा… पार्ट टू में!" = "Ah! All right! I'm dead! But I'll be back… in part two!"
+Dadi: साठ साल से रामलीला देख रही हूँ। ऐसा रावण पहली बार देखा। = I've been watching the Ram play for sixty years. I've never seen a Ravan like that.
+@q Why won't Bunty's Ravan die? | He claims to have a boon | He forgot his lines | He wants to win Sita
+@q What does Ravan offer Sita? | Samosas | A kingdom | Jewels
+@c Every autumn, neighbourhoods stage the {रामलीला} and burn a giant Ravan on {दशहरा}, to celebrate the victory of good over evil.
+@t आपको कौन सी पुरानी कहानी पसंद है? = Which old story do you like? > मुझे रामायण की कहानी पसंद है। राम ने अपने पिता का वचन निभाने के लिए चौदह साल का वनवास स्वीकार किया। = I like the story of the Ramayan. Ram accepted fourteen years of exile to keep his father's word.
+@t कर्तव्य और प्यार में से क्या चुनेंगे? = Which would you choose, duty or love? > ये आसान सवाल नहीं है। कभी-कभी प्यार ही सबसे बड़ा कर्तव्य होता है। = That's not an easy question. Sometimes love is the greatest duty of all.
+
+#L Drunk on the divine | Hear Sufi songs, qawwali and high Urdu
+@w
+क़व्वाली/f = qawwali, Sufi group song
+सूफ़ी/m = Sufi, mystic
+दरगाह/f = shrine of a saint
+पीर/m = saint, spiritual guide
+मुरीद/m = disciple, devotee
+इबादत/f = worship
+सजदा/m = bowing down in prayer
+फ़ना = annihilated, lost in love
+मुर्शिद/m = spiritual master
+नूर-ए-चश्म = light of the eyes (darling)
+करम/m = kindness, grace
+रहमत/f = divine mercy
+सुकून/m = peace, calm
+आरज़ू/f = longing, desire
+मुराद/f = heart's wish
+बेख़ुदी/f = losing oneself
+वजूद/m = existence, being
+@g The little -e- between nouns
+Persian links nouns with -e-: "A-e-B" is "the A of B".
+| {दर्द-ए-दिल} | pain of the heart |
+| {शान-ए-हिंद} | pride of India |
+| {जान-ए-मन} | soul of mine, darling |
+| {वक़्त-ए-रुख़सत} | the moment of parting |
+{-ओ-} means "and": {शान-ओ-शौकत}, "pomp and splendour".
+@g Who is "you"?
+In Sufi song the beloved may be a person, the saint or God, and the song never says which. Words like {इबादत}, {सजदा} and {ख़ुदा} slide between romance and prayer. That's why love songs in Hindi films sound religious.
+@s
+तेरा करम है। = It is your grace.
+इश्क़ मेरी इबादत है। = Love is my worship.
+यहाँ आकर दिल को सुकून मिलता है। = Coming here gives the heart peace.
+उसकी हर मुराद पूरी हुई। = Every wish of his was granted.
+दरगाह पर चादर चढ़ाई जाती है। = People lay a cloth of offering at the shrine.
+ख़ुदा की रहमत सब पर हो। = May God's mercy be on all.
+वो मौसीक़ी में खो गया। = He lost himself in the music.
+मेरी एक ही आरज़ू है। = I have only one longing.
+क़व्वाल रात भर गाते रहे। = The qawwals kept singing all night.
+आपकी शान में एक शेर अर्ज़ है। = A couplet in your honour.
+उसके बिना मेरा वजूद अधूरा है। = Without her my existence is incomplete.
+सिर झुकाकर दुआ माँगो। = Bow your head and ask in prayer.
+@d Thursday night at the shrine | Qawwals under fairy lights at a Mumbai shrine. Noor has come to thank someone. Kabir has come to ask for something.
+Noor: अनवर हर जुमेरात यहाँ आते थे। कहते थे, यहाँ सुकून मिलता है। = Anwar used to come here every Thursday. He said one finds peace here.
+Zoya: आपने आज क्या माँगा, नानी? = What did you ask for today, Nani?
+Noor: कुछ नहीं। आज सिर्फ़ शुक्रिया कहने आई हूँ। तुम्हें पाकर मेरी हर मुराद पूरी हो गई। = Nothing. Today I've only come to say thank you. In finding you, my every wish has been granted.
+Qawwal: एक शेर अर्ज़ है उन सबके लिए, जिनकी बात होंठों पर आकर रुक जाती है। = A couplet for all those whose words reach the lips and stop there.
+Qawwal: दिल की बातें दिल में रखकर क्या पाएगा, ऐ नादान… = What will you gain by keeping the heart's words in the heart, O innocent one…
+Qawwal: जो कहना है आज ही कह दे, कल किसने देखा है। = What you must say, say today, for who has seen tomorrow.
+Bunty: भैया, ये तो आप ही के लिए गा रहे हैं! = Bhaiya, he's singing this just for you!
+Kabir: चुप रह, बंटी। = Be quiet, Bunty.
+Zoya: कबीर, तुमने क्या माँगा? = Kabir, what did you ask for?
+Kabir: बताने से मुराद पूरी नहीं होती। = If you tell, the wish doesn't come true.
+Zoya: और अगर वो मुराद ख़ुद तुमसे पूछ रही हो? = And if the wish itself is asking you?
+Kabir: …तो कहूँगा कि रहमत हो गई। = …Then I'd say that mercy has been granted.
+@q Why has Noor come to the shrine? | To give thanks | To ask for money | To find Anwar's friend
+@q What does Kabir's last line mean? | His wish was Zoya | He wants to go home | He has forgotten his wish
+@t आपको सुकून कहाँ मिलता है? = Where do you find peace? > मुझे समुद्र के किनारे सुकून मिलता है। लहरों की आवाज़ सुनकर सारी थकान उतर जाती है। = I find peace by the sea. Hearing the waves takes all my tiredness away.
+@t आपकी सबसे बड़ी आरज़ू क्या है? = What is your greatest longing? > मेरी आरज़ू है कि मैं पूरी दुनिया घूमूँ और हर जगह लोगों से उनकी ज़बान में बात करूँ। = I long to travel the whole world and talk to people everywhere in their own language.
+
+#L Vote for me! | Follow politicians, rallies and slogans
+@w
+रैली/f = rally
+भाषण देना = to give a speech
+नारा/m = slogan
+वादा करना = to promise
+विधायक/m = state legislator
+विपक्ष/m = the opposition
+दल/m = party, group
+मतदान/m = voting
+उम्मीदवार/m = candidate
+घोटाला/m = scam, financial scandal
+विकास/m = development
+बेरोज़गारी/f = unemployment
+महँगाई/f = rising prices
+जनता/f = the public
+गठबंधन/m = coalition
+कुर्सी/f = chair; power, office
+इस्तीफ़ा/m = resignation
+@g How a politician talks
+| {भाइयों और बहनों!} | Brothers and sisters! |
+| {मैं आपसे पूछना चाहता हूँ …} | I want to ask you … |
+| {क्या आपको … मिला?} | Did you get …? |
+| {हम … देंगे!} | We will give …! |
+| {विपक्ष झूठ फैला रहा है} | The opposition is spreading lies |
+Listen for threes: {सड़क, बिजली, पानी}, {रोटी, कपड़ा और मकान}. "Food, clothing and shelter" is an old political promise.
+@g Zindabad and murdabad
+{ज़िंदाबाद} means "long live", {मुर्दाबाद} "down with". {… की जय} means "victory to …". A crowd repeats {नहीं चलेगी, नहीं चलेगी}, "won't be tolerated".
+@s
+भाइयों और बहनों, मेरी बात सुनिए! = Brothers and sisters, listen to me!
+महँगाई बढ़ती जा रही है। = Prices keep on rising.
+जनता सब जानती है। = The public knows everything.
+हम हर गाँव तक बिजली पहुँचाएँगे। = We'll bring electricity to every village.
+करोड़ों का घोटाला हुआ है। = There's been a scam worth crores.
+मंत्री जी ने इस्तीफ़ा दे दिया। = The minister has resigned.
+ये सब कुर्सी का खेल है। = It's all a game of power.
+वोट देना आपका हक़ है। = Voting is your right.
+तानाशाही नहीं चलेगी! = Dictatorship won't be tolerated!
+चुनाव से पहले सब वादे करते हैं। = Before an election everyone makes promises.
+विपक्ष के पास कोई मुद्दा नहीं है। = The opposition has no issue to raise.
+किस पर भरोसा करें? = Whom should we trust?
+@d Rana takes the mic | The council wants to knock down the lane behind Roshni Talkies. Rana, of all people, climbs onto a crate.
+Rana: भाइयों और बहनों! आप मुझे जानते हैं। मैं एक बुरा आदमी था। = Brothers and sisters! You know me. I was a bad man.
+Crowd: था? = Was?
+Rana: मैं भी इसी तरह ज़मीन छीनता था। इसलिए मुझे पता है कि ये कैसे होता है। = I used to grab land in just this way too. That's why I know how it's done.
+Tiger: राणा भाई ज़िंदाबाद! = Long live Rana bhai!
+Rana: नेता जी कहते हैं कि विकास होगा। किसका विकास? = The politician says there'll be development. Development for whom?
+Crowd: नेता का! = For the politician!
+Rana: मैं आपसे पूछना चाहता हूँ, क्या आपको पानी मिला? सड़क मिली? = I want to ask you, did you get water? Did you get a road?
+Crowd: नहीं! = No!
+Rana: तो फिर, ये गली नहीं टूटेगी! = Then this lane will not be torn down!
+Crowd: नहीं टूटेगी! नहीं टूटेगी! = It will not! It will not!
+Meera: राणा जी, आपको चुनाव लड़ना चाहिए। = Rana ji, you should stand for election.
+Rana: वकील साहिबा, मैं सुधर गया हूँ। राजनीति में वापस क्यों भेज रही हैं? = Madam lawyer, I've reformed. Why are you sending me back into politics?
+@q Why does Rana know how land grabs work? | He used to do them | He is a lawyer | He read about it
+@q What is his joke at the end? | Politics is for bad men | He can't read | He wants a bigger chair
+@t अगर आप नेता होते, तो क्या करते? = If you were a politician, what would you do? > भाइयों और बहनों, मैं बड़े वादे नहीं [करूँगा|करूँगी]। सबसे पहले साफ़ पानी, अच्छे स्कूल और अस्पताल! = Brothers and sisters, I won't make big promises. First of all, clean water, good schools and hospitals!
+@t आपके देश में लोगों की सबसे बड़ी परेशानी क्या है? = What's people's biggest problem in your country? > महँगाई। घर का किराया इतना बढ़ गया है कि नौजवान अपना घर ख़रीद ही नहीं सकते। = Rising prices. Rent has gone up so much that young people simply can't buy a home.
+
+#L Your strengths, please | Handle an interview and formal office Hindi
+@w
+साक्षात्कार/m = interview (formal)
+अनुभव/m = experience
+योग्यता/f = qualification, ability
+ज़िम्मेदारी/f = responsibility
+वेतन/m = salary (formal)
+तनख़्वाह/f = salary (everyday)
+पद/m = post, position
+संस्था/f = organisation, institution
+आवेदन/m = application
+प्रबंधक/m = manager (formal)
+कर्मचारी/m = employee
+सुझाव/m = suggestion
+सहयोग/m = cooperation
+परियोजना/f = project (formal)
+उपलब्धि/f = achievement
+कमज़ोरी/f = weakness
+क्षमता/f = capacity, ability
+@g The polished answer
+| {मुझे … का अनुभव है} | I have experience of … |
+| {मैं … के लिए ज़िम्मेदार था/थी} | I was responsible for … |
+| {मेरी सबसे बड़ी ताक़त …} | My greatest strength … |
+| {मैं आपका आभारी रहूँगा/रहूँगी} | I'd be grateful |
+| {कृपया … प्रदान करें} | Kindly provide … (written) |
+@g Formal words, everyday twins
+Signs, forms and offices choose the Sanskrit twin.
+| Everyday | Formal |
+| {मदद} | {सहायता} |
+| {इस्तेमाल} | {प्रयोग, उपयोग} |
+| {ज़रूरी} | {आवश्यक} |
+| {कोशिश} | {प्रयास} |
+| {जवाब} | {उत्तर} |
+| {साल} | {वर्ष} |
+| {मना है} | {वर्जित है} |
+@s
+अपने बारे में कुछ बताइए। = Tell us something about yourself.
+मुझे इस काम का पाँच साल का अनुभव है। = I have five years' experience of this work.
+आपकी सबसे बड़ी कमज़ोरी क्या है? = What is your greatest weakness?
+आप कितनी तनख़्वाह की उम्मीद करते हैं? = What salary do you expect?
+मैं दस लोगों की टीम [सँभालता था|सँभालती थी]। = I used to manage a team of ten.
+कृपया अपना आवेदन यहाँ जमा करें। = Kindly submit your application here.
+आपके सहयोग के लिए धन्यवाद। = Thank you for your cooperation.
+धूम्रपान वर्जित है। = Smoking is prohibited.
+मेरा एक सुझाव है। = I have a suggestion.
+ये मेरी ज़िम्मेदारी है। = This is my responsibility.
+हम आपको फ़ोन करके बताएँगे। = We'll phone and let you know.
+मैं इस पद के लिए क्यों सही हूँ? = Why am I right for this post?
+@d The film fund | A government office with a very slow fan. Zoya and Bunty are asking a committee for money.
+Officer: बैठिए। आपकी परियोजना का नाम? = Be seated. The name of your project?
+Zoya: "आख़िरी रील"। एक अधूरी फ़िल्म को पूरा करने की कहानी है। = "The Last Reel". It's the story of finishing an unfinished film.
+Officer: आपको निर्देशन का कितना अनुभव है? = How much experience of directing do you have?
+Zoya: सच कहूँ तो, यह मेरी पहली फ़िल्म होगी। = To tell the truth, this will be my first film.
+Officer: और आपकी योग्यता? = And your qualifications?
+Zoya: मैं सात राज्यों में घूमी हूँ, और हर जगह लोगों ने मुझ पर भरोसा किया। = I've travelled through seven states, and everywhere people trusted me.
+Officer: हम्म। और आप? आपका पद? = Hmm. And you? Your position?
+Bunty: सर, मैं हीरो, ड्राइवर, और समोसा विभाग का प्रबंधक हूँ। = Sir, I'm the hero, the driver, and manager of the samosa department.
+Officer: आपकी सबसे बड़ी कमज़ोरी? = Your greatest weakness?
+Bunty: समोसे, सर। = Samosas, sir.
+Officer: ईमानदार आदमी है। …मैंने बचपन में रोशनी टॉकीज़ में पहली फ़िल्म देखी थी। = An honest man. …I saw my first film at Roshni Talkies, as a child.
+Officer: आपका आवेदन स्वीकार किया जाता है। = Your application is accepted.
+@q Why does the officer say yes? | He loved Roshni Talkies as a child | Bunty bribes him | Zoya has long experience
+@q What is Bunty's stated weakness? | Samosas | Lying | Sleeping late
+@t अपने बारे में कुछ बताइए। = Tell us something about yourself. > जी, मेरा नाम सैम है। मुझे इस काम का तीन साल का अनुभव है। मैं मेहनती हूँ और नई चीज़ें जल्दी सीख [लेता|लेती] हूँ। = Well, my name is Sam. I have three years' experience of this work. I'm hard-working and I learn new things quickly.
+@t आपकी सबसे बड़ी ताक़त और कमज़ोरी क्या है? = What are your greatest strength and weakness? > मेरी ताक़त ये है कि मैं हार नहीं [मानता|मानती]। कमज़ोरी ये है कि मैं कभी-कभी बहुत ज़्यादा [सोचता रहता|सोचती रहती] हूँ। = My strength is that I don't give up. My weakness is that I sometimes keep thinking too much.
+
+#L The great debate | Argue about things that matter
+@w
+बहस/f = debate, argument
+पक्ष/m = side, party (in a debate)
+विरोध/m = opposition, objection
+दलील/f = argument, plea
+सबूत देना = to give proof
+सहमत = in agreement
+असहमत = in disagreement
+आज़ादी/f = freedom
+परंपरा/f = tradition
+आधुनिक = modern
+भेदभाव/m = discrimination
+जाति/f = caste
+दहेज/m = dowry
+शिक्षा/f = education
+अधिकार/m = right, authority
+सोच/f = way of thinking
+नौजवान/m = young person
+@g Building an argument
+| {मेरे ख़याल से} | in my view |
+| {पहली बात तो ये कि} | first of all |
+| {इसके अलावा} | besides this |
+| {मान लीजिए कि} | let's suppose |
+| {इसका मतलब ये नहीं कि} | that doesn't mean that |
+| {कुल मिलाकर} | all in all |
+@g Disagreeing with respect
+{मैं आपकी इज़्ज़त करता हूँ, लेकिन …} "I respect you, but …". {आपकी बात अपनी जगह सही है, मगर …} "Your point is right in its place, but …". {माफ़ कीजिए, मैं इससे सहमत नहीं हूँ}.
+@s
+मैं आपसे सहमत हूँ। = I agree with you.
+माफ़ कीजिए, मैं इससे सहमत नहीं हूँ। = Sorry, I don't agree with this.
+पहली बात तो ये कि किसी ने पूछा ही नहीं। = First of all, nobody even asked.
+इसका मतलब ये नहीं कि वो ग़लत है। = That doesn't mean she's wrong.
+हर इंसान को बोलने का अधिकार है। = Every person has the right to speak.
+दहेज लेना और देना, दोनों जुर्म हैं। = Taking and giving dowry are both crimes.
+सोच बदलेगी तो देश बदलेगा। = If the way of thinking changes, the country will change.
+परंपरा के नाम पर ज़ुल्म मत करो। = Don't do injustice in the name of tradition.
+शिक्षा सबका हक़ है। = Education is everyone's right.
+आपकी बात अपनी जगह सही है, मगर वक़्त बदल गया है। = Your point is right in its place, but times have changed.
+कुल मिलाकर, फ़ैसला सही था। = All in all, the decision was right.
+लोग क्या कहेंगे, ये सोचना छोड़ दो। = Stop thinking about what people will say.
+@d Simran's wedding | A phone call: Simran's in-laws want a car, a flat and "just a little cash". The family gathers round the speakerphone.
+Simran: वो कहते हैं कि ये दहेज नहीं, परंपरा है। = They say it's not dowry, it's tradition.
+Meera: पहली बात तो ये कि ये जुर्म है। नाम कुछ भी रख लें। = First of all, it's a crime. Whatever name they give it.
+Mahesh: मगर बेटी, शादी टूट गई तो लोग क्या कहेंगे? = But child, if the wedding is called off, what will people say?
+Dadi: महेश! लोग तब कहाँ थे जब मेरे पिता ने मेरे दहेज के लिए खेत बेचा था? = Mahesh! Where were "people" when my father sold his field for my dowry?
+Mahesh: माँ… आपने ये कभी नहीं बताया। = Ma… you never told us this.
+Dadi: आज बता रही हूँ, ताकि कोई और बेटी ना बिके। = I'm telling you today, so that no other daughter is sold.
+Kabir: सिमरन, तुम क्या चाहती हो? किसी ने तुमसे पूछा? = Simran, what do you want? Has anyone asked you?
+Simran: नहीं। आप पहले हैं। = No. You're the first.
+Simran: मैं पढ़ना चाहती हूँ। शादी बाद में, और उससे, जो मेरी क़ीमत न लगाए। = I want to study. Marriage later, and to someone who doesn't put a price on me.
+Bunty: सिमरन जी, मेरी तरफ़ से कोई माँग नहीं है… बस कभी-कभी लस्सी। = Simran ji, I have no demands… just a lassi now and then.
+Dadi: बंटी, फ़ोन रख! = Bunty, hang up!
+@q What does Simran want first? | To study | A bigger wedding | A car
+@q What does Dadi reveal? | Her father sold a field for her dowry | She never married | She was a lawyer
+@t क्या शादी के लिए परिवार की मंज़ूरी ज़रूरी है? = Is the family's approval necessary for a marriage? > मेरे ख़याल से परिवार की राय सुननी चाहिए, लेकिन फ़ैसला उन दोनों का होना चाहिए जिनकी शादी है। = In my view one should listen to the family's opinion, but the decision should belong to the two people getting married.
+@t आप किस बात से असहमत हैं? = What do you disagree with? > लोग कहते हैं कि बड़ी उम्र में भाषा नहीं सीखी जा सकती। मैं इससे सहमत नहीं हूँ। कुल मिलाकर, मेहनत उम्र से ज़्यादा ज़रूरी है। = People say you can't learn a language when you're older. I don't agree. All in all, effort matters more than age.
+
+#L Between the lines | Catch wordplay, double meanings and what isn't said
+@w
+दोहरा = double
+इशारा/m = hint, gesture, signal
+ताना/m = taunt, dig
+व्यंग्य/m = satire, irony
+तुक/f = rhyme; sense
+मुहावरा/m = idiom
+नमक हराम = ungrateful, disloyal
+जले पर नमक = salt in the wound
+कान भरना = to poison someone's mind
+आस्तीन का साँप = a snake in the grass
+पीठ पीछे = behind one's back
+नब्ज़/f = pulse
+तेवर/m = mood, attitude in the face
+चापलूसी/f = flattery
+लाजवाब = beyond compare; speechless
+समझदार को इशारा काफ़ी = a hint is enough for the wise
+@g Words with two faces
+Comedy and romance both live on these.
+| {कल} | yesterday / tomorrow |
+| {सोना} | gold / to sleep |
+| {हार} | necklace / defeat |
+| {आम} | mango / ordinary |
+| {उत्तर} | answer / north |
+| {फल} | fruit / result |
+| {जल} | water / burn (from jalna) |
+| {पर} | but / on / wing |
+@g The polite dig
+A {ताना} sounds friendly. {बड़ी जल्दी आ गए!} "You've come very early!" to someone two hours late. {आपको तो सब पता है} "You know everything, of course". {हम कौन होते हैं?} "Who are we to say?" means someone is deeply offended.
+@s
+बड़ी जल्दी याद आई हमारी! = It didn't take you long to remember us! (a dig)
+हाँ हाँ, आपको तो सब पता है। = Yes yes, you know everything, of course.
+वो आस्तीन का साँप निकला। = He turned out to be a snake in the grass.
+किसी ने उसके कान भरे हैं। = Someone has poisoned his mind.
+पीठ पीछे बात मत करो। = Don't talk behind people's backs.
+जले पर नमक मत छिड़को। = Don't rub salt in the wound.
+ये तारीफ़ थी या ताना? = Was that a compliment or a dig?
+मैं इशारा समझ [गया|गई]। = I got the hint.
+सोना है तो सोना नहीं मिलेगा। = If you want to sleep, you won't get gold.
+जीत में हार मिला, हार में सबक़। = In victory I got a necklace, in defeat a lesson.
+इस बात की कोई तुक नहीं है। = There's no sense in this.
+हम कौन होते हैं कुछ कहने वाले? = Who are we to say anything? (offended)
+@d Two aunties and a proposal | Kabir's aunt has dropped in "just to say hello". Dadi puts the kettle on, slowly.
+Aunty: अरे वाह, घर तो अब भी वैसा ही है। पुरानी चीज़ें सँभालना कोई आपसे सीखे। = Oh my, the house is just as it was. One should learn from you how to hang on to old things.
+Dadi: हाँ बहन, कुछ चीज़ें पुरानी अच्छी होती हैं। कुछ बस पुरानी होती हैं। = Yes sister, some things are good when old. Some things are just old.
+Aunty: कबीर की शादी नहीं हुई अब तक? मेरे बेटे के तो दो बच्चे हैं। = Kabir still isn't married? My son already has two children.
+Dadi: माशा अल्लाह। और तलाक़ के बाद बच्चे किसके पास रहते हैं? = God bless them. And who do the children live with since the divorce?
+Zoya: कबीर, ये लड़ रही हैं या बातें कर रही हैं? = Kabir, are they fighting or chatting?
+Kabir: दोनों। इसे रिश्तेदारी कहते हैं। = Both. It's called family.
+Aunty: और ये लड़की? सुना है लंदन से है। हिंदी तो आती नहीं होगी बेचारी को। = And this girl? I hear she's from London. She can't know any Hindi, poor thing.
+Zoya: जी आंटी, बस इतनी आती है कि ताना और तारीफ़ में फ़र्क़ समझ लूँ। = Well, Aunty, just enough to tell a dig from a compliment.
+Dadi: लो बहन, चाय। चीनी कम है, मिठास की कमी तो आपने पूरी कर दी। = Here sister, your tea. There's not much sugar, but you've supplied all the sweetness.
+Aunty: …लड़की तेज़ है। = …The girl is sharp.
+Dadi: घर की ही है। = She's one of the family.
+@q What is really happening in this chat? | A polite battle of digs | A business deal | A wedding plan
+@q How does Zoya win Aunty's respect? | She spots the dig and answers back | She makes the tea | She cries
+@t आपको कभी किसी ने ताना मारा है? = Has anyone ever made a dig at you? > हाँ, मेरे बॉस ने कहा, "आज इतनी जल्दी?" मैं दो घंटे देर से [पहुँचा था|पहुँची थी]। मैं इशारा समझ [गया|गई]। = Yes, my boss said, "So early today?" I had arrived two hours late. I got the hint.
+@t हिंदी में कोई मज़ेदार दोहरा मतलब बताइए। = Tell us a funny double meaning in Hindi. > "कल" का मतलब बीता हुआ दिन भी है और आने वाला भी। इसलिए जब कोई कहे "कल दूँगा", तो पूछिए, कौन सा कल? = "Kal" means both the day gone and the day to come. So when someone says "I'll pay kal", ask, which kal?
+
+#L Action! | Run a film set and talk about cinema like an insider
+@w
+निर्देशक/m = director
+निर्माता/m = producer
+पटकथा/f = screenplay
+संवाद/m = dialogue
+किरदार/m = character, role
+अभिनय/m = acting
+अदाकारी/f = acting, performance
+दृश्य/m = scene, view
+संपादन/m = editing
+संगीत/m = music
+पर्दा/m = screen, curtain
+समीक्षा/f = review
+दर्शक/m = viewer, audience
+कलाकार/m = artist, actor
+छायांकन/m = cinematography
+मोड़/m = turn, twist
+जज़्बात/m = emotions
+@g Reviewing a film
+| {कहानी दमदार है} | The story is powerful |
+| {अभिनय लाजवाब है} | The acting is superb |
+| {पहला हाफ़ धीमा है} | The first half is slow |
+| {अंत का अंदाज़ा लग जाता है} | You can guess the ending |
+| {पैसा वसूल!} | Worth every rupee! |
+| {दिल को छू गई} | It touched my heart |
+@g On set
+{रोल कैमरा}, {ऐक्शन}, {कट}, {एक और टेक}. A {डायलॉग} is a line, {डायलॉगबाज़ी} is showing off with lines, and a {तड़का} is the "seasoning" of songs and fights added to sell the film.
+@s
+कहानी दिल को छू गई। = The story touched my heart.
+उसकी अदाकारी में सच्चाई है। = There's truth in her acting.
+पहला हाफ़ थोड़ा धीमा था। = The first half was a bit slow.
+कहानी में एक ज़बरदस्त मोड़ आता है। = There's a terrific twist in the story.
+ये किरदार मेरे दिल के क़रीब है। = This character is close to my heart.
+पूरी पैसा वसूल फ़िल्म है! = It's worth every rupee!
+दर्शकों ने खड़े होकर तालियाँ बजाईं। = The audience stood up and applauded.
+संवाद याद रह जाते हैं। = The dialogues stay with you.
+एक और टेक लेते हैं। = Let's do one more take.
+इस दृश्य में जज़्बात की कमी है। = This scene lacks emotion.
+संगीत कहानी को आगे बढ़ाता है। = The music moves the story forward.
+आप निर्देशक की जगह होते तो क्या करते? = What would you have done in the director's place?
+@d Take twenty-seven | The last day of filming. One scene left: the hero finally tells the heroine he loves her. The hero is Bunty.
+Zoya: रोल कैमरा… ऐक्शन! = Roll camera… action!
+Bunty: "मैं… तुमसे…" कट! नहीं हो रहा। ये किरदार मुझसे नहीं होगा। = "I… you…" Cut! It's not working. I can't do this character.
+Zoya: कट मैं बोलूँगी! सत्ताईस टेक हो गए हैं! = I'm the one who says cut! We've done twenty-seven takes!
+Bunty: दीदी, जज़्बात नहीं आ रहे। भैया, आप एक बार करके दिखाओ ना। = Didi, the emotion isn't coming. Bhaiya, you show me how it's done.
+Kabir: मैं? मैं तो बस कैमरा सँभालता हूँ। = Me? I just handle the camera.
+Bunty: बस एक बार। दीदी सामने खड़ी हो जाएँगी। = Just once. Didi will stand in front.
+Zoya: ठीक है, जल्दी करो। लाइट जा रही है। = All right, hurry up. The light's going.
+Kabir: "मुझे बोलना नहीं आता। मैं सारी ज़िंदगी अँधेरे कमरे में बैठकर दूसरों की कहानियाँ चलाता रहा।" = "I'm no good at talking. All my life I've sat in a dark room, running other people's stories."
+Kabir: "फिर तुम आईं। और पहली बार लगा कि मेरी भी कोई कहानी है।" = "Then you came. And for the first time I felt that I had a story too."
+Zoya: …ये पटकथा में नहीं है। = …That's not in the screenplay.
+Kabir: नहीं है। = No, it isn't.
+Bunty: कैमरा चल रहा है! कोई कट मत बोलना! = The camera's rolling! Nobody say cut!
+Dadi: साठ साल बाद… अनवर को उसका आख़िरी दृश्य मिल गया। = Sixty years later… Anwar has got his last scene.
+@q Why does Kabir step in front of the camera? | Bunty asks him to show how it's done | The hero is ill | Zoya orders him to
+@q Whose words does Kabir speak? | His own | Anwar's | Bunty's
+@t अपनी पसंदीदा फ़िल्म की समीक्षा कीजिए। = Review your favourite film. > कहानी सीधी-सादी है, लेकिन अदाकारी लाजवाब है। पहला हाफ़ थोड़ा धीमा लगता है, मगर दूसरे हाफ़ का मोड़ दिल को छू जाता है। पूरी पैसा वसूल! = The story is simple, but the acting is superb. The first half feels a little slow, but the twist in the second half touches your heart. Worth every rupee!
+@t अगर आप फ़िल्म बनाते, तो किस बारे में बनाते? = If you made a film, what would it be about? > मैं दो अजनबियों की कहानी [दिखाता|दिखाती], जो एक दूसरे की भाषा नहीं जानते, फिर भी सब समझ जाते हैं। = I'd show the story of two strangers who don't know each other's language, yet understand everything.
+
+#L The last reel | Give a speech, make a toast and hold a room
+@w
+संबोधित करना = to address (an audience)
+उपस्थित = present, in attendance
+सम्मान/m = honour, respect
+पुरस्कार/m = award, prize
+प्रेरणा/f = inspiration
+योगदान/m = contribution
+संघर्ष/m = struggle
+सफ़रनामा/m = travelogue, story of a journey
+यादें/f = memories
+विरासत/f = heritage, legacy
+समर्पित = dedicated
+गर्व/m = pride
+भावुक = emotional, moved
+अनमोल = priceless
+दिल की गहराई से = from the bottom of one's heart
+तहे दिल से = with all one's heart
+अलविदा = goodbye, farewell
+@g The shape of a speech
+| {देवियों और सज्जनों} | Ladies and gentlemen |
+| {मैं तहे दिल से शुक्रिया अदा करना चाहता हूँ/चाहती हूँ} | I'd like to thank … with all my heart |
+| {ये सम्मान मेरा अकेले का नहीं है} | This honour isn't mine alone |
+| {मुझे याद है वो दिन जब …} | I remember the day when … |
+| {अंत में, बस इतना कहूँगा/कहूँगी} | Finally, I'll say just this |
+@g You've reached the end of the lessons
+You now know the grammar a native speaker uses, the accents films play with and the registers from street slang to scripture. What turns that into mastery is hours: films watched twice, talks with real people, reviews kept alive. Keep going in **Cinema** and **Words**, and teach somebody else. It's the best test there is.
+@s
+देवियों और सज्जनों, शुभ संध्या। = Ladies and gentlemen, good evening.
+मैं आप सबका तहे दिल से शुक्रिया अदा करना [चाहता|चाहती] हूँ। = I'd like to thank you all with all my heart.
+ये सम्मान मेरा अकेले का नहीं है। = This honour isn't mine alone.
+मुझे याद है वो दिन जब मैं पहली बार यहाँ [आया था|आई थी]। = I remember the day I first came here.
+इन लोगों के बिना ये मुमकिन नहीं था। = This wouldn't have been possible without these people.
+ये फ़िल्म उन सबको समर्पित है जो सपने देखते हैं। = This film is dedicated to all who dream.
+मैं थोड़ा भावुक हो [रहा|रही] हूँ। = I'm getting a little emotional.
+हर संघर्ष के बाद एक नई सुबह होती है। = After every struggle there is a new morning.
+हमें अपनी विरासत पर गर्व है। = We are proud of our heritage.
+आप सबकी यादें अनमोल हैं। = The memories you've all given me are priceless.
+अंत में, बस इतना [कहूँगा|कहूँगी]: कोशिश करते रहिए। = Finally, I'll say just this: keep trying.
+अलविदा नहीं, फिर मिलेंगे। = Not goodbye, we'll meet again.
+@d The last reel | An awards night in Mumbai. Seven states' worth of friends in the front rows. Bunty is wearing two bow ties.
+Anchor: और साल की सर्वश्रेष्ठ फ़िल्म का पुरस्कार जाता है… "आख़िरी रील" को! = And the award for the best film of the year goes to… "The Last Reel"!
+Zoya: देवियों और सज्जनों… शुक्रिया। मुझे याद है वो दिन जब मैं पहली बार मुंबई आई थी। = Ladies and gentlemen… thank you. I remember the day I first came to Mumbai.
+Zoya: मुझे सिर्फ़ तीन शब्द आते थे: नमस्ते, चाय और शुक्रिया। = I knew only three words: namaste, chai and shukriya.
+Bunty: और उनमें से एक मैंने सिखाया था! = And one of them I taught her!
+Zoya: अनवर साहब ने साठ साल पहले एक फ़िल्म शुरू की और उसका अंत ख़ाली छोड़ दिया। = Sixty years ago Anwar sahab began a film and left its ending empty.
+Zoya: सबने सोचा कि फ़िल्म अधूरी रह गई। असल में, वो एक न्योता था। = Everyone thought the film had been left unfinished. Actually, it was an invitation.
+Zoya: ये सम्मान मेरा अकेले का नहीं है। ये उन सबका है जिन्होंने हमें चाय पिलाई, रास्ता दिखाया और अपनी बोली सिखाई। = This honour isn't mine alone. It belongs to everyone who gave us tea, showed us the way and taught us their speech.
+Noor: अनवर, देख रहे हो? तुम्हारी नातिन है। = Anwar, are you watching? That's your granddaughter.
+Kabir: ज़ोया, अंत में कुछ कहना था ना? = Zoya, wasn't there something you wanted to say at the end?
+Zoya: हाँ। किसी ने मुझसे पूछा था कि फ़िल्म का अंत क्या है। = Yes. Someone asked me what the film's ending is.
+Zoya: अंत में एक लड़की समझ जाती है कि भाषा शब्दों से नहीं, लोगों से सीखी जाती है। = In the end a girl understands that you learn a language not from words but from people.
+Dadi: बस कर, रुलाएगी क्या? = Enough, do you want to make me cry?
+Bunty: चलो सब लोग! समोसे मेरी तरफ़ से! आख़िरी बार बोल रहा हूँ! = Come on, everybody! Samosas on me! I'm saying it for the last time!
+Kabir: आख़िरी बार? तुझसे नहीं होगा, बंटी। = The last time? You'll never manage it, Bunty.
+@q What was Anwar's missing ending? | An invitation for someone to finish it | A mistake in the lab | A secret message to Rana
+@q What does Zoya say you learn a language from? | People | Books | Films
+@c Keep one last sentence with you: {रास्ता मंज़िल से ज़्यादा सुंदर होता है}, "the road is more beautiful than the destination".
+@t आपको एक पुरस्कार मिला है। दो मिनट का भाषण दीजिए। = You've won an award. Give a two-minute speech. > देवियों और सज्जनों, शुभ संध्या। ये सम्मान मेरा अकेले का नहीं है। मैं अपने परिवार और दोस्तों का तहे दिल से शुक्रिया अदा करना [चाहता|चाहती] हूँ। रास्ता मुश्किल था, लेकिन आप सबने मेरा साथ दिया। अंत में, बस इतना [कहूँगा|कहूँगी]: सपने देखते रहिए। = Ladies and gentlemen, good evening. This honour isn't mine alone. I'd like to thank my family and friends with all my heart. The road was hard, but you all stood by me. Finally, I'll say just this: keep dreaming.
+@t इस पूरे सफ़र के बारे में बताइए। शुरू से अब तक। = Tell us about this whole journey, from the start till now. > जब मैंने शुरू किया था, तब मुझे सिर्फ़ नमस्ते आता था। धीरे-धीरे शब्द जुड़ते गए। मैंने बहुत ग़लतियाँ कीं, पर बोलना बंद नहीं किया। आज मैं हिंदी में हँस [सकता|सकती] हूँ, झगड़ [सकता|सकती] हूँ, और सपने भी देख [सकता|सकती] हूँ। = When I started, I only knew namaste. Gradually the words added up. I made lots of mistakes, but I didn't stop speaking. Today I can laugh in Hindi, argue in it, and even dream in it.
