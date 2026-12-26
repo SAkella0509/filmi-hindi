@@ -26,6 +26,8 @@ for(let n=1;n<=9;n++){
     else err.push(W+' stray: '+l);
   }
 }
+// extra sentences: known words in new combinations, one block per lesson
+{let L=null;for(const raw of rd("more.txt").split("\n")){const l=raw.trim();if(!l)continue;if(l[0]==="#"){L=lessons.find(x=>x.id===l.slice(1));if(!L)err.push("more: "+l);else L.x=[];continue;}const[h,e]=eq(l,"more");const vh=vary(h),k=[].concat(vh)[0];if(sents.some(s=>[].concat(s.h)[0]===k)){err.push("more repeats: "+k);continue;}const s={id:"s"+sents.length,h:vh,e,L:L.id,x:1};sents.push(s);L.x.push(s.id);}}
 const decks=[];for(const raw of rd('decks.txt').split('\n')){const l=raw.trim();if(!l)continue;
   if(l.startsWith('#K')){const[g,t,d]=l.slice(2).split(' | ').map(x=>x.trim());decks.push({id:'k'+decks.length,g,t,d,w:[]});continue;}
   const w=wd(l,'deck');const D=decks[decks.length-1];const dup=words.find(x=>x.h===w.h);
@@ -37,7 +39,7 @@ const pairs=[];for(const raw of rd('pairs.txt').split('\n')){const l=raw.trim();
 // ids stable by content so progress survives edits
 const hash=s=>{let h=5381;for(const c of s)h=(h*33^c.codePointAt(0))>>>0;return h.toString(36);};
 const map={};const seen={};for(const x of[...words,...sents]){let k=x.id[0]+hash(Array.isArray(x.h)?x.h[0]:x.h);if(seen[k])k+='_'+(seen[k]++);else seen[k]=1;seen[k]=seen[k]||1;map[x.id]=k;x.id=k;}
-for(const L of lessons){L.w=L.w.map(i=>map[i]);L.s=L.s.map(i=>map[i]);}for(const D of decks)D.w=D.w.map(i=>map[i]);
+for(const L of lessons){L.w=L.w.map(i=>map[i]);L.s=L.s.map(i=>map[i]);if(L.x)L.x=L.x.map(i=>map[i]);}for(const D of decks)D.w=D.w.map(i=>map[i]);
 // ---- gloss map
 const lex={};const add=(k,b,e)=>{k=k.normalize('NFC');if(!lex[k])lex[k]=[b,e];};
 const extra=fs.existsSync(path.join(root,'content/gloss.txt'))?rd('gloss.txt').split('\n').filter(Boolean).map(l=>eq(l,'gloss')):[];
@@ -57,7 +59,7 @@ for(const s of sents)eat(s.h,s.L);for(const L of lessons){for(const l of L.d.l)e
   for(const g of L.g)for(const b of g.b){const x=(b.p||b.i||b.r.join(' '))+' '+g.t;for(const m of x.match(/\{[^}]*\}/g)||[])eat(m,L.id+'g');}}
 for(const w of words)eat(w.h,'word');
 // stories, conversations and fast speech live in their own files; give their words meanings too
-for(const f of['extra.js','chats.js','pics.js','serial.js','tv.js'])eat(fs.readFileSync(path.join(root,'assets/js',f),'utf8').normalize('NFC'),f);
+for(const f of['extra.js','knots.js','myfilms.js','chats.js','pics.js','serial.js','tv.js'])eat(fs.readFileSync(path.join(root,'assets/js',f),'utf8').normalize('NFC'),f);
 const gloss={},miss=[];for(const[t,w]of tok){const b=base(t);if(b)gloss[t]=b[0]===t?[0,b[1]]:b;else miss.push(t+'('+w+')');}
 if(process.argv[2]==='miss'){console.log(miss.length);console.log(miss.join(' '));}
 if(process.argv[2]==='roman'){console.log([...tok.keys()].map(t=>t+' '+T.word(t)).join(' | '));}

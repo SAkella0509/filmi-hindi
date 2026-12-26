@@ -5,10 +5,12 @@ const rnd=n=>Math.floor(Math.random()*n);
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]];}return a;};
 const pick=(a,n)=>shuf(a).slice(0,n);
 const W=HC.words,S=HC.sents,LES=HC.lessons,L_BY=Object.fromEntries(LES.map(l=>[l.id,l]));
+/* scene lines double as practice sentences the learner has heard but never drilled */
+for(const l of LES){const own=new Set(l.s.map(i=>[].concat(S[i].h)[0]));l.dl=[];l.d.l.forEach((x,i)=>{const h=[].concat(x[1])[0],n=(h.match(T.DEV)||[]).length;if(n>2&&n<13&&!own.has(h)){const id='sd'+l.id+'-'+i;S[id]={h:x[1],e:x[2],L:l.id,d:1};l.dl.push(id);}});}
 const item=id=>W[id]||S[id];
 /* ---------- saved state ---------- */
 const KEY='filmi-hindi-v1';
-const DEF={set:{g:'',marks:false,nasal:true,dev:false,rate:.9,voice:'',goal:20,theme:'',fresh:12},cards:{},les:{},days:{},talk:{},scenes:{},ses:{},gone:{},pos:{},exams:{},nights:{},show:{},seen:{},open:''};
+const DEF={set:{g:'',marks:false,nasal:true,dev:false,rate:.9,voice:'',goal:20,theme:'',fresh:12},cards:{},les:{},days:{},talk:{},scenes:{},ses:{},gone:{},pos:{},exams:{},nights:{},show:{},seen:{},sk:{},gram:{},open:''};
 let saveFail=false,lastRaw=null;
 /* Progress is written to localStorage after every answer and mirrored to IndexedDB.
    Before each write we fold in anything another tab saved, so tabs never overwrite each other. */
@@ -18,7 +20,7 @@ const newer=(a,b)=>!a?b:!b?a:(+new Date(b.last_review||0)>+new Date(a.last_revie
 function combine(a,b){a=merge(a);b=merge(b);if((a.erased||0)!==(b.erased||0))return(a.erased||0)>(b.erased||0)?a:b;
   const o=merge((b.ts||0)>(a.ts||0)?b:a);o.set={...((b.setAt||0)>(a.setAt||0)?b:a).set};o.setAt=Math.max(a.setAt||0,b.setAt||0);
   const keys=k=>new Set([...Object.keys(a[k]||{}),...Object.keys(b[k]||{})]);const each=(k,f)=>{const r={};for(const i of keys(k)){const x=f(a[k]?.[i],b[k]?.[i]);if(x!==undefined)r[i]=x;}o[k]=r;};
-  each('cards',newer);const mx=(x,y)=>{if(!x||!y)return x||y;const r={...x};for(const k in y)r[k]=Math.max(r[k]||0,y[k]||0);return r;};each('les',mx);each('days',mx);each('talk',(x,y)=>x||y);each('scenes',(x,y)=>Math.max(x||0,y||0));each('exams',(x,y)=>Math.max(x||0,y||0));each('nights',(x,y)=>Math.max(x||0,y||0));const nw=(x,y)=>!x?y:!y?x:y.t>x.t?y:x;each('show',nw);each('seen',(x,y)=>{const r=nw(x,y);return x?.done||y?.done?{...r,done:1}:r;});
+  each('cards',newer);const mx=(x,y)=>{if(!x||!y)return x||y;const r={...x};for(const k in y)r[k]=Math.max(r[k]||0,y[k]||0);return r;};each('les',mx);each('days',mx);each('talk',(x,y)=>x||y);each('scenes',(x,y)=>Math.max(x||0,y||0));each('exams',(x,y)=>Math.max(x||0,y||0));each('nights',(x,y)=>Math.max(x||0,y||0));const nw=(x,y)=>!x?y:!y?x:y.t>x.t?y:x;each('show',nw);each('sk',nw);each('gram',nw);each('seen',(x,y)=>{const r=nw(x,y);return x?.done||y?.done?{...r,done:1}:r;});
   each('ses',(x,y)=>!x?y:!y?x:y.t>x.t?y:x);each('gone',(x,y)=>Math.max(x||0,y||0));for(const k in o.ses)if((o.gone[k]||0)>=o.ses[k].t)delete o.ses[k];each('pos',(x,y)=>!x?y:!y?x:y.t>x.t?y:x);return o;}
 function absorb(){try{const raw=localStorage.getItem(KEY);if(raw&&raw!==lastRaw){DB=combine(DB,JSON.parse(raw));lastRaw=raw;return true;}}catch(e){}return false;}
 function save(){absorb();DB.ts=Date.now();const s=JSON.stringify(DB);try{localStorage.setItem(KEY,s);lastRaw=s;saveFail=false;}catch(e){saveFail=true;}mirror(s);document.documentElement.classList.toggle('nosave',saveFail);}
@@ -50,7 +52,7 @@ const freshCards=()=>Object.keys(DB.cards).filter(id=>item(id)&&isNew(DB.cards[i
 const strong=()=>Object.keys(DB.cards).filter(id=>W[id]&&DB.cards[id].stability>=21).length;
 const met=()=>Object.keys(DB.cards).filter(id=>W[id]&&DB.cards[id].reps).length;
 /* ---------- Hindi text ---------- */
-const NAMES=new Set('ज़ोया कबीर बंटी राणा नूर शांति महेश मीरा नेहा अनवर विक्रम मल्होत्रा गुप्ता डिसूज़ा टाइगर बिल्ला लंदन मुंबई दिल्ली बांद्रा भारत इटली दुबई हिंदी अंग्रेज़ी इंस्टाग्राम दिवाली ईद राम अल्लाह मार्च सोमवार मंगलवार बुधवार गुरुवार शुक्रवार शनिवार रविवार टॉकीज़ लखनऊ अमृतसर पंजाब हरियाणा राजस्थान हैदराबाद बनारस गंगा नेपाल सिमरन पिंकी हरिया सैम राम सीता रावण हनुमान अर्जुन लंका रामायण महाभारत अमृतसर चारमीनार रमेश फ़्रांस जर्मनी जापान तारा समर रोज़ी सेठी लीला काका सितारा टॉम अंदिस्वा वंगारी मथाई वुसी कीनिया अमेरिका नोबेल पुणे'.split(' ').map(x=>x.normalize('NFC')));
+const NAMES=new Set('ज़ोया कबीर बंटी राणा नूर शांति महेश मीरा नेहा अनवर विक्रम मल्होत्रा गुप्ता डिसूज़ा टाइगर बिल्ला लंदन मुंबई दिल्ली बांद्रा भारत इटली दुबई हिंदी अंग्रेज़ी इंस्टाग्राम दिवाली ईद राम अल्लाह मार्च सोमवार मंगलवार बुधवार गुरुवार शुक्रवार शनिवार रविवार टॉकीज़ लखनऊ अमृतसर पंजाब हरियाणा राजस्थान हैदराबाद बनारस गंगा नेपाल सिमरन पिंकी हरिया सैम राम सीता रावण हनुमान अर्जुन लंका रामायण महाभारत अमृतसर चारमीनार रमेश फ़्रांस जर्मनी जापान तारा समर रोज़ी सेठी लीला काका सितारा टॉम अंदिस्वा वंगारी मथाई वुसी कीनिया अमेरिका नोबेल पुणे राजू विक्की खन्ना मिर्ची देवराज देव करन माया गोपी शंभू नैना किशन मेहता इंस्पेक्टर डॉक्टर'.split(' ').map(x=>x.normalize('NFC')));
 const v=h=>Array.isArray(h)?h[DB.set.g==='f'?1:0]:h;           // pick man/woman wording
 const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
 const show=g=>DB.set.marks?g:T.strip(g);
@@ -65,7 +67,7 @@ const devline=h=>DB.set.dev?`<span class="dev" lang="hi">${esc(v(h))}</span>`:''
 function hi(h,plain){const word=!/[।?!.…,]/.test(v(h));const t=toks(h);if(word&&t[0]&&t[0].h&&!NAMES.has(t[0].h))t[0]={...t[0],t:t[0].t.charAt(0).toLowerCase()+t[0].t.slice(1)};
   return`<span class="hi">${t.map(x=>x.h&&!plain?`<span class="t" data-w="${esc(x.h)}">${esc(x.t)}</span>`:esc(x.t)).join('')}${devline(h)}</span>`;}
 const alt=s=>s.replace(/\[([^\]|]*)\|([^\]]*)\]/g,(m,a,b)=>DB.set.g==='f'?b:a);
-function md(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\{([^}]*)\}/g,(m,x)=>{x=alt(x.replace(/&amp;/g,'&').replace(/&#39;/g,"'"));let r=rom(x);if(!/[।?!.]/.test(x)&&!NAMES.has(x.split(/[ ,]/)[0]))r=r.charAt(0).toLowerCase()+r.slice(1);return`<span class="inl" data-say="${esc(x)}" ${/\|/.test(m)?`data-sex="${DB.set.g||'m'}"`:''}>${esc(r)}</span>`;});}
+function md(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\{([^}]*)\}/g,(m,x)=>{x=alt(x.replace(/&amp;/g,'&').replace(/&#39;/g,"'"));let r=rom(x);if(!/[।?!.]/.test(x)&&!NAMES.has(x.split(/[ ,]/)[0]))r=r.replace(/[A-Za-z]/,q=>q.toLowerCase());return`<span class="inl" data-say="${esc(x)}" ${/\|/.test(m)?`data-sex="${DB.set.g||'m'}"`:''}>${esc(r)}</span>`;});}
 const GD={m:'masculine',f:'feminine'};
 const gd=w=>w.g?`<span class="gd">${GD[w.g]}</span>`:'';
 /* ---------- speech out ---------- */

@@ -83,6 +83,7 @@ const picCard=p=>tcard('#/pic/'+p.id,p.cover,p.e,p.human?'Read by a person':PLV[
 const shelf=(t,badge,s,cards,k)=>`<section class="shelf" id="s-${k}"><div class="row" style="gap:6px 14px"><h2>${t}</h2><span class="bdg">${badge}</span></div><p class="soft" style="max-width:68ch;margin:4px 0 14px">${s}</p><div class="tcs" data-n="${cards.length}">${cards.slice(0,8).join('')}${cards.length>8?`<div class="more" hidden>${cards.slice(8).join('')}</div>`:''}</div>${cards.length>8?`<button class="btn alt" data-more>Show all ${cards.length}</button>`:''}</section>`;
 function tvHome(){const last=Object.entries(DB.seen).filter(([k,x])=>!x.done&&x.p>20&&TV[k]).sort((a,b)=>b[1].t-a[1].t)[0];
  page(`<h1>Cinema</h1><p style="max-width:62ch;margin:6px 0 14px">Films and videos to watch right here, free. Each shelf says which captions you get.</p><div class="chips"><a class="chip lk" href="#/cinema/guide">How to watch, and the film ladder</a>${last?`<a class="chip lk" href="#/watch/${last[0]}">Carry on with ${esc(TV[last[0]].t)}</a>`:''}</div>
+ ${filmShelf()}
  ${lateCard('cinema')}
  ${shelf('Picture films, both captions','Hindi in English letters + English','Picture stories from African and Indian authors, played like a film. Tap any word for its meaning. One is read by a person, the rest by the course voices.',PICS.map(picCard),'pics')}
  ${SHELF.map(s=>shelf(s.t,s.badge,s.s,s.v.map(x=>tcard('#/watch/'+x.id,`https://i.ytimg.com/vi/${x.id}/mqdefault.jpg`,x.t,[x.by,mins(x.m),x.cc==='none'?'no English captions':''].filter(Boolean).join(', '),x.id)),s.k)).join('')}`);

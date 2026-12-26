@@ -1,0 +1,195 @@
+#1.1
+मैं दिल्ली से हूँ। = I am from Delhi.
+क्या आप लंदन से हैं? = Are you from London?
+जी नहीं, मैं कबीर हूँ। = No, I am Kabir.
+मेरा नाम बंटी है, और आपका? = My name is Bunty, and yours?
+क्या आप ज़ोया हैं? = Are you Zoya?
+माफ़ कीजिए, आपका नाम क्या है? = Excuse me, what is your name?
+नमस्ते कबीर जी, मैं ज़ोया हूँ। = Hello Kabir ji, I am Zoya.
+क्या आपका नाम कबीर है? = Is your name Kabir?
+जी नहीं, मेरा नाम बंटी नहीं है। = No, my name is not Bunty.
+मैं मुंबई से नहीं हूँ। = I am not from Mumbai.
+#1.2
+तुम ठीक हो? = Are you okay?
+आज मैं ठीक नहीं हूँ। = I am not fine today.
+मैं बहुत [थका हुआ|थकी हुई] हूँ, यार। = I am very tired, mate.
+क्या आप ख़ुश हैं? = Are you happy?
+तुम बहुत अच्छे हो, यार। = You are very good, mate. (to a man)
+मैं भी मुंबई से हूँ। = I am from Mumbai too.
+आज सब ख़ुश हैं। = Everyone is happy today.
+कल फिर मिलेंगे। = See you again tomorrow.
+मैं ठीक हूँ, और तुम? = I am fine, and you?
+#1.3
+ये मेरा कमरा है। = This is my room.
+वो मेरी गाड़ी है। = That is my car.
+ये आदमी कौन है? = Who is this man?
+क्या वो आपका घर है? = Is that your house?
+ये चाबी मेरी नहीं है। = This key is not mine.
+वो औरत ज़ोया है। = That woman is Zoya.
+ये चीज़ क्या है? = What is this thing?
+ये दरवाज़ा है, किताब नहीं। = This is a door, not a book.
+क्या ये तस्वीर आपकी है? = Is this picture yours?
+वो लड़का बहुत अच्छा है। = That boy is very good.
+#1.4
+ये मेरी बड़ी बहन है। = This is my older sister.
+मेरी माँ का नाम शांति है। = My mother's name is Shanti.
+कबीर की गाड़ी छोटी है। = Kabir's car is small.
+क्या वो आपकी पत्नी हैं? = Is she your wife?
+उसका बेटा मेरा दोस्त है। = His son is my friend.
+हमारा घर बड़ा नहीं है। = Our house is not big.
+ये मेरे पति हैं। = This is my husband.
+ज़ोया का भाई कौन है? = Who is Zoya's brother?
+मेरी दादी दिल्ली से हैं। = My grandmother is from Delhi.
+उसके पिता बहुत अच्छे हैं। = His father is very good.
+#1.5
+मेरा कमरा साफ़ नहीं है। = My room is not clean.
+ये शहर सुंदर है, लेकिन महँगा है। = This city is beautiful, but expensive.
+आपकी नई गाड़ी कैसी है? = How is your new car?
+ये किताब मुश्किल है, लेकिन अच्छी है। = This book is difficult, but good.
+खाना ठंडा है। = The food is cold.
+ये किताबें पुरानी हैं। = These books are old.
+वो लड़के बहुत लंबे हैं। = Those boys are very tall.
+पानी गंदा है! = The water is dirty!
+मेरा शहर छोटा और सुंदर है। = My city is small and beautiful.
+ये फ़िल्म पुरानी है, लेकिन बहुत अच्छी है। = This film is old, but very good.
+#1.6
+मुझे ठंडा पानी चाहिए। = I want cold water.
+क्या आपको चीनी चाहिए? = Do you want sugar?
+मुझे चाय नहीं चाहिए, पानी चाहिए। = I don't want tea, I want water.
+दूध कम दीजिए। = Please give less milk.
+खाना लाइए, प्लीज़। = Bring the food, please.
+दाल बहुत गरम है। = The lentils are very hot.
+बिना दूध के चाय दीजिए। = Please give me tea without milk.
+मुझे एक नई गाड़ी चाहिए। = I want a new car.
+सब्ज़ी स्वादिष्ट है, लेकिन मिर्च ज़्यादा है। = The vegetables are delicious, but there's too much chilli.
+आपको और कुछ चाहिए? = Do you want anything else?
+#1.7
+दो रोटी और एक चाय दीजिए। = Please give me two rotis and one tea.
+ये किताब कितने की है? = How much is this book?
+मेरी तीन बहनें हैं। = I have three sisters.
+आपके कितने बच्चे हैं? = How many children do you have?
+ये गाड़ी बहुत सस्ती है, भैया! = This car is very cheap, brother!
+मुझे पाँच सौ रुपए चाहिए। = I want five hundred rupees.
+चार चाय लाइए, भैया। = Bring four teas, brother.
+ये दुकान मेरे भाई की है। = This shop is my brother's.
+सौ रुपए बहुत ज़्यादा हैं। = A hundred rupees is too much.
+चाय दस रुपए की है। = The tea is ten rupees.
+#1.8
+मेरी किताब कहाँ है? = Where is my book?
+चाय मेज़ पर है। = The tea is on the table.
+क्या आपका घर यहाँ से दूर है? = Is your house far from here?
+बाज़ार स्टेशन के सामने है। = The market is opposite the station.
+गाड़ी घर के बाहर है। = The car is outside the house.
+मेरे पिता घर में हैं। = My father is in the house.
+दादी दुकान के अंदर हैं। = Dadi is inside the shop.
+चाबी किताब के नीचे नहीं है। = The key is not under the book.
+मेरा दोस्त मुंबई में है। = My friend is in Mumbai.
+बड़े कमरे में कौन है? = Who is in the big room?
+सड़क पर बहुत पानी है। = There is a lot of water on the road.
+#1.9
+मैं रोज़ काम [करता|करती] हूँ। = I work every day.
+मेरी बहन दिल्ली में रहती है। = My sister lives in Delhi.
+मैं चाय नहीं [पीता|पीती]। = I don't drink tea.
+कबीर रोज़ बाज़ार जाता है। = Kabir goes to the market every day.
+क्या तुम हिंदी समझते हो? = Do you understand Hindi? (to a man)
+तुम अंग्रेज़ी क्यों बोलते हो? = Why do you speak English? (to a man)
+मेरे पिता हमेशा काम करते हैं। = My father always works.
+हम घर में हिंदी बोलते हैं। = We speak Hindi at home.
+वो लड़की रोज़ यहाँ आती है। = That girl comes here every day.
+#1.10
+मुझे दाल पसंद नहीं है। = I don't like lentils.
+क्या आपको हिंदी फ़िल्में पसंद हैं? = Do you like Hindi films?
+मेरी माँ को चाय बहुत पसंद है। = My mother likes tea a lot.
+मुझे लाल गाड़ी पसंद है। = I like the red car.
+मुझे गाने सुनना पसंद है। = I like listening to songs.
+उसे मेरा घर पसंद है। = He likes my house.
+तुम्हें कौन सी फ़िल्म पसंद है? = Which film do you like?
+मुझे तुमसे प्यार है। = I love you.
+आज बारिश है, इसलिए मैं घर पर हूँ। = It's raining today, so I'm at home.
+#2.1
+मैं खाना खा [रहा|रही] हूँ। = I am eating food.
+मेरी बहन गाना गा रही है। = My sister is singing a song.
+वो आदमी क्यों हँस रहा है? = Why is that man laughing?
+हम बाज़ार जा रहे हैं। = We are going to the market.
+बच्चे सो रहे हैं। = The children are sleeping.
+मैं अभी काम कर [रहा|रही] हूँ। = I am working right now.
+कबीर दादी के साथ बात कर रहा है। = Kabir is talking with Dadi.
+मैं कल मुंबई जा [रहा|रही] हूँ। = I am going to Mumbai tomorrow.
+#2.2
+अभी दस बजे हैं। = It is ten o'clock now.
+मैं सात बजे काम पर [जाता|जाती] हूँ। = I go to work at seven o'clock.
+आज शुक्रवार है। = Today is Friday.
+गाना कितने बजे शुरू होता है? = What time does the song start?
+हम रविवार को घर पर रहते हैं। = We stay at home on Sundays.
+मेरे पास एक घंटा है। = I have one hour.
+दो मिनट इंतज़ार कीजिए। = Please wait two minutes.
+#2.3
+मेरे पास गाड़ी नहीं है। = I don't have a car.
+क्या तुम्हारे पास फ़ोन है? = Do you have a phone?
+मुझे प्यास लगी है। = I am thirsty.
+मेरे भाई को बुख़ार है। = My brother has a fever.
+मुझे डर लग रहा है। = I'm scared.
+आपके पास कितने टिकट हैं? = How many tickets do you have?
+मेरी दो बेटियाँ हैं। = I have two daughters.
+मुझे पैसों की ज़रूरत है। = I need money.
+#2.4
+ये किताब मेरे दोस्त के लिए है। = This book is for my friend.
+मुझे उसका नाम नहीं पता। = I don't know his name.
+इस कमरे में कौन है? = Who is in this room?
+काम के बाद मैं घर [जाता|जाती] हूँ। = After work I go home.
+मैं उस लड़की को [जानता|जानती] हूँ। = I know that girl.
+ये किसकी चाबी है? = Whose key is this?
+उसके हाथ में क्या है? = What is in his hand?
+#2.5
+यहाँ आओ और बैठो। = Come here and sit.
+मुझे पानी दो। = Give me water.
+दरवाज़ा खोलो, मैं बाहर हूँ। = Open the door, I'm outside.
+वहाँ मत जाओ। = Don't go there.
+मेरी किताब मेज़ पर रखो। = Put my book on the table.
+मुझे अपना नाम बताइए। = Please tell me your name.
+रुको, मैं भी आ [रहा|रही] हूँ। = Wait, I'm coming too.
+मेरी चाबी मत लो। = Don't take my key.
+#2.6
+यहाँ से बाएँ जाओ। = Go left from here.
+मंदिर कहाँ है? = Where is the temple?
+मैं ऑटो से घर [जाता|जाती] हूँ। = I go home by auto.
+स्टेशन तक कितना समय लगता है? = How long does it take to the station?
+अस्पताल पुल के पास है। = The hospital is near the bridge.
+मस्जिद के सामने रुकिए। = Please stop opposite the mosque.
+आज ट्रैफ़िक कम है। = There is less traffic today.
+#2.7
+मैं तुम्हें नहीं [जानता|जानती]। = I don't know you.
+मेरी माँ मुझे बुला रही हैं। = My mother is calling me.
+उसे मेरा नाम याद है। = He remembers my name.
+हमारी मदद करो। = Help us.
+वो मुझे पैसे नहीं भेजता। = He doesn't send me money.
+दादी से पूछो। = Ask Dadi.
+मुझे घर की याद आ रही है। = I am missing home.
+ये कहानी बहुत पुरानी है। = This story is very old.
+#2.8
+क्या तुम कल आ सकते हो? = Can you come tomorrow? (to a man)
+मैं हिंदी बोल [सकता|सकती] हूँ। = I can speak Hindi.
+मैं घर जाना [चाहता|चाहती] हूँ। = I want to go home.
+मुझे तैरना नहीं आता। = I don't know how to swim.
+वो नई गाड़ी ख़रीदना चाहता है। = He wants to buy a new car.
+क्या आप धीरे बोल सकते हैं? = Can you speak slowly?
+हम आज नहीं आ सकते। = We can't come today.
+मैं चाय बनाना सीख [रहा|रही] हूँ। = I am learning to make tea.
+#2.9
+मैं कल बीमार [था|थी]। = I was ill yesterday.
+आप कहाँ थे? = Where were you? (to a man)
+मेरे पिता दिल्ली में थे। = My father was in Delhi.
+फ़िल्म बहुत अच्छी थी। = The film was very good.
+पहले यहाँ एक सिनेमा था। = Before, there was a cinema here.
+मेरे पास एक पुरानी गाड़ी थी। = I had an old car.
+खाना स्वादिष्ट नहीं था। = The food was not delicious.
+हम दोस्त थे। = We were friends.
+#2.10
+मैं कल दिल्ली [जाऊँगा|जाऊँगी]। = I will go to Delhi tomorrow.
+तुम कब आओगे? = When will you come? (to a man)
+हम साथ में खाना खाएँगे। = We will eat together.
+वो नहीं आएगा। = He will not come.
+मैं तुम्हारी मदद [करूँगा|करूँगी]। = I will help you.
+क्या आप कल आएँगे? = Will you come tomorrow?
+ये काम आसान होगा। = This work will be easy.
+मैं वापस [आऊँगा|आऊँगी]। = I will come back.
